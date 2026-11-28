@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-28T12:57:25-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-11-28T18:29:57-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Economist": [
       {
@@ -41,6 +41,20 @@
     ],
     "BBC": [
       {
+        "titulo": "Recurso interactivo detalla la crisis mundial de vivienda país por país de España a Uruguay y sus soluciones",
+        "url": "https://www.bbc.com/mundo/articles/cjwy5vr4359xo",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "De España a Uruguay, la herramienta interactiva que permite ver la crisis global de vivienda país por país (y las posibles soluciones)",
+        "capturado": "2026-11-28T18:29:57-05:00"
+      },
+      {
+        "titulo": "Erika Cheung, joven criada en la pobreza que reveló el fraude multimillonario de Elizabeth Holmes en Theranos",
+        "url": "https://www.bbc.com/mundo/articles/c60qjwen98jdo",
+        "publicacion": "2026-11-28",
+        "titulo_fuente": "Erika Cheung, la joven que creció en la pobreza y terminó exponiendo el fraude multimillonario de Elizabeth Holmes con Theranos",
+        "capturado": "2026-11-28T18:29:57-05:00"
+      },
+      {
         "titulo": "4 cifras económicas muestran la situación de España ante los comicios generales del 29N",
         "url": "https://www.bbc.com/mundo/articles/c3rrgd44kqk2o",
         "publicacion": "2026-11-27",
@@ -60,52 +74,38 @@
         "publicacion": "2026-11-25",
         "titulo_fuente": "Cómo China mantiene su enorme influencia en América Latina en pleno pulso geopolítico con EE.UU.",
         "capturado": "2026-11-25T22:57:40-05:00"
-      },
-      {
-        "titulo": "Por qué Jensen Huang resulta tan crucial que Nvidia no podría despedirlo",
-        "url": "https://www.bbc.com/mundo/articles/c9143kp61ldjo",
-        "publicacion": "2026-11-23",
-        "titulo_fuente": "Por qué Jensen Huang es demasiado importante como para que Nvidia pudiera despedirlo",
-        "capturado": "2026-11-23T21:45:08-05:00"
-      },
-      {
-        "titulo": "Detalles y favorecidos del pacto para reactivar nexos entre el Reino Unido y la Unión Europea tras el Brexit",
-        "url": "https://www.bbc.com/mundo/articles/cvp86lp2rd24o",
-        "publicacion": "2026-11-20",
-        "titulo_fuente": "En qué consiste y a quién beneficia el acuerdo de \"reinicio\" de las relaciones entre Reino Unido y la Unión Europea tras el Brexit",
-        "capturado": "2026-11-20T20:05:54-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "América del Sur proyecta plan de integración de gas y electricidad por 18.000 millones de dólares: informe",
-        "url": "https://es.finance.yahoo.com/noticias/am%C3%A9rica-sur-apunta-plan-integraci%C3%B3n-215613423.html",
-        "titulo_fuente": "América del Sur apunta a plan integración gas y electricidad por valor de 18.000 millones dólares: estudio",
-        "capturado": "2026-11-27T20:09:04-05:00"
+        "titulo": "Argentina sanciona a cinco empresas adicionales por participar en petrolera de Malvinas",
+        "url": "https://es.finance.yahoo.com/noticias/argentina-impone-sanci%C3%B3n-empresas-participaci%C3%B3n-214527894.html",
+        "titulo_fuente": "Argentina impone sanción a otras cinco empresas por participación en compañía petrolera en Malvinas",
+        "capturado": "2026-11-28T18:29:57-05:00"
       },
       {
-        "titulo": "Pátria AgroNegócios reporta que la siembra de soya en Brasil alcanza el 89,43% de la superficie",
-        "url": "https://es.finance.yahoo.com/noticias/siembra-soja-brasil-avanza-89-212540631.html",
-        "titulo_fuente": "Siembra de soja en Brasil avanza al 89,43% de la superficie, según Pátria AgroNegócios",
-        "capturado": "2026-11-27T20:09:04-05:00"
+        "titulo": "La inversión de Berkshire en Alphabet que no logró convencer a Bill Ackman",
+        "url": "https://es.finance.yahoo.com/noticias/apuesta-berkshire-alphabet-convenci%C3%B3-bill-203446882.html",
+        "titulo_fuente": "La apuesta de Berkshire por Alphabet que no convenció a Bill Ackman",
+        "capturado": "2026-11-28T18:29:57-05:00"
       },
       {
-        "titulo": "La soya se recupera impulsada por el repunte del real brasileño y la harina de soya",
-        "url": "https://es.finance.yahoo.com/noticias/soja-recupera-gracias-avance-real-202951710.html",
-        "titulo_fuente": "Soja se recupera gracias a avance del real brasileño y harina de soja",
-        "capturado": "2026-11-27T20:09:04-05:00"
+        "titulo": "Ran Neuner: Bitcoin no dará la mayor rentabilidad durante el próximo ciclo alcista",
+        "url": "https://es.finance.yahoo.com/noticias/ran-neuner-bitcoin-inversi%C3%B3n-rentable-203445781.html",
+        "titulo_fuente": "Ran Neuner: Bitcoin no será la inversión más rentable del próximo ciclo alcista",
+        "capturado": "2026-11-28T18:29:57-05:00"
       },
       {
-        "titulo": "Perú brinda a Bolivia su infraestructura de puertos para exportar hacia Asia",
-        "url": "https://es.finance.yahoo.com/noticias/per%C3%BA-ofrece-bolivia-infraestructura-portuaria-200244611.html",
-        "titulo_fuente": "Perú ofrece a Bolivia su infraestructura portuaria para exportar a Asia",
-        "capturado": "2026-11-27T20:09:04-05:00"
+        "titulo": "Los centros de datos se unen al petróleo como blanco militar",
+        "url": "https://es.finance.yahoo.com/noticias/centros-datos-suman-petr%C3%B3leo-objetivo-203427697.html",
+        "titulo_fuente": "Los centros de datos se suman al petróleo como objetivo militar",
+        "capturado": "2026-11-28T18:29:57-05:00"
       },
       {
-        "titulo": "Nvidia enfrenta nuevas sospechas sobre sus chips Blackwell en China al subir la presión a Jensen Huang",
-        "url": "https://es.finance.yahoo.com/noticias/nvidia-afronta-sospechas-chips-blackwell-190009278.html",
-        "titulo_fuente": "Nvidia afronta nuevas sospechas por sus chips Blackwell en China mientras aumenta la presión sobre Jensen Huang",
-        "capturado": "2026-11-27T20:09:04-05:00"
+        "titulo": "S&P reduce la perspectiva crediticia de Francia y advierte sobre sus finanzas públicas",
+        "url": "https://es.finance.yahoo.com/noticias/s-p-rebaja-perspectiva-nota-132432254.html",
+        "titulo_fuente": "S&P rebaja la perspectiva crediticia de Francia y lanza una advertencia sobre sus finanzas públicas",
+        "capturado": "2026-11-28T18:29:57-05:00"
       }
     ]
   }
