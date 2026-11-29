@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-29T10:08:19-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-11-29T17:29:03-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economist": [
       {
@@ -78,6 +78,18 @@
     ],
     "Yahoo": [
       {
+        "titulo": "La OPEP+ pacta posponer la revisión de la capacidad petrolera",
+        "url": "https://es.finance.yahoo.com/noticias/opep-acuerda-aplazar-evaluaci%C3%B3n-capacidad-165627791.html",
+        "titulo_fuente": "La OPEP+ acuerda aplazar la evaluación de la capacidad petrolera",
+        "capturado": "2026-11-29T17:29:03-05:00"
+      },
+      {
+        "titulo": "Rige la norma Euro 7: la UE reglamenta por primera vez las partículas de frenos, neumáticos y baterías",
+        "url": "https://es.finance.yahoo.com/noticias/entra-vigor-norma-euro-7-152748554.html",
+        "titulo_fuente": "Entra en vigor la norma Euro 7: la UE regula por primera vez las partículas de frenos, neumáticos y baterías",
+        "capturado": "2026-11-29T17:29:03-05:00"
+      },
+      {
         "titulo": "La IA, el principal promotor del capitalismo",
         "url": "https://es.finance.yahoo.com/noticias/ia-comercial-capitalismo-061000533.html",
         "titulo_fuente": "La IA, el gran comercial del capitalismo",
@@ -93,18 +105,6 @@
         "titulo": "El oro cae tras rozar los 5.600 dólares y abre el debate sobre si sigue siendo el activo refugio",
         "url": "https://es.finance.yahoo.com/noticias/oro-pierde-brillo-rozar-5-051000292.html",
         "titulo_fuente": "El oro pierde su brillo tras rozar los 5.600 dólares y abre el debate sobre si sigue siendo el gran activo refugio",
-        "capturado": "2026-11-29T10:08:19-05:00"
-      },
-      {
-        "titulo": "Energía, actividad industrial y competitividad",
-        "url": "https://es.finance.yahoo.com/noticias/energ%C3%ADa-industria-competitividad-050000050.html",
-        "titulo_fuente": "Energía, industria y competitividad",
-        "capturado": "2026-11-29T10:08:19-05:00"
-      },
-      {
-        "titulo": "Alertan que PS5 liberadas que corren GTA 6 a 40 FPS pueden averiarse al no tolerar temperaturas de 90 °C",
-        "url": "https://es-us.noticias.yahoo.com/advierten-ps5-desbloqueadas-corren-gta-224550152.html",
-        "titulo_fuente": "Advierten que PS5 desbloqueadas que corren GTA 6 a 40 FPS pueden dañarse porque no están preparadas para temperaturas de 90 °C",
         "capturado": "2026-11-29T10:08:19-05:00"
       }
     ]
