@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-29T00:49:30-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-11-29T10:08:19-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Argentina sanciona a cinco empresas adicionales por participar en petrolera de Malvinas",
-        "url": "https://es.finance.yahoo.com/noticias/argentina-impone-sanci%C3%B3n-empresas-participaci%C3%B3n-214527894.html",
-        "titulo_fuente": "Argentina impone sanción a otras cinco empresas por participación en compañía petrolera en Malvinas",
-        "capturado": "2026-11-28T18:29:57-05:00"
+        "titulo": "La IA, el principal promotor del capitalismo",
+        "url": "https://es.finance.yahoo.com/noticias/ia-comercial-capitalismo-061000533.html",
+        "titulo_fuente": "La IA, el gran comercial del capitalismo",
+        "capturado": "2026-11-29T10:08:19-05:00"
       },
       {
-        "titulo": "La inversión de Berkshire en Alphabet que no logró convencer a Bill Ackman",
-        "url": "https://es.finance.yahoo.com/noticias/apuesta-berkshire-alphabet-convenci%C3%B3-bill-203446882.html",
-        "titulo_fuente": "La apuesta de Berkshire por Alphabet que no convenció a Bill Ackman",
-        "capturado": "2026-11-28T18:29:57-05:00"
+        "titulo": "Gonzalo Recarte (Cobas AM): En las caídas es donde verdaderamente obtenemos el alfa",
+        "url": "https://es.finance.yahoo.com/noticias/gonzalo-recarte-cobas-am-ca%C3%ADdas-055000058.html",
+        "titulo_fuente": "Gonzalo Recarte (Cobas AM): \"En las caídas es donde realmente generamos el alfa\"",
+        "capturado": "2026-11-29T10:08:19-05:00"
       },
       {
-        "titulo": "Ran Neuner: Bitcoin no dará la mayor rentabilidad durante el próximo ciclo alcista",
-        "url": "https://es.finance.yahoo.com/noticias/ran-neuner-bitcoin-inversi%C3%B3n-rentable-203445781.html",
-        "titulo_fuente": "Ran Neuner: Bitcoin no será la inversión más rentable del próximo ciclo alcista",
-        "capturado": "2026-11-28T18:29:57-05:00"
+        "titulo": "El oro cae tras rozar los 5.600 dólares y abre el debate sobre si sigue siendo el activo refugio",
+        "url": "https://es.finance.yahoo.com/noticias/oro-pierde-brillo-rozar-5-051000292.html",
+        "titulo_fuente": "El oro pierde su brillo tras rozar los 5.600 dólares y abre el debate sobre si sigue siendo el gran activo refugio",
+        "capturado": "2026-11-29T10:08:19-05:00"
       },
       {
-        "titulo": "Los centros de datos se unen al petróleo como blanco militar",
-        "url": "https://es.finance.yahoo.com/noticias/centros-datos-suman-petr%C3%B3leo-objetivo-203427697.html",
-        "titulo_fuente": "Los centros de datos se suman al petróleo como objetivo militar",
-        "capturado": "2026-11-28T18:29:57-05:00"
+        "titulo": "Energía, actividad industrial y competitividad",
+        "url": "https://es.finance.yahoo.com/noticias/energ%C3%ADa-industria-competitividad-050000050.html",
+        "titulo_fuente": "Energía, industria y competitividad",
+        "capturado": "2026-11-29T10:08:19-05:00"
       },
       {
-        "titulo": "S&P reduce la perspectiva crediticia de Francia y advierte sobre sus finanzas públicas",
-        "url": "https://es.finance.yahoo.com/noticias/s-p-rebaja-perspectiva-nota-132432254.html",
-        "titulo_fuente": "S&P rebaja la perspectiva crediticia de Francia y lanza una advertencia sobre sus finanzas públicas",
-        "capturado": "2026-11-28T18:29:57-05:00"
+        "titulo": "Alertan que PS5 liberadas que corren GTA 6 a 40 FPS pueden averiarse al no tolerar temperaturas de 90 °C",
+        "url": "https://es-us.noticias.yahoo.com/advierten-ps5-desbloqueadas-corren-gta-224550152.html",
+        "titulo_fuente": "Advierten que PS5 desbloqueadas que corren GTA 6 a 40 FPS pueden dañarse porque no están preparadas para temperaturas de 90 °C",
+        "capturado": "2026-11-29T10:08:19-05:00"
       }
     ]
   }
