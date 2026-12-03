@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-02T05:12:42-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-03T09:32:46-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Mercados de Asia suben gracias al sector tecnológico luego de un noviembre de alta volatilidad",
-        "url": "https://es.finance.yahoo.com/noticias/mercados-prolongan-ganancias-tecnol%C3%B3gicas-lideran-051505087.html",
-        "titulo_fuente": "Las bolsas asiáticas repuntan impulsadas por las tecnológicas tras un noviembre de alta volatilidad",
-        "capturado": "2026-11-30T01:26:42-05:00"
+        "titulo": "Fondos cotizados y futuros bursátiles bajan antes de abrir el jueves por fuerte caída del Bitcoin",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-140453250.html",
+        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del mercado el jueves en medio de una fuerte caída en el precio del Bitcoin.",
+        "capturado": "2026-12-03T09:32:46-05:00"
       },
       {
-        "titulo": "Así fue como 3 estudiantes crearon uno de los gigantes tecnológicos de Europa",
-        "url": "https://es.finance.yahoo.com/noticias/idea-universitaria-decacorn-cofundador-celonis-054700713.html",
-        "titulo_fuente": "Cómo 3 estudiantes construyeron uno de los gigantes tecnológicos de Europa",
-        "capturado": "2026-11-30T01:26:42-05:00"
+        "titulo": "Peticiones semanales de subsidio por desempleo en EEUU continúan cayendo",
+        "url": "https://es.finance.yahoo.com/noticias/solicitudes-semanales-subsidio-desempleo-eeuu-135657548.html",
+        "titulo_fuente": "Las solicitudes semanales de subsidio por desempleo en EEUU siguen disminuyendo",
+        "capturado": "2026-12-03T09:32:46-05:00"
       },
       {
-        "titulo": "La manufactura de China acumula 2 meses de contracción a pesar del impulso tecnológico",
-        "url": "https://es.finance.yahoo.com/noticias/actividad-fabril-china-vuelve-contraerse-054839568.html",
-        "titulo_fuente": "La actividad manufacturera de China encadena 2 meses de contracción pese al impulso tecnológico",
-        "capturado": "2026-11-30T01:26:42-05:00"
+        "titulo": "Actualización: Futuros de acciones de EEUU bajan antes de abrir a la espera del CEO de Nvidia ante el Senado",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-caen-135008636.html",
+        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses caen antes de la apertura del mercado mientras los operadores esperan la comparecencia del CEO de Nvidia ante el Senado.",
+        "capturado": "2026-12-03T09:32:46-05:00"
       },
       {
-        "titulo": "Más visitantes y mayor consumo: Grecia roza 22.000 millones de euros en ingresos turísticos",
-        "url": "https://es.finance.yahoo.com/noticias/turistas-gasto-grecia-roza-22-225055873.html",
-        "titulo_fuente": "Más turistas y más gasto: Grecia roza los 22.000 millones de euros en ingresos turísticos",
-        "capturado": "2026-11-30T01:26:42-05:00"
+        "titulo": "Bonos franceses suben mientras David Lisnard avanza en los sondeos",
+        "url": "https://es.finance.yahoo.com/noticias/repuntan-bonos-franceses-david-lisnard-133437802.html",
+        "titulo_fuente": "Repuntan los bonos franceses mientras David Lisnard sube en las encuestas",
+        "capturado": "2026-12-03T09:32:46-05:00"
       },
       {
-        "titulo": "Por qué OpenAI y Anthropic podrían reservarse sus modelos de IA más potentes",
-        "url": "https://es.finance.yahoo.com/noticias/openai-anthropic-guardarse-modelos-ia-170009612.html",
-        "titulo_fuente": "Por qué OpenAI y Anthropic podrían guardarse sus modelos de IA más potentes",
-        "capturado": "2026-11-30T01:26:42-05:00"
+        "titulo": "Precio de Bitcoin se sitúa donde cerraron sus 3 últimos mercados bajistas: ¿habrá un rally de 128%?",
+        "url": "https://es.finance.yahoo.com/noticias/precio-bitcoin-terminaron-3-mercados-133015856.html",
+        "titulo_fuente": "El precio de Bitcoin está donde terminaron sus últimos 3 mercados bajistas: ¿viene un rally de 128%?",
+        "capturado": "2026-12-03T09:32:46-05:00"
       }
     ]
   }
