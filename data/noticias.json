@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-04T21:16:04-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-05T07:57:18-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Economist": [
       {
@@ -41,6 +41,20 @@
     ],
     "BBC": [
       {
+        "titulo": "En qué consiste el niño que se ahoga, destacado experimento mental de la filosofía contemporánea",
+        "url": "https://www.bbc.com/mundo/articles/crkvxdz5z3vo",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Qué es \"el niño que se ahoga\", uno de los experimentos mentales más influyentes de la filosofía contemporánea",
+        "capturado": "2026-12-05T07:57:18-05:00"
+      },
+      {
+        "titulo": "Causas del auge de restaurantes de carne a la parrilla que ostenta el hermético régimen de Corea del Norte",
+        "url": "https://www.bbc.com/mundo/articles/c3pw4v8ql1eko",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
+        "capturado": "2026-12-05T07:57:18-05:00"
+      },
+      {
         "titulo": "El destino del patrimonio de más de US$150.000 millones que dejó Warren Buffett",
         "url": "https://www.bbc.com/mundo/articles/cm93rn6enwleo",
         "publicacion": "2026-12-03",
@@ -60,52 +74,38 @@
         "publicacion": "2026-12-02",
         "titulo_fuente": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
         "capturado": "2026-12-04T03:51:50-05:00"
-      },
-      {
-        "titulo": "Así llegó a ser el difunto magnate Warren Buffett el inversionista más exitoso del mundo",
-        "url": "https://www.bbc.com/mundo/articles/cm0rk94lpqv2o",
-        "publicacion": "2026-12-02",
-        "titulo_fuente": "Cómo el fallecido magnate Warren Buffett se convirtió en el \"inversor más exitoso del mundo\"",
-        "capturado": "2026-12-04T03:51:50-05:00"
-      },
-      {
-        "titulo": "Fallece el célebre inversionista y filántropo estadounidense Warren Buffett a sus 96 años",
-        "url": "https://www.bbc.com/mundo/articles/crgqxz33pqy0o",
-        "publicacion": "2026-12-01",
-        "titulo_fuente": "Muere el reconocido inversor y filántropo estadounidense Warren Buffett a los 96 años",
-        "capturado": "2026-12-04T03:51:50-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "Índices de EE. UU. suben levemente tras declaración de Huang y datos macroeconómicos dispares esta semana",
-        "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-ligeramente-212302148.html",
-        "titulo_fuente": "Los índices bursátiles estadounidenses suben ligeramente tras el testimonio de Huang y los datos macroeconómicos de esta semana son mixtos.",
-        "capturado": "2026-12-04T21:16:04-05:00"
+        "titulo": "Ministro de Energía de Catar pretende borrar 2026 tras pérdidas de miles de millones",
+        "url": "https://es.finance.yahoo.com/noticias/ministro-energ%C3%ADa-catar-borrar-2026-122232426.html",
+        "titulo_fuente": "Ministro de Energía de Catar quiere borrar 2026 tras pérdidas de miles de millones",
+        "capturado": "2026-12-05T07:57:18-05:00"
       },
       {
-        "titulo": "Actualización: Índices de EE. UU. bajan por caída tecnológica tras especulaciones sobre ingresos de OpenAI",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-212124280.html",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen a medida que las grandes tecnológicas se desploman tras las especulaciones sobre la desaceleración de los ingresos de OpenAI.",
-        "capturado": "2026-12-04T21:16:04-05:00"
+        "titulo": "Billetera de Satoshi transfiere 50 BTC de 2009: ¿se trata realmente de él?",
+        "url": "https://es.finance.yahoo.com/noticias/wallet-satoshi-mueve-50-btc-114438003.html",
+        "titulo_fuente": "Wallet de Satoshi mueve 50 BTC de 2009: ¿es realmente él?",
+        "capturado": "2026-12-05T07:57:18-05:00"
       },
       {
-        "titulo": "Exxon examinó proyecto petrolero en Venezuela en el cual China participa, según fuentes",
-        "url": "https://es.finance.yahoo.com/noticias/exxon-inspeccion%C3%B3-proyecto-petrolero-venezuela-210029332.html",
-        "titulo_fuente": "Exxon inspeccionó proyecto petrolero en Venezuela en que China tiene participación: fuentes",
-        "capturado": "2026-12-04T21:16:04-05:00"
+        "titulo": "¿Es Nvidia el próximo Enron? El título cae tras su primer reporte fallido en 20 años",
+        "url": "https://es.finance.yahoo.com/noticias/nvidia-enron-acci%C3%B3n-desploma-informe-113236646.html",
+        "titulo_fuente": "¿Es Nvidia el próximo Enron? La acción se desploma tras su primer informe fallido en 20 años",
+        "capturado": "2026-12-05T07:57:18-05:00"
       },
       {
-        "titulo": "Brasil recibe primer despacho de etanol ante reducidas existencias, según Argus",
-        "url": "https://es.finance.yahoo.com/noticias/brasil-recibe-cargamento-etanol-contexto-204336643.html",
-        "titulo_fuente": "Brasil recibe primer cargamento de etanol en contexto de bajos niveles de existencias, según Argus",
-        "capturado": "2026-12-04T21:16:04-05:00"
+        "titulo": "Países Bajos, Austria y Dinamarca lideran el alquiler de vivienda social en Europa",
+        "url": "https://es.finance.yahoo.com/noticias/pa%C3%ADses-bajos-austria-dinamarca-encabezan-055743624.html",
+        "titulo_fuente": "Los Países Bajos, Austria y Dinamarca encabezan la vivienda social en alquiler en Europa",
+        "capturado": "2026-12-05T07:57:18-05:00"
       },
       {
-        "titulo": "Nuevo informe revela hallazgo secreto de cifrado tras explosiva aseveración de Martin Shkreli sobre P=BQP",
-        "url": "https://es.finance.yahoo.com/noticias/informe-revela-descubrimiento-secreto-cifrado-202739310.html",
-        "titulo_fuente": "Nuevo informe revela descubrimiento secreto de cifrado mientras Martin Shkreli hace explosiva afirmación de que P=BQP",
-        "capturado": "2026-12-04T21:16:04-05:00"
+        "titulo": "El alcista de Bitcoin Willy Woo vende el 80% de sus tenencias meses tras declarar el piso",
+        "url": "https://es.finance.yahoo.com/noticias/alcista-bitcoin-willy-woo-vende-071108997.html",
+        "titulo_fuente": "El alcista de Bitcoin Willy Woo vende el 80% de sus holdings meses después de declarar el suelo",
+        "capturado": "2026-12-05T07:57:18-05:00"
       }
     ]
   }
