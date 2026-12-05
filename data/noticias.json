@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T13:45:22-05:00",
+  "actualizado": "2026-12-04T21:16:04-05:00",
   "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Christine Lagarde fue designada presidenta del Foro Económico Mundial",
-        "url": "https://es.finance.yahoo.com/noticias/christine-lagarde-elegida-presidenta-foro-180114339.html",
-        "titulo_fuente": "Christine Lagarde es elegida presidenta del Foro Económico Mundial",
-        "capturado": "2026-12-04T13:45:22-05:00"
+        "titulo": "Índices de EE. UU. suben levemente tras declaración de Huang y datos macroeconómicos dispares esta semana",
+        "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-ligeramente-212302148.html",
+        "titulo_fuente": "Los índices bursátiles estadounidenses suben ligeramente tras el testimonio de Huang y los datos macroeconómicos de esta semana son mixtos.",
+        "capturado": "2026-12-04T21:16:04-05:00"
       },
       {
-        "titulo": "Se revertirán contratos petroleros fuera de la ley en Venezuela según asesor energético opositor",
-        "url": "https://es.finance.yahoo.com/noticias/contratos-petroleros-venezuela-est%C3%A9n-ley-165908666.html",
-        "titulo_fuente": "Contratos petroleros Venezuela que estén fuera de la ley se revertirán: asesor energía opositor",
-        "capturado": "2026-12-04T13:45:22-05:00"
+        "titulo": "Actualización: Índices de EE. UU. bajan por caída tecnológica tras especulaciones sobre ingresos de OpenAI",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-212124280.html",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen a medida que las grandes tecnológicas se desploman tras las especulaciones sobre la desaceleración de los ingresos de OpenAI.",
+        "capturado": "2026-12-04T21:16:04-05:00"
       },
       {
-        "titulo": "Inesperado dato laboral en Estados Unidos no frenará a la Fed: ¿qué pasará ahora con Bitcoin, oro y acciones?",
-        "url": "https://es.finance.yahoo.com/noticias/sorpresivo-dato-empleo-estados-unidos-163419890.html",
-        "titulo_fuente": "El sorpresivo dato de empleo en Estados Unidos no detendrá a la Fed: ¿qué pasará ahora con Bitcoin, el oro y las acciones?",
-        "capturado": "2026-12-04T13:45:22-05:00"
+        "titulo": "Exxon examinó proyecto petrolero en Venezuela en el cual China participa, según fuentes",
+        "url": "https://es.finance.yahoo.com/noticias/exxon-inspeccion%C3%B3-proyecto-petrolero-venezuela-210029332.html",
+        "titulo_fuente": "Exxon inspeccionó proyecto petrolero en Venezuela en que China tiene participación: fuentes",
+        "capturado": "2026-12-04T21:16:04-05:00"
       },
       {
-        "titulo": "Nagel, del BCE, considera muy alta la inflación y estima probable un incremento de tasas",
-        "url": "https://es.finance.yahoo.com/noticias/nagel-bce-ve-inflaci%C3%B3n-demasiado-160621564.html",
-        "titulo_fuente": "Nagel, del BCE, ve la inflación demasiado elevada y considera probable un alza de tasas",
-        "capturado": "2026-12-04T13:45:22-05:00"
+        "titulo": "Brasil recibe primer despacho de etanol ante reducidas existencias, según Argus",
+        "url": "https://es.finance.yahoo.com/noticias/brasil-recibe-cargamento-etanol-contexto-204336643.html",
+        "titulo_fuente": "Brasil recibe primer cargamento de etanol en contexto de bajos niveles de existencias, según Argus",
+        "capturado": "2026-12-04T21:16:04-05:00"
       },
       {
-        "titulo": "Mercados financieros de Argentina operan con selectividad, impactados por la tendencia externa",
-        "url": "https://es.finance.yahoo.com/noticias/mercados-financieros-argentina-mueven-selectividad-155903608.html",
-        "titulo_fuente": "Mercados financieros de Argentina se mueven con selectividad, impacto de tendencia externa",
-        "capturado": "2026-12-04T13:45:22-05:00"
+        "titulo": "Nuevo informe revela hallazgo secreto de cifrado tras explosiva aseveración de Martin Shkreli sobre P=BQP",
+        "url": "https://es.finance.yahoo.com/noticias/informe-revela-descubrimiento-secreto-cifrado-202739310.html",
+        "titulo_fuente": "Nuevo informe revela descubrimiento secreto de cifrado mientras Martin Shkreli hace explosiva afirmación de que P=BQP",
+        "capturado": "2026-12-04T21:16:04-05:00"
       }
     ]
   }
