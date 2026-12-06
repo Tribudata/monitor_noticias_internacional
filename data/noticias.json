@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-05T16:44:02-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-05T21:58:46-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economist": [
       {
@@ -41,6 +41,13 @@
     ],
     "BBC": [
       {
+        "titulo": "Gráficos ilustran cómo Nvidia se transformó en una máquina de hacer dinero valorada en billones de dólares",
+        "url": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo",
+        "publicacion": "2026-12-05",
+        "titulo_fuente": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
+        "capturado": "2026-12-05T21:58:46-05:00"
+      },
+      {
         "titulo": "El apoyo completo de Trump al líder de Nvidia implica un considerable riesgo político",
         "url": "https://www.bbc.com/mundo/articles/cw24edzp975ro",
         "publicacion": "2026-12-05",
@@ -67,16 +74,15 @@
         "publicacion": "2026-12-03",
         "titulo_fuente": "Dónde irá a parar la herencia de más de US$150.000 millones que dejó Warren Buffett",
         "capturado": "2026-12-04T03:51:50-05:00"
-      },
-      {
-        "titulo": "La forma como Warren Buffett creó su riqueza y sus recomendaciones, Duración 2,03",
-        "url": "https://www.bbc.com/mundo/watch/cvj6l93lzx7eo",
-        "publicacion": "PT2M3S",
-        "titulo_fuente": "Cómo Warren Buffett hizo su fortuna y qué aconsejaba, Duración 2,03",
-        "capturado": "2026-12-04T03:51:50-05:00"
       }
     ],
     "Yahoo": [
+      {
+        "titulo": "El patrón de 4 años de Bitcoin sigue firme: ¿hasta qué punto descendería BTC próximamente?",
+        "url": "https://es.finance.yahoo.com/noticias/ciclo-4-a%C3%B1os-bitcoin-intacto-012157681.html",
+        "titulo_fuente": "El ciclo de 4 años de Bitcoin parece intacto: ¿cuán bajo podría llegar BTC próximamente?",
+        "capturado": "2026-12-05T21:58:46-05:00"
+      },
       {
         "titulo": "Mercedes logra convenio laboral y descarta el cierre de sus plantas en Alemania",
         "url": "https://es.finance.yahoo.com/noticias/mercedes-alcanza-acuerdo-laboral-descarta-190237881.html",
@@ -99,12 +105,6 @@
         "titulo": "XRP podría encarar otro gran retroceso a causa de la deuda institucional",
         "url": "https://es.finance.yahoo.com/noticias/xrp-enfrentar-ca%C3%ADda-deuda-institucional-155131315.html",
         "titulo_fuente": "XRP podría enfrentar otra gran caída por la deuda institucional",
-        "capturado": "2026-12-05T16:44:02-05:00"
-      },
-      {
-        "titulo": "Pausa del tránsito en el estrecho de Ormuz demorará expansión del yacimiento North Field: ministro de Qatar",
-        "url": "https://es.finance.yahoo.com/noticias/interrupci%C3%B3n-tr%C3%A1fico-estrecho-ormuz-retrasar%C3%A1-151640596.html",
-        "titulo_fuente": "Interrupción tráfico en estrecho Ormuz retrasará ampliación del yacimiento North Field: ministro Qatar",
         "capturado": "2026-12-05T16:44:02-05:00"
       }
     ]
