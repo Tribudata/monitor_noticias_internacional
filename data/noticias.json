@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T21:59:54-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-07T09:43:01-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Bitcoin cae del mínimo fijado por Cathie Wood: ¿es factible un próximo nivel de 20.000 dólares?",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-cae-debajo-m%C3%ADnimo-se%C3%B1alado-013000352.html",
-        "titulo_fuente": "Bitcoin cae por debajo del mínimo señalado por Cathie Wood: ¿es posible un próximo mínimo de 20,000 dólares?",
-        "capturado": "2026-12-06T21:59:54-05:00"
+        "titulo": "ETF y futuros accionarios bajan antes del lunes tras retraso documental de Nvidia que eleva dudas sobre la IA",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-141801245.html",
+        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del lunes, ya que el retraso en la presentación de documentos de Nvidia aumenta la preocupación por la IA.",
+        "capturado": "2026-12-07T09:43:01-05:00"
       },
       {
-        "titulo": "La NSA sopesa límites a la criptografía con IA por temores en la economía digital global",
-        "url": "https://es.finance.yahoo.com/noticias/nsa-eval%C3%BAa-l%C3%ADmites-criptograf%C3%ADa-ia-005637601.html",
-        "titulo_fuente": "La NSA evalúa límites a la criptografía con IA ante crecientes temores para la economía digital global",
-        "capturado": "2026-12-06T21:59:54-05:00"
+        "titulo": "Actualización: Futuros de EE.UU. caen mayormente antes de abrir ante decisión de tasas de la Fed esta semana",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-registran-135415124.html",
+        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses registran mayoritariamente pérdidas antes de la apertura del mercado, mientras los operadores anticipan la decisión de la Reserva Federal sobre las tasas de interés esta semana.",
+        "capturado": "2026-12-07T09:43:01-05:00"
       },
       {
-        "titulo": "El trading 23/5 entra a Nasdaq y NYSE Arca, pero persisten dudas sobre la liquidez nocturna",
-        "url": "https://es.finance.yahoo.com/noticias/trading-23-5-llega-nasdaq-233700528.html",
-        "titulo_fuente": "El trading 23/5 llega a Nasdaq y NYSE Arca, pero persisten los temores sobre la liquidez nocturna",
-        "capturado": "2026-12-06T21:59:54-05:00"
+        "titulo": "MicroStrategy adquiere Bitcoin a su nivel de precio más bajo desde 2024",
+        "url": "https://es.finance.yahoo.com/noticias/microstrategy-compra-bitcoin-precio-2024-130553421.html",
+        "titulo_fuente": "MicroStrategy compra Bitcoin a su precio más bajo desde 2024",
+        "capturado": "2026-12-07T09:43:01-05:00"
       },
       {
-        "titulo": "Cramer sostiene que Jensen Huang requiere el perdón de Trump para seguir al frente de Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/cramer-jensen-huang-necesita-perd%C3%B3n-230000878.html",
-        "titulo_fuente": "Cramer dice que Jensen Huang necesita un perdón de Trump para seguir dirigiendo Nvidia",
-        "capturado": "2026-12-06T21:59:54-05:00"
+        "titulo": "Futuros de EE.UU. caen mayormente antes de abrir ante la decisión de tasas de la Reserva Federal esta semana",
+        "url": "https://es.finance.yahoo.com/noticias/futuros-acciones-estadounidenses-registran-mayor%C3%ADa-130429910.html",
+        "titulo_fuente": "Los futuros de las acciones estadounidenses registran en su mayoría pérdidas antes de la apertura del mercado, mientras los operadores anticipan la decisión de la Reserva Federal sobre las tasas de interés esta semana.",
+        "capturado": "2026-12-07T09:43:01-05:00"
       },
       {
-        "titulo": "De qué forma un fondo de efectivo francés superó al fondo tokenizado principal de BlackRock",
-        "url": "https://es.finance.yahoo.com/noticias/fondo-efectivo-franc%C3%A9s-super%C3%B3-fondo-221928827.html",
-        "titulo_fuente": "Cómo un fondo de efectivo francés superó al fondo tokenizado principal de BlackRock",
-        "capturado": "2026-12-06T21:59:54-05:00"
+        "titulo": "Le Pen sostiene que un presupuesto deficiente para 2027 es preferible a no contar con ninguno",
+        "url": "https://es.finance.yahoo.com/noticias/pen-mal-presupuesto-2027-124835251.html",
+        "titulo_fuente": "Le Pen dice que un \"mal\" presupuesto para 2027 es mejor que no tener ninguno",
+        "capturado": "2026-12-07T09:43:01-05:00"
       }
     ]
   }
