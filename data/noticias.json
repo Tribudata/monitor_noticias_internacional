@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-07T23:49:19-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-08T12:43:11-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Economist": [
       {
@@ -41,6 +41,20 @@
     ],
     "BBC": [
       {
+        "titulo": "Por qué hay quienes publican sus fracasos en LinkedIn pidiendo felicitaciones por 500 rechazos laborales",
+        "url": "https://www.bbc.com/mundo/articles/ckqx5djw5zjwo",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "\"Felicítenme por mis 500 rechazos laborales\": ¿por qué hay gente que comparte sus fracasos en LinkedIn?",
+        "capturado": "2026-12-08T12:43:11-05:00"
+      },
+      {
+        "titulo": "Efecto de la deuda del 242% del PIB admitida por el chavismo en la recuperación económica de Venezuela",
+        "url": "https://www.bbc.com/mundo/articles/crkgv1522zqjo",
+        "publicacion": "2026-12-07",
+        "titulo_fuente": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
+        "capturado": "2026-12-08T12:43:11-05:00"
+      },
+      {
         "titulo": "7 claves de Warren Buffett, magnate que invirtió a los 11 años y se retiró con más de US$150 mil millones",
         "url": "https://www.bbc.com/mundo/articles/ck879lwv4g08o",
         "publicacion": "2026-12-06",
@@ -60,52 +74,38 @@
         "publicacion": "2026-12-05",
         "titulo_fuente": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
         "capturado": "2026-12-05T16:44:02-05:00"
-      },
-      {
-        "titulo": "En qué consiste el niño que se ahoga, destacado experimento mental de la filosofía contemporánea",
-        "url": "https://www.bbc.com/mundo/articles/crkvxdz5z3vo",
-        "publicacion": "2026-12-05",
-        "titulo_fuente": "Qué es \"el niño que se ahoga\", uno de los experimentos mentales más influyentes de la filosofía contemporánea",
-        "capturado": "2026-12-05T07:57:18-05:00"
-      },
-      {
-        "titulo": "Causas del auge de restaurantes de carne a la parrilla que ostenta el hermético régimen de Corea del Norte",
-        "url": "https://www.bbc.com/mundo/articles/c3pw4v8ql1eko",
-        "publicacion": "2026-12-05",
-        "titulo_fuente": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
-        "capturado": "2026-12-05T07:57:18-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "Por qué no se concretó la integración de Tesla y SpaceX y qué viene para las dos firmas",
-        "url": "https://es.finance.yahoo.com/noticias/fracas%C3%B3-fusi%C3%B3n-tesla-spacex-ambas-040000100.html",
-        "titulo_fuente": "Por qué fracasó la fusión entre Tesla y SpaceX y qué sigue para ambas",
-        "capturado": "2026-12-07T23:49:19-05:00"
+        "titulo": "Compras de cobre de EEUU logran un récord en octubre y registran su máximo anual en 10 meses",
+        "url": "https://es.finance.yahoo.com/noticias/importaciones-cobre-eeuu-disparan-r%C3%A9cord-171106414.html",
+        "titulo_fuente": "Importaciones de cobre de EEUU se disparan a un récord en octubre, anotan su máximo anual en 10 meses",
+        "capturado": "2026-12-08T12:43:11-05:00"
       },
       {
-        "titulo": "Tras 3 mejoras previas en Bitcoin: ¿Podrá SHRINCS mitigar la amenaza cuántica en 2028?",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-3-actualizaciones-importantes-shrincs-030000131.html",
-        "titulo_fuente": "Bitcoin tuvo 3 actualizaciones importantes antes: ¿Podrá SHRINCS enfrentar el riesgo cuántico en 2028?",
-        "capturado": "2026-12-07T23:49:19-05:00"
+        "titulo": "La SEC da paso a que los brókeres custodien criptomonedas con nueva propuesta de reglas financieras",
+        "url": "https://es.finance.yahoo.com/noticias/sec-abre-camino-br%C3%B3keres-custodien-164414497.html",
+        "titulo_fuente": "La SEC abre camino para que los brókeres custodien criptomonedas con nueva propuesta de reglas financieras",
+        "capturado": "2026-12-08T12:43:11-05:00"
       },
       {
-        "titulo": "La acción de Eli Lilly casi no reacciona a recompra de 30 mil millones de dólares tras alza de 33%",
-        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-eli-lilly-mueve-recompra-021529346.html",
-        "titulo_fuente": "La acción de Eli Lilly apenas se mueve tras recompra de 30 mil millones de dólares después de un rally del 33%",
-        "capturado": "2026-12-07T23:49:19-05:00"
+        "titulo": "La regla cripto para los 401(k) de Trump es definitiva, pero los ahorradores deberán esperar",
+        "url": "https://es.finance.yahoo.com/noticias/norma-cripto-401-k-trump-160445752.html",
+        "titulo_fuente": "La norma cripto para los 401(k) de Trump es definitiva, pero los ahorradores tendrán que esperar",
+        "capturado": "2026-12-08T12:43:11-05:00"
       },
       {
-        "titulo": "Michael Burry reconoce fallo de valoración y halla solo un título bajo su precio de compra",
-        "url": "https://es.finance.yahoo.com/noticias/michael-burry-admite-error-valoraci%C3%B3n-015543987.html",
-        "titulo_fuente": "Michael Burry admite error de valoración y encuentra solo una acción por debajo de su precio de compra",
-        "capturado": "2026-12-07T23:49:19-05:00"
+        "titulo": "Morgan Stanley afirma que inició un nuevo mercado alcista de acciones: ¿logrará sobrevivir a la Fed?",
+        "url": "https://es.finance.yahoo.com/noticias/morgan-stanley-comenzado-mercado-alcista-160000530.html",
+        "titulo_fuente": "Morgan Stanley dice que ha comenzado un nuevo mercado alcista de acciones: ¿podrá sobrevivir a la Fed?",
+        "capturado": "2026-12-08T12:43:11-05:00"
       },
       {
-        "titulo": "¿El boom de la IA estimula el dólar fuerte que actualmente presiona a los mercados?",
-        "url": "https://es.finance.yahoo.com/noticias/auge-ia-impulsando-d%C3%B3lar-fuerte-004650162.html",
-        "titulo_fuente": "¿El auge de la IA está impulsando el dólar fuerte que ahora está presionando a los mercados?",
-        "capturado": "2026-12-07T23:49:19-05:00"
+        "titulo": "Marine Le Pen se compromete a eliminar las comisiones bancarias abusivas en Francia",
+        "url": "https://es.finance.yahoo.com/noticias/marine-pen-promete-frenar-comisiones-154652727.html",
+        "titulo_fuente": "Marine Le Pen promete acabar con las comisiones bancarias abusivas en Francia",
+        "capturado": "2026-12-08T12:43:11-05:00"
       }
     ]
   }
