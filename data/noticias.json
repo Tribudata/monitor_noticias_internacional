@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-07T09:43:01-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-07T23:49:19-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Economist": [
+      {
+        "titulo": "Los mercados accionarios hacen caso omiso a Trump en materia de aranceles",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+        "publicacion": "Mon, 07 Dec 2026 21:49:59 +0000",
+        "titulo_fuente": "Stock markets are tuning out Trump on tariffs",
+        "capturado": "2026-12-07T23:49:19-05:00"
+      },
       {
         "titulo": "Valorar el mercado accionario se ha vuelto imposible",
         "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
@@ -29,13 +36,6 @@
         "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
         "publicacion": "Thu, 03 Dec 2026 10:19:15 +0000",
         "titulo_fuente": "Diversifying supply chains is hard—just ask Europe",
-        "capturado": "2026-12-04T03:51:50-05:00"
-      },
-      {
-        "titulo": "Un análisis del notable historial de Warren Buffett",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
-        "publicacion": "Wed, 02 Dec 2026 22:49:25 +0000",
-        "titulo_fuente": "Unpacking Warren Buffett’s remarkable record",
         "capturado": "2026-12-04T03:51:50-05:00"
       }
     ],
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "ETF y futuros accionarios bajan antes del lunes tras retraso documental de Nvidia que eleva dudas sobre la IA",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-futuros-renta-141801245.html",
-        "titulo_fuente": "Los fondos cotizados en bolsa y los futuros de renta variable bajan antes de la apertura del lunes, ya que el retraso en la presentación de documentos de Nvidia aumenta la preocupación por la IA.",
-        "capturado": "2026-12-07T09:43:01-05:00"
+        "titulo": "Por qué no se concretó la integración de Tesla y SpaceX y qué viene para las dos firmas",
+        "url": "https://es.finance.yahoo.com/noticias/fracas%C3%B3-fusi%C3%B3n-tesla-spacex-ambas-040000100.html",
+        "titulo_fuente": "Por qué fracasó la fusión entre Tesla y SpaceX y qué sigue para ambas",
+        "capturado": "2026-12-07T23:49:19-05:00"
       },
       {
-        "titulo": "Actualización: Futuros de EE.UU. caen mayormente antes de abrir ante decisión de tasas de la Fed esta semana",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-futuros-acciones-estadounidenses-registran-135415124.html",
-        "titulo_fuente": "Actualización: Los futuros de las acciones estadounidenses registran mayoritariamente pérdidas antes de la apertura del mercado, mientras los operadores anticipan la decisión de la Reserva Federal sobre las tasas de interés esta semana.",
-        "capturado": "2026-12-07T09:43:01-05:00"
+        "titulo": "Tras 3 mejoras previas en Bitcoin: ¿Podrá SHRINCS mitigar la amenaza cuántica en 2028?",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-3-actualizaciones-importantes-shrincs-030000131.html",
+        "titulo_fuente": "Bitcoin tuvo 3 actualizaciones importantes antes: ¿Podrá SHRINCS enfrentar el riesgo cuántico en 2028?",
+        "capturado": "2026-12-07T23:49:19-05:00"
       },
       {
-        "titulo": "MicroStrategy adquiere Bitcoin a su nivel de precio más bajo desde 2024",
-        "url": "https://es.finance.yahoo.com/noticias/microstrategy-compra-bitcoin-precio-2024-130553421.html",
-        "titulo_fuente": "MicroStrategy compra Bitcoin a su precio más bajo desde 2024",
-        "capturado": "2026-12-07T09:43:01-05:00"
+        "titulo": "La acción de Eli Lilly casi no reacciona a recompra de 30 mil millones de dólares tras alza de 33%",
+        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-eli-lilly-mueve-recompra-021529346.html",
+        "titulo_fuente": "La acción de Eli Lilly apenas se mueve tras recompra de 30 mil millones de dólares después de un rally del 33%",
+        "capturado": "2026-12-07T23:49:19-05:00"
       },
       {
-        "titulo": "Futuros de EE.UU. caen mayormente antes de abrir ante la decisión de tasas de la Reserva Federal esta semana",
-        "url": "https://es.finance.yahoo.com/noticias/futuros-acciones-estadounidenses-registran-mayor%C3%ADa-130429910.html",
-        "titulo_fuente": "Los futuros de las acciones estadounidenses registran en su mayoría pérdidas antes de la apertura del mercado, mientras los operadores anticipan la decisión de la Reserva Federal sobre las tasas de interés esta semana.",
-        "capturado": "2026-12-07T09:43:01-05:00"
+        "titulo": "Michael Burry reconoce fallo de valoración y halla solo un título bajo su precio de compra",
+        "url": "https://es.finance.yahoo.com/noticias/michael-burry-admite-error-valoraci%C3%B3n-015543987.html",
+        "titulo_fuente": "Michael Burry admite error de valoración y encuentra solo una acción por debajo de su precio de compra",
+        "capturado": "2026-12-07T23:49:19-05:00"
       },
       {
-        "titulo": "Le Pen sostiene que un presupuesto deficiente para 2027 es preferible a no contar con ninguno",
-        "url": "https://es.finance.yahoo.com/noticias/pen-mal-presupuesto-2027-124835251.html",
-        "titulo_fuente": "Le Pen dice que un \"mal\" presupuesto para 2027 es mejor que no tener ninguno",
-        "capturado": "2026-12-07T09:43:01-05:00"
+        "titulo": "¿El boom de la IA estimula el dólar fuerte que actualmente presiona a los mercados?",
+        "url": "https://es.finance.yahoo.com/noticias/auge-ia-impulsando-d%C3%B3lar-fuerte-004650162.html",
+        "titulo_fuente": "¿El auge de la IA está impulsando el dólar fuerte que ahora está presionando a los mercados?",
+        "capturado": "2026-12-07T23:49:19-05:00"
       }
     ]
   }
