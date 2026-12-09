@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-08T22:17:37-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-09T12:39:27-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Economist": [
       {
@@ -41,6 +41,13 @@
     ],
     "BBC": [
       {
+        "titulo": "Irán inicia confinamiento y cierra escuelas y oficinas ante brote de gripe y falta de combustible",
+        "url": "https://www.bbc.com/mundo/articles/c6wy92e1v297o",
+        "publicacion": "2026-12-09",
+        "titulo_fuente": "Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible",
+        "capturado": "2026-12-09T12:39:27-05:00"
+      },
+      {
         "titulo": "La cotidianidad en Siria dos años después del derrocamiento de Assad, Duración 1,30",
         "url": "https://www.bbc.com/mundo/watch/cry862jv02y9o",
         "publicacion": "PT1M30S",
@@ -67,45 +74,38 @@
         "publicacion": "2026-12-07",
         "titulo_fuente": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
         "capturado": "2026-12-08T12:43:11-05:00"
-      },
-      {
-        "titulo": "7 claves de Warren Buffett, magnate que invirtió a los 11 años y se retiró con más de US$150 mil millones",
-        "url": "https://www.bbc.com/mundo/articles/ck879lwv4g08o",
-        "publicacion": "2026-12-06",
-        "titulo_fuente": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
-        "capturado": "2026-12-06T07:54:00-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "Benjamin Cowen pide no adivinar el piso de Bitcoin y revela su plan",
-        "url": "https://es.finance.yahoo.com/noticias/deja-intentar-predecir-suelo-bitcoin-023000229.html",
-        "titulo_fuente": "Deja de intentar predecir el suelo de Bitcoin, dice Benjamin Cowen: este es su plan",
-        "capturado": "2026-12-08T22:17:37-05:00"
+        "titulo": "EEUU sopesa ley con mayores restricciones tecnológicas a China tras escándalo de Nvidia",
+        "url": "https://es.finance.yahoo.com/noticias/eeuu-ley-restricciones-tecnol%C3%B3gicas-china-164127635.html",
+        "titulo_fuente": "EEUU considera una ley con más restricciones tecnológicas a China tras el escándalo de Nvidia",
+        "capturado": "2026-12-09T12:39:27-05:00"
       },
       {
-        "titulo": "Ethereum entra en modo guerra cuántica rumbo al primer trimestre de 2027 mientras ETH no se mueve",
-        "url": "https://es.finance.yahoo.com/noticias/ethereum-entra-modo-guerra-cu%C3%A1ntica-020500372.html",
-        "titulo_fuente": "Ethereum entra en “modo guerra” cuántica con objetivo para el primer trimestre de 2027. ETH no se mueve",
-        "capturado": "2026-12-08T22:17:37-05:00"
+        "titulo": "Comisión de Nueva Zelanda pide a Airbus corregir interruptor de emergencia por falla de motor en vuelo",
+        "url": "https://es.finance.yahoo.com/noticias/comisi%C3%B3n-zelanda-insta-airbus-solucionar-161515627.html",
+        "titulo_fuente": "La Comisión de Nueva Zelanda insta a Airbus a solucionar el defecto del interruptor de emergencia vinculado a la falla del motor en pleno vuelo.",
+        "capturado": "2026-12-09T12:39:27-05:00"
       },
       {
-        "titulo": "Trump exige no subir las tasas cuando la probabilidad llega al 100% en el día de la decisión",
-        "url": "https://es.finance.yahoo.com/noticias/trump-exige-suban-tasas-probabilidades-005430064.html",
-        "titulo_fuente": "Trump exige que no suban las tasas mientras las probabilidades llegan al 100% en el día de la decisión",
-        "capturado": "2026-12-08T22:17:37-05:00"
+        "titulo": "Web Summit logra ingresos récord de 101 millones de euros en 2025 y casi sextuplica la cifra de 2020",
+        "url": "https://es.finance.yahoo.com/noticias/web-summit-alcanza-ingresos-r%C3%A9cord-150149462.html",
+        "titulo_fuente": "Web Summit alcanza ingresos récord de 101 millones de euros en 2025, casi sextuplica 2020",
+        "capturado": "2026-12-09T12:39:27-05:00"
       },
       {
-        "titulo": "Analista de Bloomberg advierte que Bitcoin causaría una caída más amplia en el oro y las acciones",
-        "url": "https://es.finance.yahoo.com/noticias/analista-bloomberg-advierte-bitcoin-provocar-004942981.html",
-        "titulo_fuente": "Analista de Bloomberg advierte que Bitcoin podría provocar una caída más amplia en el oro y las acciones",
-        "capturado": "2026-12-08T22:17:37-05:00"
+        "titulo": "Un fallo en Binance facilitó que terceros leyeran más de 63.000 alertas de usuarios",
+        "url": "https://es.finance.yahoo.com/noticias/falla-binance-permiti%C3%B3-externos-leer-152356559.html",
+        "titulo_fuente": "Falla en Binance permitió a externos leer más de 63.000 alertas de usuarios",
+        "capturado": "2026-12-09T12:39:27-05:00"
       },
       {
-        "titulo": "¿Se desplomará XRP de nuevo? Un indicador clave de liquidez llega a su punto más bajo desde 2019",
-        "url": "https://es.finance.yahoo.com/noticias/xrp-desplomarse-indicador-clave-liquidez-235142222.html",
-        "titulo_fuente": "¿Podría XRP desplomarse otra vez? Un indicador clave de liquidez acaba de alcanzar su nivel más bajo desde 2019",
-        "capturado": "2026-12-08T22:17:37-05:00"
+        "titulo": "Venta de viviendas usadas en EEUU se reduce en noviembre a su mínimo de casi 16 años y medio",
+        "url": "https://es.finance.yahoo.com/noticias/ventas-casas-usadas-eeuu-caen-151538708.html",
+        "titulo_fuente": "Ventas de casas usadas en EEUU caen en noviembre a mínimo de casi 16 años y medio",
+        "capturado": "2026-12-09T12:39:27-05:00"
       }
     ]
   }
