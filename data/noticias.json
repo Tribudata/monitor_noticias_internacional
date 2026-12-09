@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-08T12:43:11-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-08T22:17:37-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Economist": [
+      {
+        "titulo": "¿Realmente murió el bitcoin esta vez?",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+        "publicacion": "Tue, 08 Dec 2026 19:02:14 +0000",
+        "titulo_fuente": "Is bitcoin dead, for real this time?",
+        "capturado": "2026-12-08T22:17:37-05:00"
+      },
       {
         "titulo": "Los mercados accionarios hacen caso omiso a Trump en materia de aranceles",
         "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
@@ -30,16 +37,23 @@
         "publicacion": "Thu, 03 Dec 2026 10:23:19 +0000",
         "titulo_fuente": "Is OPEC about to implode?",
         "capturado": "2026-12-04T03:51:50-05:00"
-      },
-      {
-        "titulo": "Diversificar las cadenas de suministro es difícil: solo basta ver a Europa",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
-        "publicacion": "Thu, 03 Dec 2026 10:19:15 +0000",
-        "titulo_fuente": "Diversifying supply chains is hard—just ask Europe",
-        "capturado": "2026-12-04T03:51:50-05:00"
       }
     ],
     "BBC": [
+      {
+        "titulo": "La cotidianidad en Siria dos años después del derrocamiento de Assad, Duración 1,30",
+        "url": "https://www.bbc.com/mundo/watch/cry862jv02y9o",
+        "publicacion": "PT1M30S",
+        "titulo_fuente": "La vida en Siria dos años después de la caída de Assad, Duración 1,30",
+        "capturado": "2026-12-08T22:17:37-05:00"
+      },
+      {
+        "titulo": "Directivo acusado en EE.UU. por desviar a China chips de Nvidia por miles de millones de dólares",
+        "url": "https://www.bbc.com/mundo/articles/c623j2m4g83jo",
+        "publicacion": "2026-12-08",
+        "titulo_fuente": "El ejecutivo acusado en EE.UU. de desviar chips de Nvidia a China valorados en miles de millones de dólares",
+        "capturado": "2026-12-08T22:17:37-05:00"
+      },
       {
         "titulo": "Por qué hay quienes publican sus fracasos en LinkedIn pidiendo felicitaciones por 500 rechazos laborales",
         "url": "https://www.bbc.com/mundo/articles/ckqx5djw5zjwo",
@@ -60,52 +74,38 @@
         "publicacion": "2026-12-06",
         "titulo_fuente": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
         "capturado": "2026-12-06T07:54:00-05:00"
-      },
-      {
-        "titulo": "Gráficos ilustran cómo Nvidia se transformó en una máquina de hacer dinero valorada en billones de dólares",
-        "url": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo",
-        "publicacion": "2026-12-05",
-        "titulo_fuente": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
-        "capturado": "2026-12-05T21:58:46-05:00"
-      },
-      {
-        "titulo": "El apoyo completo de Trump al líder de Nvidia implica un considerable riesgo político",
-        "url": "https://www.bbc.com/mundo/articles/cw24edzp975ro",
-        "publicacion": "2026-12-05",
-        "titulo_fuente": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
-        "capturado": "2026-12-05T16:44:02-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "Compras de cobre de EEUU logran un récord en octubre y registran su máximo anual en 10 meses",
-        "url": "https://es.finance.yahoo.com/noticias/importaciones-cobre-eeuu-disparan-r%C3%A9cord-171106414.html",
-        "titulo_fuente": "Importaciones de cobre de EEUU se disparan a un récord en octubre, anotan su máximo anual en 10 meses",
-        "capturado": "2026-12-08T12:43:11-05:00"
+        "titulo": "Benjamin Cowen pide no adivinar el piso de Bitcoin y revela su plan",
+        "url": "https://es.finance.yahoo.com/noticias/deja-intentar-predecir-suelo-bitcoin-023000229.html",
+        "titulo_fuente": "Deja de intentar predecir el suelo de Bitcoin, dice Benjamin Cowen: este es su plan",
+        "capturado": "2026-12-08T22:17:37-05:00"
       },
       {
-        "titulo": "La SEC da paso a que los brókeres custodien criptomonedas con nueva propuesta de reglas financieras",
-        "url": "https://es.finance.yahoo.com/noticias/sec-abre-camino-br%C3%B3keres-custodien-164414497.html",
-        "titulo_fuente": "La SEC abre camino para que los brókeres custodien criptomonedas con nueva propuesta de reglas financieras",
-        "capturado": "2026-12-08T12:43:11-05:00"
+        "titulo": "Ethereum entra en modo guerra cuántica rumbo al primer trimestre de 2027 mientras ETH no se mueve",
+        "url": "https://es.finance.yahoo.com/noticias/ethereum-entra-modo-guerra-cu%C3%A1ntica-020500372.html",
+        "titulo_fuente": "Ethereum entra en “modo guerra” cuántica con objetivo para el primer trimestre de 2027. ETH no se mueve",
+        "capturado": "2026-12-08T22:17:37-05:00"
       },
       {
-        "titulo": "La regla cripto para los 401(k) de Trump es definitiva, pero los ahorradores deberán esperar",
-        "url": "https://es.finance.yahoo.com/noticias/norma-cripto-401-k-trump-160445752.html",
-        "titulo_fuente": "La norma cripto para los 401(k) de Trump es definitiva, pero los ahorradores tendrán que esperar",
-        "capturado": "2026-12-08T12:43:11-05:00"
+        "titulo": "Trump exige no subir las tasas cuando la probabilidad llega al 100% en el día de la decisión",
+        "url": "https://es.finance.yahoo.com/noticias/trump-exige-suban-tasas-probabilidades-005430064.html",
+        "titulo_fuente": "Trump exige que no suban las tasas mientras las probabilidades llegan al 100% en el día de la decisión",
+        "capturado": "2026-12-08T22:17:37-05:00"
       },
       {
-        "titulo": "Morgan Stanley afirma que inició un nuevo mercado alcista de acciones: ¿logrará sobrevivir a la Fed?",
-        "url": "https://es.finance.yahoo.com/noticias/morgan-stanley-comenzado-mercado-alcista-160000530.html",
-        "titulo_fuente": "Morgan Stanley dice que ha comenzado un nuevo mercado alcista de acciones: ¿podrá sobrevivir a la Fed?",
-        "capturado": "2026-12-08T12:43:11-05:00"
+        "titulo": "Analista de Bloomberg advierte que Bitcoin causaría una caída más amplia en el oro y las acciones",
+        "url": "https://es.finance.yahoo.com/noticias/analista-bloomberg-advierte-bitcoin-provocar-004942981.html",
+        "titulo_fuente": "Analista de Bloomberg advierte que Bitcoin podría provocar una caída más amplia en el oro y las acciones",
+        "capturado": "2026-12-08T22:17:37-05:00"
       },
       {
-        "titulo": "Marine Le Pen se compromete a eliminar las comisiones bancarias abusivas en Francia",
-        "url": "https://es.finance.yahoo.com/noticias/marine-pen-promete-frenar-comisiones-154652727.html",
-        "titulo_fuente": "Marine Le Pen promete acabar con las comisiones bancarias abusivas en Francia",
-        "capturado": "2026-12-08T12:43:11-05:00"
+        "titulo": "¿Se desplomará XRP de nuevo? Un indicador clave de liquidez llega a su punto más bajo desde 2019",
+        "url": "https://es.finance.yahoo.com/noticias/xrp-desplomarse-indicador-clave-liquidez-235142222.html",
+        "titulo_fuente": "¿Podría XRP desplomarse otra vez? Un indicador clave de liquidez acaba de alcanzar su nivel más bajo desde 2019",
+        "capturado": "2026-12-08T22:17:37-05:00"
       }
     ]
   }
