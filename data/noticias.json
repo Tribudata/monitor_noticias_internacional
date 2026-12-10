@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T12:39:27-05:00",
+  "actualizado": "2026-12-10T02:22:08-05:00",
   "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Economist": [
@@ -41,6 +41,13 @@
     ],
     "BBC": [
       {
+        "titulo": "Causas del nuevo alza de tasas de interés de la Reserva Federal en EE. UU. pese a la firme oposición de Trump",
+        "url": "https://www.bbc.com/mundo/articles/cqgm3pmjd8ngo",
+        "publicacion": "2026-12-09",
+        "titulo_fuente": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
+        "capturado": "2026-12-10T02:22:08-05:00"
+      },
+      {
         "titulo": "Irán inicia confinamiento y cierra escuelas y oficinas ante brote de gripe y falta de combustible",
         "url": "https://www.bbc.com/mundo/articles/c6wy92e1v297o",
         "publicacion": "2026-12-09",
@@ -67,45 +74,38 @@
         "publicacion": "2026-12-08",
         "titulo_fuente": "\"Felicítenme por mis 500 rechazos laborales\": ¿por qué hay gente que comparte sus fracasos en LinkedIn?",
         "capturado": "2026-12-08T12:43:11-05:00"
-      },
-      {
-        "titulo": "Efecto de la deuda del 242% del PIB admitida por el chavismo en la recuperación económica de Venezuela",
-        "url": "https://www.bbc.com/mundo/articles/crkgv1522zqjo",
-        "publicacion": "2026-12-07",
-        "titulo_fuente": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
-        "capturado": "2026-12-08T12:43:11-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "EEUU sopesa ley con mayores restricciones tecnológicas a China tras escándalo de Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/eeuu-ley-restricciones-tecnol%C3%B3gicas-china-164127635.html",
-        "titulo_fuente": "EEUU considera una ley con más restricciones tecnológicas a China tras el escándalo de Nvidia",
-        "capturado": "2026-12-09T12:39:27-05:00"
+        "titulo": "La UE pacta la norma para crear un euro digital y bajar la dependencia de pagos de EE.UU.",
+        "url": "https://es.finance.yahoo.com/noticias/ue-acuerda-crear-euro-digital-065223605.html",
+        "titulo_fuente": "La UE acuerda el marco legal para crear un euro digital y reducir su dependencia de pagos de EE.UU.",
+        "capturado": "2026-12-10T02:22:08-05:00"
       },
       {
-        "titulo": "Comisión de Nueva Zelanda pide a Airbus corregir interruptor de emergencia por falla de motor en vuelo",
-        "url": "https://es.finance.yahoo.com/noticias/comisi%C3%B3n-zelanda-insta-airbus-solucionar-161515627.html",
-        "titulo_fuente": "La Comisión de Nueva Zelanda insta a Airbus a solucionar el defecto del interruptor de emergencia vinculado a la falla del motor en pleno vuelo.",
-        "capturado": "2026-12-09T12:39:27-05:00"
+        "titulo": "Según rumores, el Parlamento Europeo aplazará votar la reforma del mercado de carbono hasta inicios de 2027",
+        "url": "https://es.finance.yahoo.com/noticias/rumores-mercado-parlamento-europeo-pospondr%C3%A1-052147622.html",
+        "titulo_fuente": "Rumores del mercado: Se dice que el Parlamento Europeo pospondrá la votación sobre la reforma del mercado de carbono hasta principios de 2027.",
+        "capturado": "2026-12-10T02:22:08-05:00"
       },
       {
-        "titulo": "Web Summit logra ingresos récord de 101 millones de euros en 2025 y casi sextuplica la cifra de 2020",
-        "url": "https://es.finance.yahoo.com/noticias/web-summit-alcanza-ingresos-r%C3%A9cord-150149462.html",
-        "titulo_fuente": "Web Summit alcanza ingresos récord de 101 millones de euros en 2025, casi sextuplica 2020",
-        "capturado": "2026-12-09T12:39:27-05:00"
+        "titulo": "El CEO de Wells Fargo pide a laboratorios de IA colaborar en seguridad tal como lo hacen los bancos",
+        "url": "https://es.finance.yahoo.com/noticias/ceo-wells-fargo-insta-laboratorios-050000335.html",
+        "titulo_fuente": "El CEO de Wells Fargo insta a los laboratorios de IA a cooperar en seguridad como lo hacen los bancos",
+        "capturado": "2026-12-10T02:22:08-05:00"
       },
       {
-        "titulo": "Un fallo en Binance facilitó que terceros leyeran más de 63.000 alertas de usuarios",
-        "url": "https://es.finance.yahoo.com/noticias/falla-binance-permiti%C3%B3-externos-leer-152356559.html",
-        "titulo_fuente": "Falla en Binance permitió a externos leer más de 63.000 alertas de usuarios",
-        "capturado": "2026-12-09T12:39:27-05:00"
+        "titulo": "Trump señala que la Fed mata la economía tras subir tasas, mientras el Bitcoin sigue cerca a 50.000 dólares",
+        "url": "https://es.finance.yahoo.com/noticias/trump-fed-matando-econom%C3%ADa-subida-040000833.html",
+        "titulo_fuente": "Trump dice que la Fed está matando la economía tras subida de tasas, mientras Bitcoin se mantiene cerca de 50.000 dólares",
+        "capturado": "2026-12-10T02:22:08-05:00"
       },
       {
-        "titulo": "Venta de viviendas usadas en EEUU se reduce en noviembre a su mínimo de casi 16 años y medio",
-        "url": "https://es.finance.yahoo.com/noticias/ventas-casas-usadas-eeuu-caen-151538708.html",
-        "titulo_fuente": "Ventas de casas usadas en EEUU caen en noviembre a mínimo de casi 16 años y medio",
-        "capturado": "2026-12-09T12:39:27-05:00"
+        "titulo": "Bolsas asiáticas suben y futuros de Estados Unidos caen tras alza de la Fed: ¿durará el rally de chips?",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-asi%C3%A1ticas-suben-futuros-estados-030500479.html",
+        "titulo_fuente": "Acciones asiáticas suben mientras futuros de Estados Unidos caen tras alza de la Fed: ¿se mantendrá el rally de chips?",
+        "capturado": "2026-12-10T02:22:08-05:00"
       }
     ]
   }
