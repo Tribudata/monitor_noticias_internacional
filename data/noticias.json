@@ -1,8 +1,29 @@
 {
-  "actualizado": "2026-12-10T02:22:08-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-10T20:08:39-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Economist": [
+      {
+        "titulo": "Exista o no guerra, Abu Dhabi busca convertirse en la capital del capital",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+        "publicacion": "Thu, 10 Dec 2026 10:10:45 +0000",
+        "titulo_fuente": "War or no war, Abu Dhabi wants to be the capital of capital",
+        "capturado": "2026-12-10T20:08:39-05:00"
+      },
+      {
+        "titulo": "Un escándalo de fraude en investigaciones conmociona a la economía",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
+        "publicacion": "Thu, 10 Dec 2026 10:10:30 +0000",
+        "titulo_fuente": "A research-fraud scandal rattles economics",
+        "capturado": "2026-12-10T20:08:39-05:00"
+      },
+      {
+        "titulo": "¿Empresas rusas en listas negras aún suministran una aleación vital a Estados Unidos?",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
+        "publicacion": "Wed, 09 Dec 2026 22:23:54 +0000",
+        "titulo_fuente": "Do blacklisted Russian firms still channel a vital alloy to America?",
+        "capturado": "2026-12-10T20:08:39-05:00"
+      },
       {
         "titulo": "¿Realmente murió el bitcoin esta vez?",
         "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
@@ -16,27 +37,6 @@
         "publicacion": "Mon, 07 Dec 2026 21:49:59 +0000",
         "titulo_fuente": "Stock markets are tuning out Trump on tariffs",
         "capturado": "2026-12-07T23:49:19-05:00"
-      },
-      {
-        "titulo": "Valorar el mercado accionario se ha vuelto imposible",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
-        "publicacion": "Sun, 06 Dec 2026 18:19:02 +0000",
-        "titulo_fuente": "The stock market has become impossible to value",
-        "capturado": "2026-12-06T21:59:54-05:00"
-      },
-      {
-        "titulo": "¿Es la IA la responsable de la recesión de los graduados?",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
-        "publicacion": "Thu, 03 Dec 2026 12:15:43 +0000",
-        "titulo_fuente": "Is AI to blame for the graduate recession?",
-        "capturado": "2026-12-04T03:51:50-05:00"
-      },
-      {
-        "titulo": "¿Está OPEC a punto de implosionar?",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-        "publicacion": "Thu, 03 Dec 2026 10:23:19 +0000",
-        "titulo_fuente": "Is OPEC about to implode?",
-        "capturado": "2026-12-04T03:51:50-05:00"
       }
     ],
     "BBC": [
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "La UE pacta la norma para crear un euro digital y bajar la dependencia de pagos de EE.UU.",
-        "url": "https://es.finance.yahoo.com/noticias/ue-acuerda-crear-euro-digital-065223605.html",
-        "titulo_fuente": "La UE acuerda el marco legal para crear un euro digital y reducir su dependencia de pagos de EE.UU.",
-        "capturado": "2026-12-10T02:22:08-05:00"
+        "titulo": "El Dow Jones registra su peor sesión en 5 semanas por dudas de fondos para IA e inflación persistente",
+        "url": "https://es.finance.yahoo.com/noticias/dow-jones-sufre-peor-d%C3%ADa-000100948.html",
+        "titulo_fuente": "El Dow Jones sufre su peor día en 5 semanas por temores sobre financiación de IA y persistencia de la inflación",
+        "capturado": "2026-12-10T20:08:39-05:00"
       },
       {
-        "titulo": "Según rumores, el Parlamento Europeo aplazará votar la reforma del mercado de carbono hasta inicios de 2027",
-        "url": "https://es.finance.yahoo.com/noticias/rumores-mercado-parlamento-europeo-pospondr%C3%A1-052147622.html",
-        "titulo_fuente": "Rumores del mercado: Se dice que el Parlamento Europeo pospondrá la votación sobre la reforma del mercado de carbono hasta principios de 2027.",
-        "capturado": "2026-12-10T02:22:08-05:00"
+        "titulo": "Al día: Índices de EE.UU. caen por inflación subyacente, giro de Reserva Federal y freno a 3.ª obra de datos",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-desploman-222700162.html",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses se desploman a medida que la persistente inflación subyacente respalda el giro restrictivo de la Reserva Federal y se detiene la tercera mayor construcción de centros de datos.",
+        "capturado": "2026-12-10T20:08:39-05:00"
       },
       {
-        "titulo": "El CEO de Wells Fargo pide a laboratorios de IA colaborar en seguridad tal como lo hacen los bancos",
-        "url": "https://es.finance.yahoo.com/noticias/ceo-wells-fargo-insta-laboratorios-050000335.html",
-        "titulo_fuente": "El CEO de Wells Fargo insta a los laboratorios de IA a cooperar en seguridad como lo hacen los bancos",
-        "capturado": "2026-12-10T02:22:08-05:00"
+        "titulo": "Manera en que MoneyGram rebasa a la gigante Western Union en el envío de remesas con stablecoins",
+        "url": "https://es.finance.yahoo.com/noticias/moneygram-supera-grande-western-union-212119825.html",
+        "titulo_fuente": "Cómo MoneyGram supera a la más grande Western Union en remesas con stablecoins",
+        "capturado": "2026-12-10T20:08:39-05:00"
       },
       {
-        "titulo": "Trump señala que la Fed mata la economía tras subir tasas, mientras el Bitcoin sigue cerca a 50.000 dólares",
-        "url": "https://es.finance.yahoo.com/noticias/trump-fed-matando-econom%C3%ADa-subida-040000833.html",
-        "titulo_fuente": "Trump dice que la Fed está matando la economía tras subida de tasas, mientras Bitcoin se mantiene cerca de 50.000 dólares",
-        "capturado": "2026-12-10T02:22:08-05:00"
+        "titulo": "Donald Trump acusa a la Fed por impacto de 2,3 billones de dólares en la bolsa tras último aumento",
+        "url": "https://es.finance.yahoo.com/noticias/donald-trump-culpa-fed-golpe-210021768.html",
+        "titulo_fuente": "Donald Trump culpa a la Fed por un golpe de 2.3 billones de dólares en el mercado de valores tras su última subida",
+        "capturado": "2026-12-10T20:08:39-05:00"
       },
       {
-        "titulo": "Bolsas asiáticas suben y futuros de Estados Unidos caen tras alza de la Fed: ¿durará el rally de chips?",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-asi%C3%A1ticas-suben-futuros-estados-030500479.html",
-        "titulo_fuente": "Acciones asiáticas suben mientras futuros de Estados Unidos caen tras alza de la Fed: ¿se mantendrá el rally de chips?",
-        "capturado": "2026-12-10T02:22:08-05:00"
+        "titulo": "Las stablecoins del dólar lideran sondeo en la UE, mas la normativa MiCA aún mantiene presión sobre USDC",
+        "url": "https://es.finance.yahoo.com/noticias/stablecoins-d%C3%B3lar-ganan-encuesta-ue-210000429.html",
+        "titulo_fuente": "Las stablecoins de dólar ganan encuesta en la UE, pero las reglas de MiCA todavía presionan a USDC",
+        "capturado": "2026-12-10T20:08:39-05:00"
       }
     ]
   }
