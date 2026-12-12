@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-11T12:41:21-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-12T04:11:22-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "El Dow Jones registra su peor sesión en 5 semanas por dudas de fondos para IA e inflación persistente",
-        "url": "https://es.finance.yahoo.com/noticias/dow-jones-sufre-peor-d%C3%ADa-000100948.html",
-        "titulo_fuente": "El Dow Jones sufre su peor día en 5 semanas por temores sobre financiación de IA y persistencia de la inflación",
-        "capturado": "2026-12-10T20:08:39-05:00"
+        "titulo": "¿Usarán Bitcoin los agentes de IA para pagar? Brian Armstrong frente a los datos de Coinbase",
+        "url": "https://es.finance.yahoo.com/noticias/agentes-ia-pagar%C3%A1n-bitcoin-caso-081615186.html",
+        "titulo_fuente": "¿Alguna vez los agentes de IA pagarán en Bitcoin? El caso de Brian Armstrong vs. los datos de Coinbase",
+        "capturado": "2026-12-12T04:11:22-05:00"
       },
       {
-        "titulo": "Al día: Índices de EE.UU. caen por inflación subyacente, giro de Reserva Federal y freno a 3.ª obra de datos",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-desploman-222700162.html",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses se desploman a medida que la persistente inflación subyacente respalda el giro restrictivo de la Reserva Federal y se detiene la tercera mayor construcción de centros de datos.",
-        "capturado": "2026-12-10T20:08:39-05:00"
+        "titulo": "Por qué Goldman retiró su fondo de Bitcoin Boomer Candy: postura de un analista de Bloomberg",
+        "url": "https://es.finance.yahoo.com/noticias/goldman-elimin%C3%B3-fondo-bitcoin-boomer-064519321.html",
+        "titulo_fuente": "¿Por qué Goldman eliminó su fondo de Bitcoin “Boomer Candy”? Un analista de Bloomberg opina",
+        "capturado": "2026-12-12T04:11:22-05:00"
       },
       {
-        "titulo": "Manera en que MoneyGram rebasa a la gigante Western Union en el envío de remesas con stablecoins",
-        "url": "https://es.finance.yahoo.com/noticias/moneygram-supera-grande-western-union-212119825.html",
-        "titulo_fuente": "Cómo MoneyGram supera a la más grande Western Union en remesas con stablecoins",
-        "capturado": "2026-12-10T20:08:39-05:00"
+        "titulo": "Motivos de los jóvenes europeos para optar por el emprendimiento y la creación de empresas",
+        "url": "https://es.finance.yahoo.com/noticias/j%C3%B3venes-europeos-apuestan-emprender-crear-055745351.html",
+        "titulo_fuente": "Por qué los jóvenes europeos apuestan por emprender y crear sus propios negocios",
+        "capturado": "2026-12-12T04:11:22-05:00"
       },
       {
-        "titulo": "Donald Trump acusa a la Fed por impacto de 2,3 billones de dólares en la bolsa tras último aumento",
-        "url": "https://es.finance.yahoo.com/noticias/donald-trump-culpa-fed-golpe-210021768.html",
-        "titulo_fuente": "Donald Trump culpa a la Fed por un golpe de 2.3 billones de dólares en el mercado de valores tras su última subida",
-        "capturado": "2026-12-10T20:08:39-05:00"
+        "titulo": "Texas invierte 500 millones de dólares en oro sin precedentes y otros estados imitan su acción",
+        "url": "https://es.finance.yahoo.com/noticias/texas-apuesta-hist%C3%B3rica-oro-500-055006915.html",
+        "titulo_fuente": "Texas hace una apuesta histórica por el oro con 500 millones de dólares, y otros estados siguen su ejemplo",
+        "capturado": "2026-12-12T04:11:22-05:00"
       },
       {
-        "titulo": "Las stablecoins del dólar lideran sondeo en la UE, mas la normativa MiCA aún mantiene presión sobre USDC",
-        "url": "https://es.finance.yahoo.com/noticias/stablecoins-d%C3%B3lar-ganan-encuesta-ue-210000429.html",
-        "titulo_fuente": "Las stablecoins de dólar ganan encuesta en la UE, pero las reglas de MiCA todavía presionan a USDC",
-        "capturado": "2026-12-10T20:08:39-05:00"
+        "titulo": "Waller apoya subir tasas en enero tras eliminar el correo de Trump que solicitaba reducciones",
+        "url": "https://es.finance.yahoo.com/noticias/waller-respalda-aumento-tasas-enero-220000052.html",
+        "titulo_fuente": "Waller respalda un aumento de tasas en enero tras borrar el correo de Trump que pedía recortes",
+        "capturado": "2026-12-12T04:11:22-05:00"
       }
     ]
   }
