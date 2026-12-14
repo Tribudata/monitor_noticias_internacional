@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-13T10:35:33-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-14T01:06:16-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Economist": [
+      {
+        "titulo": "Los bancos europeos no tienen escala continental. ¿Podrán incrementar su tamaño?",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+        "publicacion": "Sun, 13 Dec 2026 11:27:47 +0000",
+        "titulo_fuente": "European banks lack continental scale. Can they bulk up?",
+        "capturado": "2026-12-14T01:06:16-05:00"
+      },
       {
         "titulo": "Exista o no guerra, Abu Dhabi busca convertirse en la capital del capital",
         "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
@@ -30,13 +37,6 @@
         "publicacion": "Tue, 08 Dec 2026 19:02:14 +0000",
         "titulo_fuente": "Is bitcoin dead, for real this time?",
         "capturado": "2026-12-08T22:17:37-05:00"
-      },
-      {
-        "titulo": "Los mercados accionarios hacen caso omiso a Trump en materia de aranceles",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
-        "publicacion": "Mon, 07 Dec 2026 21:49:59 +0000",
-        "titulo_fuente": "Stock markets are tuning out Trump on tariffs",
-        "capturado": "2026-12-07T23:49:19-05:00"
       }
     ],
     "BBC": [
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "El Senado de Perú avala ley que finaliza el régimen de minería informal pese a las protestas",
-        "url": "https://es.finance.yahoo.com/noticias/senado-per%C3%BA-aprueba-ley-r%C3%A9gimen-211613859.html",
-        "titulo_fuente": "Senado de Perú aprueba ley para poner fin a un régimen de minería informal a pesar de protestas",
-        "capturado": "2026-12-12T20:49:13-05:00"
+        "titulo": "El presidente Lee pide comprar en Corea ahora con el Kospi un 40 % por debajo de su pico",
+        "url": "https://es.finance.yahoo.com/noticias/compra-corea-pide-presidente-lee-050701863.html",
+        "titulo_fuente": "Compra en Corea ahora, pide el presidente Lee mientras el Kospi está un 40 % por debajo de su pico",
+        "capturado": "2026-12-14T01:06:16-05:00"
       },
       {
-        "titulo": "Poco probable pacto comercial entre EEUU y México en el G20 mientras Washington eleva la presión arancelaria",
-        "url": "https://es.finance.yahoo.com/noticias/probable-acuerdo-comercial-eeuu-m%C3%A9xico-200008930.html",
-        "titulo_fuente": "Poco probable acuerdo comercial entre EEUU y México en el G20, mientras Washington intensifica presión arancelaria",
-        "capturado": "2026-12-12T20:49:13-05:00"
+        "titulo": "Bancos de EE. UU. se movilizan en contra del límite a las tasas de interés de tarjetas",
+        "url": "https://es.finance.yahoo.com/noticias/bancos-estadounidenses-movilizan-tope-intereses-050204356.html",
+        "titulo_fuente": "Bancos estadounidenses se movilizan contra tope a los intereses de tarjetas",
+        "capturado": "2026-12-14T01:06:16-05:00"
       },
       {
-        "titulo": "¿Aún es rentable la minería de Bitcoin? La paga a los mineros acaba de caer a un mínimo histórico",
-        "url": "https://es.finance.yahoo.com/noticias/rentable-miner%C3%ADa-bitcoin-pago-mineros-200000381.html",
-        "titulo_fuente": "¿Sigue siendo rentable la minería de Bitcoin? El pago a los mineros acaba de alcanzar un mínimo histórico",
-        "capturado": "2026-12-12T20:49:13-05:00"
+        "titulo": "Arthur Hayes vendió 2 altcoins en octubre y ahora las recompra a menor precio",
+        "url": "https://es.finance.yahoo.com/noticias/arthur-hayes-vendi%C3%B3-2-altcoins-050000843.html",
+        "titulo_fuente": "Arthur Hayes vendió 2 altcoins en octubre. Ahora las está comprando de nuevo más baratas",
+        "capturado": "2026-12-14T01:06:16-05:00"
       },
       {
-        "titulo": "¿Por qué CZ alaba a un agente de IA que movilizó 37.6 millones de dólares en Kaspa (KAS)?",
-        "url": "https://es.finance.yahoo.com/noticias/cz-elogia-agente-ia-movi%C3%B3-170625834.html",
-        "titulo_fuente": "¿Por qué CZ elogia a un agente de IA que movió 37.6 millones de dólares en Kaspa (KAS)?",
-        "capturado": "2026-12-12T20:49:13-05:00"
+        "titulo": "La plata cayó un 64 % y Peter Brandt insinúa que habrá una depuración final",
+        "url": "https://es.finance.yahoo.com/noticias/plata-bajado-64-peter-brandt-035437674.html",
+        "titulo_fuente": "La plata ha bajado un 64%, y Peter Brandt insinúa una última limpieza",
+        "capturado": "2026-12-14T01:06:16-05:00"
       },
       {
-        "titulo": "Eric Trump tilda de manipulada la caída del 25% en el petróleo desde las elecciones intermedias",
-        "url": "https://es.finance.yahoo.com/noticias/eric-trump-llama-manipulada-ca%C3%ADda-154604289.html",
-        "titulo_fuente": "Eric Trump llama “manipulada” a la caída del 25% del petróleo desde las elecciones intermedias",
-        "capturado": "2026-12-12T20:49:13-05:00"
+        "titulo": "Goldman afirma que el petróleo no carecerá de tanqueros y que sobrarán en 2028",
+        "url": "https://es.finance.yahoo.com/noticias/goldman-petr%C3%B3leo-quedar%C3%A1-tanqueros-2028-032500904.html",
+        "titulo_fuente": "Goldman dice que el petróleo no se quedará sin tanqueros. En 2028 podrían haber demasiados",
+        "capturado": "2026-12-14T01:06:16-05:00"
       }
     ]
   }
