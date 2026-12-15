@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T01:06:16-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-14T23:31:49-05:00",
+  "nuevos_en_esta_corrida": 8,
   "secciones": {
     "Economist": [
       {
@@ -41,6 +41,27 @@
     ],
     "BBC": [
       {
+        "titulo": "El testamento de Warren Buffett revela la repartición de la gran fortuna del difunto multimillonario",
+        "url": "https://www.bbc.com/mundo/articles/c62klwlg5y5ko",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "El testamento de Warren Buffett revela cómo se distribuirá la enorme fortuna del fallecido multimillonario",
+        "capturado": "2026-12-14T23:31:49-05:00"
+      },
+      {
+        "titulo": "El instante en que caen en pocos segundos las torres demolidas de una planta eléctrica, Duración 0,19",
+        "url": "https://www.bbc.com/mundo/watch/cmrlg6we5xn9o",
+        "publicacion": "PT19S",
+        "titulo_fuente": "El momento en que caen en apenas segundos las torres de una central eléctrica demolidas, Duración 0,19",
+        "capturado": "2026-12-14T23:31:49-05:00"
+      },
+      {
+        "titulo": "Las gráficas muestran cómo la cifra de argentinos en Brasil se duplicó bajo el gobierno de Javier Milei",
+        "url": "https://www.bbc.com/mundo/articles/c9vg2jgrj4l6o",
+        "publicacion": "2026-12-14",
+        "titulo_fuente": "Los gráficos que muestran cómo el número de argentinos que viven en Brasil se duplicó durante el gobierno de Javier Milei",
+        "capturado": "2026-12-14T23:31:49-05:00"
+      },
+      {
         "titulo": "Causas del nuevo alza de tasas de interés de la Reserva Federal en EE. UU. pese a la firme oposición de Trump",
         "url": "https://www.bbc.com/mundo/articles/cqgm3pmjd8ngo",
         "publicacion": "2026-12-09",
@@ -53,59 +74,38 @@
         "publicacion": "2026-12-09",
         "titulo_fuente": "Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible",
         "capturado": "2026-12-09T12:39:27-05:00"
-      },
-      {
-        "titulo": "La cotidianidad en Siria dos años después del derrocamiento de Assad, Duración 1,30",
-        "url": "https://www.bbc.com/mundo/watch/cry862jv02y9o",
-        "publicacion": "PT1M30S",
-        "titulo_fuente": "La vida en Siria dos años después de la caída de Assad, Duración 1,30",
-        "capturado": "2026-12-08T22:17:37-05:00"
-      },
-      {
-        "titulo": "Directivo acusado en EE.UU. por desviar a China chips de Nvidia por miles de millones de dólares",
-        "url": "https://www.bbc.com/mundo/articles/c623j2m4g83jo",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "El ejecutivo acusado en EE.UU. de desviar chips de Nvidia a China valorados en miles de millones de dólares",
-        "capturado": "2026-12-08T22:17:37-05:00"
-      },
-      {
-        "titulo": "Por qué hay quienes publican sus fracasos en LinkedIn pidiendo felicitaciones por 500 rechazos laborales",
-        "url": "https://www.bbc.com/mundo/articles/ckqx5djw5zjwo",
-        "publicacion": "2026-12-08",
-        "titulo_fuente": "\"Felicítenme por mis 500 rechazos laborales\": ¿por qué hay gente que comparte sus fracasos en LinkedIn?",
-        "capturado": "2026-12-08T12:43:11-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "El presidente Lee pide comprar en Corea ahora con el Kospi un 40 % por debajo de su pico",
-        "url": "https://es.finance.yahoo.com/noticias/compra-corea-pide-presidente-lee-050701863.html",
-        "titulo_fuente": "Compra en Corea ahora, pide el presidente Lee mientras el Kospi está un 40 % por debajo de su pico",
-        "capturado": "2026-12-14T01:06:16-05:00"
+        "titulo": "El incremento de tasas de la Fed resulta una prueba de resistencia para la IA",
+        "url": "https://es.finance.yahoo.com/noticias/subidas-tasas-fed-convirtiendo-prueba-041528523.html",
+        "titulo_fuente": "Las subidas de tasas de la Fed se están convirtiendo en una prueba de estrés para la IA",
+        "capturado": "2026-12-14T23:31:49-05:00"
       },
       {
-        "titulo": "Bancos de EE. UU. se movilizan en contra del límite a las tasas de interés de tarjetas",
-        "url": "https://es.finance.yahoo.com/noticias/bancos-estadounidenses-movilizan-tope-intereses-050204356.html",
-        "titulo_fuente": "Bancos estadounidenses se movilizan contra tope a los intereses de tarjetas",
-        "capturado": "2026-12-14T01:06:16-05:00"
+        "titulo": "Tras el temor cuántico sobre Bitcoin, el CEO de Cloudflare afirma que la IA hace más seguro a Internet",
+        "url": "https://es.finance.yahoo.com/noticias/susto-cu%C3%A1ntico-bitcoin-ceo-cloudflare-034500228.html",
+        "titulo_fuente": "Tras el susto cuántico de Bitcoin, el CEO de Cloudflare dice que la IA está haciendo que Internet sea más seguro",
+        "capturado": "2026-12-14T23:31:49-05:00"
       },
       {
-        "titulo": "Arthur Hayes vendió 2 altcoins en octubre y ahora las recompra a menor precio",
-        "url": "https://es.finance.yahoo.com/noticias/arthur-hayes-vendi%C3%B3-2-altcoins-050000843.html",
-        "titulo_fuente": "Arthur Hayes vendió 2 altcoins en octubre. Ahora las está comprando de nuevo más baratas",
-        "capturado": "2026-12-14T01:06:16-05:00"
+        "titulo": "Upbit por fin enlista BNB, pero 2 altcoins menores se quedan con las ganancias",
+        "url": "https://es.finance.yahoo.com/noticias/upbit-finalmente-lista-bnb-2-031018886.html",
+        "titulo_fuente": "Upbit finalmente lista BNB, pero 2 altcoins más pequeñas se llevan las ganancias",
+        "capturado": "2026-12-14T23:31:49-05:00"
       },
       {
-        "titulo": "La plata cayó un 64 % y Peter Brandt insinúa que habrá una depuración final",
-        "url": "https://es.finance.yahoo.com/noticias/plata-bajado-64-peter-brandt-035437674.html",
-        "titulo_fuente": "La plata ha bajado un 64%, y Peter Brandt insinúa una última limpieza",
-        "capturado": "2026-12-14T01:06:16-05:00"
+        "titulo": "Benjamin Cowen alerta que bloquear las monedas de Satoshi podría modificar la propiedad de Bitcoin",
+        "url": "https://es.finance.yahoo.com/noticias/benjamin-cowen-advierte-congelar-monedas-030600533.html",
+        "titulo_fuente": "Benjamin Cowen advierte que congelar las monedas de Satoshi podría cambiar la propiedad de Bitcoin",
+        "capturado": "2026-12-14T23:31:49-05:00"
       },
       {
-        "titulo": "Goldman afirma que el petróleo no carecerá de tanqueros y que sobrarán en 2028",
-        "url": "https://es.finance.yahoo.com/noticias/goldman-petr%C3%B3leo-quedar%C3%A1-tanqueros-2028-032500904.html",
-        "titulo_fuente": "Goldman dice que el petróleo no se quedará sin tanqueros. En 2028 podrían haber demasiados",
-        "capturado": "2026-12-14T01:06:16-05:00"
+        "titulo": "¿Por qué el banco central de Australia liquidó casi la mitad de su oro y quién lo adquiere?",
+        "url": "https://es.finance.yahoo.com/noticias/banco-central-australia-vendi%C3%B3-mitad-023728317.html",
+        "titulo_fuente": "¿Por qué el banco central de Australia vendió casi la mitad de su oro y quién lo está comprando?",
+        "capturado": "2026-12-14T23:31:49-05:00"
       }
     ]
   }
