@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-14T23:31:49-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-15T20:56:33-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economist": [
+      {
+        "titulo": "Los bancos de Europa se equiparan a los de Estados Unidos mejor de lo que se cree",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+        "publicacion": "Tue, 15 Dec 2026 19:20:17 +0000",
+        "titulo_fuente": "Europe’s banks measure up to America’s better than you might think",
+        "capturado": "2026-12-15T20:56:33-05:00"
+      },
       {
         "titulo": "Los bancos europeos no tienen escala continental. ¿Podrán incrementar su tamaño?",
         "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
@@ -30,13 +37,6 @@
         "publicacion": "Wed, 09 Dec 2026 22:23:54 +0000",
         "titulo_fuente": "Do blacklisted Russian firms still channel a vital alloy to America?",
         "capturado": "2026-12-10T20:08:39-05:00"
-      },
-      {
-        "titulo": "¿Realmente murió el bitcoin esta vez?",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
-        "publicacion": "Tue, 08 Dec 2026 19:02:14 +0000",
-        "titulo_fuente": "Is bitcoin dead, for real this time?",
-        "capturado": "2026-12-08T22:17:37-05:00"
       }
     ],
     "BBC": [
@@ -46,6 +46,13 @@
         "publicacion": "2026-12-15",
         "titulo_fuente": "El testamento de Warren Buffett revela cómo se distribuirá la enorme fortuna del fallecido multimillonario",
         "capturado": "2026-12-14T23:31:49-05:00"
+      },
+      {
+        "titulo": "Razones del máximo nivel de endeudamiento de México en décadas y su comparación con América Latina",
+        "url": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro",
+        "publicacion": "2026-12-15",
+        "titulo_fuente": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
+        "capturado": "2026-12-15T20:56:33-05:00"
       },
       {
         "titulo": "El instante en que caen en pocos segundos las torres demolidas de una planta eléctrica, Duración 0,19",
@@ -67,13 +74,6 @@
         "publicacion": "2026-12-09",
         "titulo_fuente": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
         "capturado": "2026-12-10T02:22:08-05:00"
-      },
-      {
-        "titulo": "Irán inicia confinamiento y cierra escuelas y oficinas ante brote de gripe y falta de combustible",
-        "url": "https://www.bbc.com/mundo/articles/c6wy92e1v297o",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible",
-        "capturado": "2026-12-09T12:39:27-05:00"
       }
     ],
     "Yahoo": [
