@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-16T08:16:44-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-16T17:03:18-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Economist": [
+      {
+        "titulo": "Cómo el Grinch se llevó el gasto de los consumidores en China",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
+        "publicacion": "Wed, 16 Dec 2026 15:57:25 +0000",
+        "titulo_fuente": "How the Grinch stole China’s consumer spending",
+        "capturado": "2026-12-16T17:03:18-05:00"
+      },
       {
         "titulo": "Los bancos de Europa se equiparan a los de Estados Unidos mejor de lo que se cree",
         "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
@@ -30,16 +37,16 @@
         "publicacion": "Thu, 10 Dec 2026 10:10:30 +0000",
         "titulo_fuente": "A research-fraud scandal rattles economics",
         "capturado": "2026-12-10T20:08:39-05:00"
-      },
-      {
-        "titulo": "¿Empresas rusas en listas negras aún suministran una aleación vital a Estados Unidos?",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
-        "publicacion": "Wed, 09 Dec 2026 22:23:54 +0000",
-        "titulo_fuente": "Do blacklisted Russian firms still channel a vital alloy to America?",
-        "capturado": "2026-12-10T20:08:39-05:00"
       }
     ],
     "BBC": [
+      {
+        "titulo": "De qué forma la Argentina de Milei terminó en recesión en medio de una economía a dos velocidades",
+        "url": "https://www.bbc.com/mundo/articles/cmy49x9py384o",
+        "publicacion": "2026-12-16",
+        "titulo_fuente": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
+        "capturado": "2026-12-16T17:03:18-05:00"
+      },
       {
         "titulo": "El testamento de Warren Buffett revela la repartición de la gran fortuna del difunto multimillonario",
         "url": "https://www.bbc.com/mundo/articles/c62klwlg5y5ko",
@@ -67,45 +74,38 @@
         "publicacion": "2026-12-14",
         "titulo_fuente": "Los gráficos que muestran cómo el número de argentinos que viven en Brasil se duplicó durante el gobierno de Javier Milei",
         "capturado": "2026-12-14T23:31:49-05:00"
-      },
-      {
-        "titulo": "Causas del nuevo alza de tasas de interés de la Reserva Federal en EE. UU. pese a la firme oposición de Trump",
-        "url": "https://www.bbc.com/mundo/articles/cqgm3pmjd8ngo",
-        "publicacion": "2026-12-09",
-        "titulo_fuente": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
-        "capturado": "2026-12-10T02:22:08-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "Volkswagen prepara el terreno para la primera fábrica de su marca Audi en EEUU",
-        "url": "https://es.finance.yahoo.com/noticias/volkswagen-allana-camino-planta-divisi%C3%B3n-130839977.html",
-        "titulo_fuente": "Volkswagen allana el camino para la primera planta de la división Audi en EEUU",
-        "capturado": "2026-12-16T08:16:44-05:00"
+        "titulo": "Actualización: Bolsas de EE. UU. ganan por repunte en firmas de chips, más retornos del Tesoro y dólar al alza",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-avanzan-215733262.html",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses avanzan gracias al repunte de los fabricantes de chips en medio del aumento de los rendimientos de los bonos del Tesoro y la apreciación del dólar.",
+        "capturado": "2026-12-16T17:03:18-05:00"
       },
       {
-        "titulo": "El repunte de las acciones de IA eleva los futuros de renta variable de EEUU antes de abrir el mercado",
-        "url": "https://es.finance.yahoo.com/noticias/recuperaci%C3%B3n-acciones-ia-impulsa-alza-125648343.html",
-        "titulo_fuente": "La recuperación de las acciones de IA impulsa al alza los futuros de renta variable estadounidense antes de la apertura del mercado.",
-        "capturado": "2026-12-16T08:16:44-05:00"
+        "titulo": "Carney declara que Canadá y EE. UU. dialogarán sobre tratado comercial en las próximas jornadas",
+        "url": "https://es.finance.yahoo.com/noticias/carney-afirma-canad%C3%A1-eeuu-mantendr%C3%A1n-212342246.html",
+        "titulo_fuente": "Carney afirma que Canadá y EEUU mantendrán conversaciones sobre acuerdo comercial los próximos días",
+        "capturado": "2026-12-16T17:03:18-05:00"
       },
       {
-        "titulo": "Registros muestran que aliadas de Inspur enviaron servidores por 4.000 millones de dólares a ByteDance",
-        "url": "https://es.finance.yahoo.com/noticias/empresas-asociadas-inspur-enviaron-servidores-123732650.html",
-        "titulo_fuente": "Empresas asociadas a Inspur enviaron servidores por 4.000 millones de dólares a ByteDance: registros",
-        "capturado": "2026-12-16T08:16:44-05:00"
+        "titulo": "El Congreso de Argentina respalda la suspensión de elecciones primarias planteada por Milei",
+        "url": "https://es.finance.yahoo.com/noticias/congreso-argentino-aprueba-suspensi%C3%B3n-primarias-203811872.html",
+        "titulo_fuente": "Congreso argentino aprueba suspensión de primarias propuesta por Milei",
+        "capturado": "2026-12-16T17:03:18-05:00"
       },
       {
-        "titulo": "El avance de la producción del sector privado en la eurozona pierde impulso en diciembre",
-        "url": "https://es.finance.yahoo.com/noticias/crecimiento-producci%C3%B3n-sector-privado-eurozona-122613650.html",
-        "titulo_fuente": "El crecimiento de la producción del sector privado de la eurozona pierde impulso en diciembre.",
-        "capturado": "2026-12-16T08:16:44-05:00"
+        "titulo": "Stellantis pierde un 9 % en la Bolsa de Milán ante noticias sobre demoras en pagos a proveedores",
+        "url": "https://es.finance.yahoo.com/noticias/stellantis-cae-9-bolsa-mil%C3%A1n-182844969.html",
+        "titulo_fuente": "Stellantis cae un 9% en la Bolsa de Milán tras las informaciones de retrasos en los pagos a proveedores",
+        "capturado": "2026-12-16T17:03:18-05:00"
       },
       {
-        "titulo": "Bitstamp de Robinhood ingresa a los cinco primeros del mercado cripto",
-        "url": "https://es.finance.yahoo.com/noticias/bitstamp-robinhood-entra-top-cripto-120000194.html",
-        "titulo_fuente": "Bitstamp de Robinhood entra en el top cinco en cripto",
-        "capturado": "2026-12-16T08:16:44-05:00"
+        "titulo": "Reaparecen fallos de seguridad en Bybit por brecha en procesador de tarjetas que expuso datos de usuarios",
+        "url": "https://es.finance.yahoo.com/noticias/vuelven-problemas-seguridad-bybit-filtraci%C3%B3n-200816945.html",
+        "titulo_fuente": "Vuelven los problemas de seguridad en Bybit tras una filtración en el procesador de tarjetas que expuso datos de usuarios",
+        "capturado": "2026-12-16T17:03:18-05:00"
       }
     ]
   }
