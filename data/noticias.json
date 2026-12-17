@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-16T17:03:18-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-16T23:47:04-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Actualización: Bolsas de EE. UU. ganan por repunte en firmas de chips, más retornos del Tesoro y dólar al alza",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-avanzan-215733262.html",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses avanzan gracias al repunte de los fabricantes de chips en medio del aumento de los rendimientos de los bonos del Tesoro y la apreciación del dólar.",
-        "capturado": "2026-12-16T17:03:18-05:00"
+        "titulo": "La postura de Benjamin Cowen sobre Bitcoin sin CEO enfrenta prueba de 1.1 millones de BTC",
+        "url": "https://es.finance.yahoo.com/noticias/argumento-benjamin-cowen-bitcoin-ceo-030308452.html",
+        "titulo_fuente": "El argumento de Benjamin Cowen sobre Bitcoin sin CEO enfrenta una prueba de 1.1 millones de BTC",
+        "capturado": "2026-12-16T23:47:04-05:00"
       },
       {
-        "titulo": "Carney declara que Canadá y EE. UU. dialogarán sobre tratado comercial en las próximas jornadas",
-        "url": "https://es.finance.yahoo.com/noticias/carney-afirma-canad%C3%A1-eeuu-mantendr%C3%A1n-212342246.html",
-        "titulo_fuente": "Carney afirma que Canadá y EEUU mantendrán conversaciones sobre acuerdo comercial los próximos días",
-        "capturado": "2026-12-16T17:03:18-05:00"
+        "titulo": "Acción de Micron gana 8% tras pacto con Apple, pero ¿los resultados impulsarán la subida o la hundirán?",
+        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-micron-sube-8-acuerdo-021100437.html",
+        "titulo_fuente": "Acción de Micron sube 8% por acuerdo con Apple, pero ¿los resultados impulsarán el rally o lo hundirán?",
+        "capturado": "2026-12-16T23:47:04-05:00"
       },
       {
-        "titulo": "El Congreso de Argentina respalda la suspensión de elecciones primarias planteada por Milei",
-        "url": "https://es.finance.yahoo.com/noticias/congreso-argentino-aprueba-suspensi%C3%B3n-primarias-203811872.html",
-        "titulo_fuente": "Congreso argentino aprueba suspensión de primarias propuesta por Milei",
-        "capturado": "2026-12-16T17:03:18-05:00"
+        "titulo": "Nuevo estudio de IA cuestiona el encriptado de Bitcoin, pero expertos no ven amenaza",
+        "url": "https://es.finance.yahoo.com/noticias/investigaci%C3%B3n-ia-pone-duda-cifrado-015027398.html",
+        "titulo_fuente": "Nueva investigación de IA pone en duda el cifrado de Bitcoin, pero expertos no ven amenaza",
+        "capturado": "2026-12-16T23:47:04-05:00"
       },
       {
-        "titulo": "Stellantis pierde un 9 % en la Bolsa de Milán ante noticias sobre demoras en pagos a proveedores",
-        "url": "https://es.finance.yahoo.com/noticias/stellantis-cae-9-bolsa-mil%C3%A1n-182844969.html",
-        "titulo_fuente": "Stellantis cae un 9% en la Bolsa de Milán tras las informaciones de retrasos en los pagos a proveedores",
-        "capturado": "2026-12-16T17:03:18-05:00"
+        "titulo": "Krinsky de BTIG afirma que el S&P 500 aún no toca suelo y apunta a 6.600",
+        "url": "https://es.finance.yahoo.com/noticias/krinsky-btig-piso-s-p-010500525.html",
+        "titulo_fuente": "Krinsky de BTIG dice que aún no hay un piso para el S&P 500 y apunta a 6.600",
+        "capturado": "2026-12-16T23:47:04-05:00"
       },
       {
-        "titulo": "Reaparecen fallos de seguridad en Bybit por brecha en procesador de tarjetas que expuso datos de usuarios",
-        "url": "https://es.finance.yahoo.com/noticias/vuelven-problemas-seguridad-bybit-filtraci%C3%B3n-200816945.html",
-        "titulo_fuente": "Vuelven los problemas de seguridad en Bybit tras una filtración en el procesador de tarjetas que expuso datos de usuarios",
-        "capturado": "2026-12-16T17:03:18-05:00"
+        "titulo": "Acciones bancarias rompen racha récord de 12 días de caída, pero el mercado bajista sigue",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-bancarias-ponen-racha-r%C3%A9cord-003000151.html",
+        "titulo_fuente": "Las acciones bancarias ponen fin a una racha récord de 12 días a la baja, pero el mercado bajista continúa",
+        "capturado": "2026-12-16T23:47:04-05:00"
       }
     ]
   }
