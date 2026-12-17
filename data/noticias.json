@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T13:50:15-05:00",
+  "actualizado": "2026-12-17T18:21:26-05:00",
   "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Rebaja de impuestos en Brasil a importaciones baratas estimula ventas por internet entre restricciones",
-        "url": "https://es.finance.yahoo.com/noticias/rebaja-fiscal-brasil-importaciones-costo-183345186.html",
-        "titulo_fuente": "Rebaja fiscal de Brasil a importaciones de bajo costo impulsa ventas en línea en medio de restricciones",
-        "capturado": "2026-12-17T13:50:15-05:00"
+        "titulo": "EE. UU. sostiene diálogos iniciales para despachar crudo a China para refinarlo: secretario de Energía",
+        "url": "https://es.finance.yahoo.com/noticias/estados-unidos-mantiene-conversaciones-preliminares-223500020.html",
+        "titulo_fuente": "Estados Unidos mantiene conversaciones preliminares para enviar petróleo a China para su refinación: secretario de Energía",
+        "capturado": "2026-12-17T18:21:26-05:00"
       },
       {
-        "titulo": "Fondos cotizados en bolsa repuntan ante el avance de las acciones estadounidenses luego del mediodía",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-medida-181413717.html",
-        "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses avanzan después del mediodía.",
-        "capturado": "2026-12-17T13:50:15-05:00"
+        "titulo": "Actualización: bolsas de EE. UU. suben por megacapitalizadas de semiconductores, bonos del Tesoro y crudo",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-repuntan-221258427.html",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses repuntan gracias al alza de las megacapitalizaciones de semiconductores en medio de las ganancias en los rendimientos de los bonos del Tesoro y el petróleo crudo.",
+        "capturado": "2026-12-17T18:21:26-05:00"
       },
       {
-        "titulo": "EE. UU. registra su menor alza poblacional histórica luego de la ofensiva migratoria de Trump",
-        "url": "https://es.finance.yahoo.com/noticias/ee-uu-registra-menor-crecimiento-175533142.html",
-        "titulo_fuente": "EE.UU. registra el menor crecimiento demográfico de su historia tras la ofensiva migratoria de Trump",
-        "capturado": "2026-12-17T13:50:15-05:00"
+        "titulo": "¿Es pronto para comprar acciones de Nvidia? Inversionistas apuestan por otra aparición del CEO Jensen Huang",
+        "url": "https://es.finance.yahoo.com/noticias/demasiado-pronto-comprar-acciones-nvidia-220000625.html",
+        "titulo_fuente": "¿Es demasiado pronto para comprar acciones de Nvidia? Inversores apuestan por otra salida del CEO Jensen Huang",
+        "capturado": "2026-12-17T18:21:26-05:00"
       },
       {
-        "titulo": "Tasas de créditos hipotecarios en EE. UU. caen por primera vez en tres semanas",
-        "url": "https://es.finance.yahoo.com/noticias/tasas-hipotecarias-ee-uu-bajan-173844036.html",
-        "titulo_fuente": "Tasas hipotecarias en EE.UU. bajan por primera vez en tres semanas",
-        "capturado": "2026-12-17T13:50:15-05:00"
+        "titulo": "Los títulos de Micron bajan 5% pese a un trimestre récord y recompra por 36 mil millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-micron-caen-5-trimestre-211333731.html",
+        "titulo_fuente": "Las acciones de Micron caen 5% a pesar de un trimestre récord y recompra de 36 mil millones de dólares",
+        "capturado": "2026-12-17T18:21:26-05:00"
       },
       {
-        "titulo": "Ethereum encabeza la prueba de riesgo blockchain de S&P mientras 2 blockchains clave se rezagan",
-        "url": "https://es.finance.yahoo.com/noticias/ethereum-lidera-prueba-riesgo-blockchain-171135986.html",
-        "titulo_fuente": "Ethereum lidera la prueba de riesgo blockchain de S&P mientras 2 blockchains clave se quedan atrás",
-        "capturado": "2026-12-17T13:50:15-05:00"
+        "titulo": "3 motivos detrás del repunte cripto de hoy mientras Bitcoin avanza 8%",
+        "url": "https://es.finance.yahoo.com/noticias/3-razones-detr%C3%A1s-rally-cripto-210355493.html",
+        "titulo_fuente": "3 razones detrás del rally cripto de hoy mientras Bitcoin sube 8%",
+        "capturado": "2026-12-17T18:21:26-05:00"
       }
     ]
   }
