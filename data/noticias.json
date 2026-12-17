@@ -1,8 +1,22 @@
 {
-  "actualizado": "2026-12-16T23:47:04-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-17T07:26:56-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Economist": [
+      {
+        "titulo": "La inteligencia artificial redefinirá los límites de las empresas",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+        "publicacion": "Thu, 17 Dec 2026 10:26:02 +0000",
+        "titulo_fuente": "AI will redraw the boundaries of companies",
+        "capturado": "2026-12-17T07:26:56-05:00"
+      },
+      {
+        "titulo": "Los ciudadanos indios piden préstamos usando su oro familiar como garantía",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
+        "publicacion": "Thu, 17 Dec 2026 09:35:00 +0000",
+        "titulo_fuente": "Indians are borrowing against their family gold",
+        "capturado": "2026-12-17T07:26:56-05:00"
+      },
       {
         "titulo": "Cómo el Grinch se llevó el gasto de los consumidores en China",
         "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
@@ -23,20 +37,6 @@
         "publicacion": "Sun, 13 Dec 2026 11:27:47 +0000",
         "titulo_fuente": "European banks lack continental scale. Can they bulk up?",
         "capturado": "2026-12-14T01:06:16-05:00"
-      },
-      {
-        "titulo": "Exista o no guerra, Abu Dhabi busca convertirse en la capital del capital",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
-        "publicacion": "Thu, 10 Dec 2026 10:10:45 +0000",
-        "titulo_fuente": "War or no war, Abu Dhabi wants to be the capital of capital",
-        "capturado": "2026-12-10T20:08:39-05:00"
-      },
-      {
-        "titulo": "Un escándalo de fraude en investigaciones conmociona a la economía",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
-        "publicacion": "Thu, 10 Dec 2026 10:10:30 +0000",
-        "titulo_fuente": "A research-fraud scandal rattles economics",
-        "capturado": "2026-12-10T20:08:39-05:00"
       }
     ],
     "BBC": [
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "La postura de Benjamin Cowen sobre Bitcoin sin CEO enfrenta prueba de 1.1 millones de BTC",
-        "url": "https://es.finance.yahoo.com/noticias/argumento-benjamin-cowen-bitcoin-ceo-030308452.html",
-        "titulo_fuente": "El argumento de Benjamin Cowen sobre Bitcoin sin CEO enfrenta una prueba de 1.1 millones de BTC",
-        "capturado": "2026-12-16T23:47:04-05:00"
+        "titulo": "El alza tecnológica y convenios de IA elevan futuros de EE. UU. previo a la apertura del jueves",
+        "url": "https://es.finance.yahoo.com/noticias/repunte-tecnol%C3%B3gico-acuerdos-ia-impulsan-120140561.html",
+        "titulo_fuente": "El repunte tecnológico y los acuerdos de IA impulsan los futuros estadounidenses antes de la apertura del jueves.",
+        "capturado": "2026-12-17T07:26:56-05:00"
       },
       {
-        "titulo": "Acción de Micron gana 8% tras pacto con Apple, pero ¿los resultados impulsarán la subida o la hundirán?",
-        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-micron-sube-8-acuerdo-021100437.html",
-        "titulo_fuente": "Acción de Micron sube 8% por acuerdo con Apple, pero ¿los resultados impulsarán el rally o lo hundirán?",
-        "capturado": "2026-12-16T23:47:04-05:00"
+        "titulo": "Azerbaiyán consolida nexos económicos con EE. UU. y apoya un cinturón de estabilidad",
+        "url": "https://es.finance.yahoo.com/noticias/azerbaiy%C3%A1n-refuerza-lazos-econ%C3%B3micos-ee-110958392.html",
+        "titulo_fuente": "Azerbaiyán refuerza sus lazos económicos con EE.UU. y respalda un \"cinturón de estabilidad\"",
+        "capturado": "2026-12-17T07:26:56-05:00"
       },
       {
-        "titulo": "Nuevo estudio de IA cuestiona el encriptado de Bitcoin, pero expertos no ven amenaza",
-        "url": "https://es.finance.yahoo.com/noticias/investigaci%C3%B3n-ia-pone-duda-cifrado-015027398.html",
-        "titulo_fuente": "Nueva investigación de IA pone en duda el cifrado de Bitcoin, pero expertos no ven amenaza",
-        "capturado": "2026-12-16T23:47:04-05:00"
+        "titulo": "¿Por qué UBS proyecta alzas en las acciones de SpaceX tras un descenso del 35%?",
+        "url": "https://es.finance.yahoo.com/noticias/ubs-alcista-acciones-spacex-ca%C3%ADda-110700129.html",
+        "titulo_fuente": "¿Por qué UBS es alcista con las acciones de SpaceX tras una caída del 35%?",
+        "capturado": "2026-12-17T07:26:56-05:00"
       },
       {
-        "titulo": "Krinsky de BTIG afirma que el S&P 500 aún no toca suelo y apunta a 6.600",
-        "url": "https://es.finance.yahoo.com/noticias/krinsky-btig-piso-s-p-010500525.html",
-        "titulo_fuente": "Krinsky de BTIG dice que aún no hay un piso para el S&P 500 y apunta a 6.600",
-        "capturado": "2026-12-16T23:47:04-05:00"
+        "titulo": "Recorte impositivo de Brasil a importaciones de bajo costo otorga alivio a vendedores en línea",
+        "url": "https://es.finance.yahoo.com/noticias/rebaja-fiscal-brasil-importaciones-costo-110004710.html",
+        "titulo_fuente": "Rebaja fiscal de Brasil a importaciones de bajo costo supone un respiro para vendedores en línea",
+        "capturado": "2026-12-17T07:26:56-05:00"
       },
       {
-        "titulo": "Acciones bancarias rompen racha récord de 12 días de caída, pero el mercado bajista sigue",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-bancarias-ponen-racha-r%C3%A9cord-003000151.html",
-        "titulo_fuente": "Las acciones bancarias ponen fin a una racha récord de 12 días a la baja, pero el mercado bajista continúa",
-        "capturado": "2026-12-16T23:47:04-05:00"
+        "titulo": "Temores cuánticos impactaron a Bitcoin en diciembre y expertos proyectan el panorama para 2027",
+        "url": "https://es.finance.yahoo.com/noticias/temores-cu%C3%A1nticos-sacudieron-bitcoin-diciembre-110000874.html",
+        "titulo_fuente": "Los temores cuánticos sacudieron a Bitcoin en diciembre. Expertos opinan sobre lo que depara 2027",
+        "capturado": "2026-12-17T07:26:56-05:00"
       }
     ]
   }
