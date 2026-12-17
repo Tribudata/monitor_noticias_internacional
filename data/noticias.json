@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T07:26:56-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-17T13:50:15-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "El alza tecnológica y convenios de IA elevan futuros de EE. UU. previo a la apertura del jueves",
-        "url": "https://es.finance.yahoo.com/noticias/repunte-tecnol%C3%B3gico-acuerdos-ia-impulsan-120140561.html",
-        "titulo_fuente": "El repunte tecnológico y los acuerdos de IA impulsan los futuros estadounidenses antes de la apertura del jueves.",
-        "capturado": "2026-12-17T07:26:56-05:00"
+        "titulo": "Rebaja de impuestos en Brasil a importaciones baratas estimula ventas por internet entre restricciones",
+        "url": "https://es.finance.yahoo.com/noticias/rebaja-fiscal-brasil-importaciones-costo-183345186.html",
+        "titulo_fuente": "Rebaja fiscal de Brasil a importaciones de bajo costo impulsa ventas en línea en medio de restricciones",
+        "capturado": "2026-12-17T13:50:15-05:00"
       },
       {
-        "titulo": "Azerbaiyán consolida nexos económicos con EE. UU. y apoya un cinturón de estabilidad",
-        "url": "https://es.finance.yahoo.com/noticias/azerbaiy%C3%A1n-refuerza-lazos-econ%C3%B3micos-ee-110958392.html",
-        "titulo_fuente": "Azerbaiyán refuerza sus lazos económicos con EE.UU. y respalda un \"cinturón de estabilidad\"",
-        "capturado": "2026-12-17T07:26:56-05:00"
+        "titulo": "Fondos cotizados en bolsa repuntan ante el avance de las acciones estadounidenses luego del mediodía",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-medida-181413717.html",
+        "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses avanzan después del mediodía.",
+        "capturado": "2026-12-17T13:50:15-05:00"
       },
       {
-        "titulo": "¿Por qué UBS proyecta alzas en las acciones de SpaceX tras un descenso del 35%?",
-        "url": "https://es.finance.yahoo.com/noticias/ubs-alcista-acciones-spacex-ca%C3%ADda-110700129.html",
-        "titulo_fuente": "¿Por qué UBS es alcista con las acciones de SpaceX tras una caída del 35%?",
-        "capturado": "2026-12-17T07:26:56-05:00"
+        "titulo": "EE. UU. registra su menor alza poblacional histórica luego de la ofensiva migratoria de Trump",
+        "url": "https://es.finance.yahoo.com/noticias/ee-uu-registra-menor-crecimiento-175533142.html",
+        "titulo_fuente": "EE.UU. registra el menor crecimiento demográfico de su historia tras la ofensiva migratoria de Trump",
+        "capturado": "2026-12-17T13:50:15-05:00"
       },
       {
-        "titulo": "Recorte impositivo de Brasil a importaciones de bajo costo otorga alivio a vendedores en línea",
-        "url": "https://es.finance.yahoo.com/noticias/rebaja-fiscal-brasil-importaciones-costo-110004710.html",
-        "titulo_fuente": "Rebaja fiscal de Brasil a importaciones de bajo costo supone un respiro para vendedores en línea",
-        "capturado": "2026-12-17T07:26:56-05:00"
+        "titulo": "Tasas de créditos hipotecarios en EE. UU. caen por primera vez en tres semanas",
+        "url": "https://es.finance.yahoo.com/noticias/tasas-hipotecarias-ee-uu-bajan-173844036.html",
+        "titulo_fuente": "Tasas hipotecarias en EE.UU. bajan por primera vez en tres semanas",
+        "capturado": "2026-12-17T13:50:15-05:00"
       },
       {
-        "titulo": "Temores cuánticos impactaron a Bitcoin en diciembre y expertos proyectan el panorama para 2027",
-        "url": "https://es.finance.yahoo.com/noticias/temores-cu%C3%A1nticos-sacudieron-bitcoin-diciembre-110000874.html",
-        "titulo_fuente": "Los temores cuánticos sacudieron a Bitcoin en diciembre. Expertos opinan sobre lo que depara 2027",
-        "capturado": "2026-12-17T07:26:56-05:00"
+        "titulo": "Ethereum encabeza la prueba de riesgo blockchain de S&P mientras 2 blockchains clave se rezagan",
+        "url": "https://es.finance.yahoo.com/noticias/ethereum-lidera-prueba-riesgo-blockchain-171135986.html",
+        "titulo_fuente": "Ethereum lidera la prueba de riesgo blockchain de S&P mientras 2 blockchains clave se quedan atrás",
+        "capturado": "2026-12-17T13:50:15-05:00"
       }
     ]
   }
