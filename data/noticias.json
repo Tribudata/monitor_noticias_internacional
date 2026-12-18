@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T07:01:34-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-18T13:39:21-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Economist": [
       {
@@ -41,6 +41,13 @@
     ],
     "BBC": [
       {
+        "titulo": "Sicilia autoriza pagar cientos de euros mensuales a jóvenes para evitar su emigración de la isla",
+        "url": "https://www.bbc.com/mundo/articles/cq14333kkyxyo",
+        "publicacion": "2026-12-18",
+        "titulo_fuente": "Sicilia aprueba pagar a los jóvenes cientos de euros al mes para evitar que emigren de la isla",
+        "capturado": "2026-12-18T13:39:21-05:00"
+      },
+      {
         "titulo": "De qué forma la Argentina de Milei terminó en recesión en medio de una economía a dos velocidades",
         "url": "https://www.bbc.com/mundo/articles/cmy49x9py384o",
         "publicacion": "2026-12-16",
@@ -67,45 +74,38 @@
         "publicacion": "PT19S",
         "titulo_fuente": "El momento en que caen en apenas segundos las torres de una central eléctrica demolidas, Duración 0,19",
         "capturado": "2026-12-14T23:31:49-05:00"
-      },
-      {
-        "titulo": "Las gráficas muestran cómo la cifra de argentinos en Brasil se duplicó bajo el gobierno de Javier Milei",
-        "url": "https://www.bbc.com/mundo/articles/c9vg2jgrj4l6o",
-        "publicacion": "2026-12-14",
-        "titulo_fuente": "Los gráficos que muestran cómo el número de argentinos que viven en Brasil se duplicó durante el gobierno de Javier Milei",
-        "capturado": "2026-12-14T23:31:49-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "Toomey de Morgan Stanley cita pesimismo máximo mientras la Fed prevé más incrementos de tasas",
-        "url": "https://es.finance.yahoo.com/noticias/toomey-morgan-stanley-habla-pesimismo-030200666.html",
-        "titulo_fuente": "Toomey de Morgan Stanley habla de pesimismo máximo mientras la Fed proyecta más subidas de tasas",
-        "capturado": "2026-12-17T23:04:48-05:00"
+        "titulo": "Los fondos cotizados en bolsa ganan terreno tras la subida de acciones estadounidenses luego del mediodía",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-avanzan-medida-180811379.html",
+        "titulo_fuente": "Los fondos cotizados en bolsa avanzan a medida que las acciones estadounidenses suben después del mediodía.",
+        "capturado": "2026-12-18T13:39:21-05:00"
       },
       {
-        "titulo": "Yardeni afirma que 1 aumento más a la tasa de la Fed sería suficiente pero ¿coincide la Fed?",
-        "url": "https://es.finance.yahoo.com/noticias/yardeni-1-subida-tasa-inter%C3%A9s-023728536.html",
-        "titulo_fuente": "Yardeni dice que 1 subida más de la tasa de interés de la Fed podría ser suficiente, pero ¿está de acuerdo la Fed?",
-        "capturado": "2026-12-17T23:04:48-05:00"
+        "titulo": "Anthropic toca récord mientras Wall Street cae a horas de compra en índice por 18.7 mil millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/anthropic-alcanza-m%C3%A1ximo-hist%C3%B3rico-wall-174916723.html",
+        "titulo_fuente": "Anthropic alcanza máximo histórico mientras Wall Street cae, horas antes de una compra en el índice de 18.7 mil millones de dólares",
+        "capturado": "2026-12-18T13:39:21-05:00"
       },
       {
-        "titulo": "Inflación subyacente de Japón se ubica en 2.6% previo al alza de tasas del BOJ: ¿se recuperará el yen?",
-        "url": "https://es.finance.yahoo.com/noticias/inflaci%C3%B3n-subyacente-jap%C3%B3n-llega-2-023000132.html",
-        "titulo_fuente": "La inflación subyacente de Japón llega a 2.6% antes de la subida de tasas del BOJ: ¿se recuperará el yen?",
-        "capturado": "2026-12-17T23:04:48-05:00"
+        "titulo": "UE y Reino Unido aplazarían por dos años acuerdo comercial de vehículos eléctricos según fuentes",
+        "url": "https://es.finance.yahoo.com/noticias/ue-reino-unido-aplazar-a%C3%B1os-165212797.html",
+        "titulo_fuente": "UE y Reino Unido podrían aplazar dos años acuerdo comercial sobre vehículos eléctricos: fuentes",
+        "capturado": "2026-12-18T13:39:21-05:00"
       },
       {
-        "titulo": "Mark Yusko gestor de fondos de cobertura califica el precio de Bitcoin de zona de compra imperdible",
-        "url": "https://es.finance.yahoo.com/noticias/gestor-fondos-cobertura-mark-yusko-020000841.html",
-        "titulo_fuente": "El gestor de fondos de cobertura Mark Yusko llama al precio de Bitcoin “zona de compra imperdible”",
-        "capturado": "2026-12-17T23:04:48-05:00"
+        "titulo": "La tailandesa Tipco busca un pacto para importar petróleo de Venezuela según fuentes",
+        "url": "https://es.finance.yahoo.com/noticias/tailand%C3%A9s-tipco-busca-acuerdo-importar-165122604.html",
+        "titulo_fuente": "Tailandés Tipco busca un acuerdo para importar crudo venezolano: fuentes",
+        "capturado": "2026-12-18T13:39:21-05:00"
       },
       {
-        "titulo": "Ensayos poscuánticos de XRP Ledger progresan con 4 esquemas operando en AlphaNet",
-        "url": "https://es.finance.yahoo.com/noticias/pruebas-poscu%C3%A1nticas-xrp-ledger-avanzan-013544152.html",
-        "titulo_fuente": "Pruebas poscuánticas de XRP Ledger avanzan con 4 esquemas ejecutándose en AlphaNet",
-        "capturado": "2026-12-17T23:04:48-05:00"
+        "titulo": "La actividad económica argentina mantendría su racha desfavorable en octubre",
+        "url": "https://es.finance.yahoo.com/noticias/actividad-econ%C3%B3mica-argentina-mantendr%C3%ADa-racha-164825641.html",
+        "titulo_fuente": "Actividad económica de Argentina mantendría racha negativa en octubre",
+        "capturado": "2026-12-18T13:39:21-05:00"
       }
     ]
   }
