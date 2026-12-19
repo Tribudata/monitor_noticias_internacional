@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-19T04:57:18-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-19T10:25:05-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Economist": [
       {
@@ -78,33 +78,33 @@
     ],
     "Yahoo": [
       {
+        "titulo": "Congreso colombiano aprueba ley fiscal debilitada, insuficiente para sanear las finanzas públicas",
+        "url": "https://es.finance.yahoo.com/noticias/congreso-colombia-aprueba-diluida-ley-134057566.html",
+        "titulo_fuente": "Congreso de Colombia aprueba diluida ley fiscal, insuficiente para poner en orden las finanzas públicas",
+        "capturado": "2026-12-19T10:25:05-05:00"
+      },
+      {
+        "titulo": "Condenan a soldado estadounidense por apostar 400.000 dólares en Polymarket",
+        "url": "https://es.finance.yahoo.com/noticias/soldado-estadounidense-condenado-apostar-400-130936863.html",
+        "titulo_fuente": "El soldado estadounidense es condenado tras apostar 400.000 dólares en Polymarket",
+        "capturado": "2026-12-19T10:25:05-05:00"
+      },
+      {
+        "titulo": "La bonanza del tequila en México contamina ríos y arroyos con residuos industriales",
+        "url": "https://es.finance.yahoo.com/noticias/auge-tequila-m%C3%A9xico-contamina-r%C3%ADos-125804554.html",
+        "titulo_fuente": "Auge del tequila en México contamina ríos y arroyos con desechos industriales",
+        "capturado": "2026-12-19T10:25:05-05:00"
+      },
+      {
+        "titulo": "Boom tequilero en México contamina ríos y arroyos con desperdicios industriales",
+        "url": "https://es.finance.yahoo.com/noticias/auge-tequila-m%C3%A9xico-contamina-r%C3%ADos-120937213.html",
+        "titulo_fuente": "Auge del tequila en México contamina ríos y arroyos con desechos industriales",
+        "capturado": "2026-12-19T10:25:05-05:00"
+      },
+      {
         "titulo": "Francia avala el presupuesto de 2027 al descartar las últimas mociones de censura",
         "url": "https://es.finance.yahoo.com/noticias/francia-aprueba-presupuesto-2027-rechazo-083548000.html",
         "titulo_fuente": "Francia aprueba el presupuesto de 2027 tras el rechazo de las últimas mociones de censura",
-        "capturado": "2026-12-19T04:57:18-05:00"
-      },
-      {
-        "titulo": "Actualización: Bolsas de EE.UU. suben por software de tecnológicas pese a alza en bonos del Tesoro y dólar",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-repuntan-213652909.html",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses repuntan gracias al impulso del software de las grandes tecnológicas, que ayuda a contrarrestar el aumento de los rendimientos de los bonos del Tesoro y la fortaleza del dólar.",
-        "capturado": "2026-12-19T04:57:18-05:00"
-      },
-      {
-        "titulo": "Bolsas de EE.UU. suben esta semana: alza navideña tecnológica resiste rendimientos y dólar a 21 meses",
-        "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-semana-211621166.html",
-        "titulo_fuente": "Los índices bursátiles estadounidenses suben esta semana mientras el repunte navideño de las grandes tecnológicas desafía los mayores rendimientos de los bonos del Tesoro y el máximo de 21 meses del dólar.",
-        "capturado": "2026-12-19T04:57:18-05:00"
-      },
-      {
-        "titulo": "Nexus Mods pide aguardar GTA 6 oficial para PC; su port no oficial más usado excede 2 millones de descargas",
-        "url": "https://es-us.noticias.yahoo.com/nexus-mods-pide-jugadores-esperen-205137617.html",
-        "titulo_fuente": "Nexus Mods pide a los jugadores que esperen la versión oficial de GTA 6 en PC, mientras su port no oficial más usado supera los 2 millones de descargas",
-        "capturado": "2026-12-19T04:57:18-05:00"
-      },
-      {
-        "titulo": "Clientes de Binance en 4 países de la UE disponen de 13 días previo al cierre de sus cuentas",
-        "url": "https://es.finance.yahoo.com/noticias/usuarios-binance-4-pa%C3%ADses-ue-202841725.html",
-        "titulo_fuente": "Usuarios de Binance en 4 países de la UE tienen 13 días antes de que cierren sus cuentas",
         "capturado": "2026-12-19T04:57:18-05:00"
       }
     ]
