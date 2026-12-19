@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T22:59:32-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-19T04:57:18-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Los fondos cotizados en bolsa ganan terreno tras la subida de acciones estadounidenses luego del mediodía",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-avanzan-medida-180811379.html",
-        "titulo_fuente": "Los fondos cotizados en bolsa avanzan a medida que las acciones estadounidenses suben después del mediodía.",
-        "capturado": "2026-12-18T13:39:21-05:00"
+        "titulo": "Francia avala el presupuesto de 2027 al descartar las últimas mociones de censura",
+        "url": "https://es.finance.yahoo.com/noticias/francia-aprueba-presupuesto-2027-rechazo-083548000.html",
+        "titulo_fuente": "Francia aprueba el presupuesto de 2027 tras el rechazo de las últimas mociones de censura",
+        "capturado": "2026-12-19T04:57:18-05:00"
       },
       {
-        "titulo": "Anthropic toca récord mientras Wall Street cae a horas de compra en índice por 18.7 mil millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/anthropic-alcanza-m%C3%A1ximo-hist%C3%B3rico-wall-174916723.html",
-        "titulo_fuente": "Anthropic alcanza máximo histórico mientras Wall Street cae, horas antes de una compra en el índice de 18.7 mil millones de dólares",
-        "capturado": "2026-12-18T13:39:21-05:00"
+        "titulo": "Actualización: Bolsas de EE.UU. suben por software de tecnológicas pese a alza en bonos del Tesoro y dólar",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-repuntan-213652909.html",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses repuntan gracias al impulso del software de las grandes tecnológicas, que ayuda a contrarrestar el aumento de los rendimientos de los bonos del Tesoro y la fortaleza del dólar.",
+        "capturado": "2026-12-19T04:57:18-05:00"
       },
       {
-        "titulo": "UE y Reino Unido aplazarían por dos años acuerdo comercial de vehículos eléctricos según fuentes",
-        "url": "https://es.finance.yahoo.com/noticias/ue-reino-unido-aplazar-a%C3%B1os-165212797.html",
-        "titulo_fuente": "UE y Reino Unido podrían aplazar dos años acuerdo comercial sobre vehículos eléctricos: fuentes",
-        "capturado": "2026-12-18T13:39:21-05:00"
+        "titulo": "Bolsas de EE.UU. suben esta semana: alza navideña tecnológica resiste rendimientos y dólar a 21 meses",
+        "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-suben-semana-211621166.html",
+        "titulo_fuente": "Los índices bursátiles estadounidenses suben esta semana mientras el repunte navideño de las grandes tecnológicas desafía los mayores rendimientos de los bonos del Tesoro y el máximo de 21 meses del dólar.",
+        "capturado": "2026-12-19T04:57:18-05:00"
       },
       {
-        "titulo": "La tailandesa Tipco busca un pacto para importar petróleo de Venezuela según fuentes",
-        "url": "https://es.finance.yahoo.com/noticias/tailand%C3%A9s-tipco-busca-acuerdo-importar-165122604.html",
-        "titulo_fuente": "Tailandés Tipco busca un acuerdo para importar crudo venezolano: fuentes",
-        "capturado": "2026-12-18T13:39:21-05:00"
+        "titulo": "Nexus Mods pide aguardar GTA 6 oficial para PC; su port no oficial más usado excede 2 millones de descargas",
+        "url": "https://es-us.noticias.yahoo.com/nexus-mods-pide-jugadores-esperen-205137617.html",
+        "titulo_fuente": "Nexus Mods pide a los jugadores que esperen la versión oficial de GTA 6 en PC, mientras su port no oficial más usado supera los 2 millones de descargas",
+        "capturado": "2026-12-19T04:57:18-05:00"
       },
       {
-        "titulo": "La actividad económica argentina mantendría su racha desfavorable en octubre",
-        "url": "https://es.finance.yahoo.com/noticias/actividad-econ%C3%B3mica-argentina-mantendr%C3%ADa-racha-164825641.html",
-        "titulo_fuente": "Actividad económica de Argentina mantendría racha negativa en octubre",
-        "capturado": "2026-12-18T13:39:21-05:00"
+        "titulo": "Clientes de Binance en 4 países de la UE disponen de 13 días previo al cierre de sus cuentas",
+        "url": "https://es.finance.yahoo.com/noticias/usuarios-binance-4-pa%C3%ADses-ue-202841725.html",
+        "titulo_fuente": "Usuarios de Binance en 4 países de la UE tienen 13 días antes de que cierren sus cuentas",
+        "capturado": "2026-12-19T04:57:18-05:00"
       }
     ]
   }
