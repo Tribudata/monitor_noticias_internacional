@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-20T10:34:38-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-20T14:48:06-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Economist": [
+      {
+        "titulo": "¿Cuál economía registró el mejor desempeño en 2026?",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+        "publicacion": "Sun, 20 Dec 2026 15:56:00 +0000",
+        "titulo_fuente": "Which economy did best in 2026?",
+        "capturado": "2026-12-20T14:48:06-05:00"
+      },
       {
         "titulo": "La inteligencia artificial redefinirá los límites de las empresas",
         "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
@@ -30,16 +37,16 @@
         "publicacion": "Tue, 15 Dec 2026 19:20:17 +0000",
         "titulo_fuente": "Europe’s banks measure up to America’s better than you might think",
         "capturado": "2026-12-15T20:56:33-05:00"
-      },
-      {
-        "titulo": "Los bancos europeos no tienen escala continental. ¿Podrán incrementar su tamaño?",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
-        "publicacion": "Sun, 13 Dec 2026 11:27:47 +0000",
-        "titulo_fuente": "European banks lack continental scale. Can they bulk up?",
-        "capturado": "2026-12-14T01:06:16-05:00"
       }
     ],
     "BBC": [
+      {
+        "titulo": "JP Morgan, magnate que aisló toda la noche a los banqueros más poderosos de Nueva York para salvar Wall Street",
+        "url": "https://www.bbc.com/mundo/articles/c99d475nmvko",
+        "publicacion": "2026-12-20",
+        "titulo_fuente": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
+        "capturado": "2026-12-20T14:48:06-05:00"
+      },
       {
         "titulo": "Sicilia autoriza pagar cientos de euros mensuales a jóvenes para evitar su emigración de la isla",
         "url": "https://www.bbc.com/mundo/articles/cq14333kkyxyo",
@@ -67,45 +74,38 @@
         "publicacion": "2026-12-15",
         "titulo_fuente": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
         "capturado": "2026-12-15T20:56:33-05:00"
-      },
-      {
-        "titulo": "El instante en que caen en pocos segundos las torres demolidas de una planta eléctrica, Duración 0,19",
-        "url": "https://www.bbc.com/mundo/watch/cmrlg6we5xn9o",
-        "publicacion": "PT19S",
-        "titulo_fuente": "El momento en que caen en apenas segundos las torres de una central eléctrica demolidas, Duración 0,19",
-        "capturado": "2026-12-14T23:31:49-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "Bitcoin muestra un indicador inusual que precedió a un alza navideña del 26%",
-        "url": "https://es.finance.yahoo.com/noticias/bitcoin-mostrando-se%C3%B1al-com%C3%BAn-antecedi%C3%B3-063029561.html",
-        "titulo_fuente": "Bitcoin está mostrando una señal poco común que antecedió a un rally navideño del 26%",
-        "capturado": "2026-12-20T04:55:50-05:00"
+        "titulo": "BitGo aventaja por 0.8 puntos a Coinbase, custodio del Bitcoin de BlackRock",
+        "url": "https://es.finance.yahoo.com/noticias/bitgo-supera-coinbase-custodio-bitcoin-182600727.html",
+        "titulo_fuente": "BitGo supera a Coinbase, custodio de Bitcoin de BlackRock, por 0.8 puntos",
+        "capturado": "2026-12-20T14:48:06-05:00"
       },
       {
-        "titulo": "Francia excluye controvertidas propuestas de impuestos a criptomonedas de su presupuesto 2027",
-        "url": "https://es.finance.yahoo.com/noticias/francia-elimina-pol%C3%A9micos-planes-impuestos-223826579.html",
-        "titulo_fuente": "Francia elimina polémicos planes de impuestos a las criptomonedas de su presupuesto 2027",
-        "capturado": "2026-12-20T04:55:50-05:00"
+        "titulo": "Estancamiento en Reino Unido: caen ventas de autos y Banco de Inglaterra evalúa subir tasas",
+        "url": "https://es.finance.yahoo.com/noticias/reino-unido-estanca-caen-ventas-113406290.html",
+        "titulo_fuente": "Reino Unido se estanca: caen ventas de coches y el Banco de Inglaterra sopesa otra subida de tipos",
+        "capturado": "2026-12-20T14:48:06-05:00"
       },
       {
-        "titulo": "La brasileña Raizen acudirá a Moelis y Citigroup para administrar venta de unidad de distribución: fuentes",
-        "url": "https://es.finance.yahoo.com/noticias/brasile%C3%B1a-raizen-recurrir%C3%A1-moelis-citigroup-210153104.html",
-        "titulo_fuente": "La brasileña Raizen recurrirá a Moelis y Citigroup para gestionar venta de unidad de distribución: fuentes",
-        "capturado": "2026-12-19T17:47:46-05:00"
+        "titulo": "Según fuentes, un dron impactó dos buques petroleros en puertos iraquíes de Basora",
+        "url": "https://es.finance.yahoo.com/noticias/petroleros-alcanzados-dron-puertos-iraqu%C3%ADes-150623630.html",
+        "titulo_fuente": "Dos petroleros son alcanzados por un dron en puertos iraquíes de Basora, dicen fuentes",
+        "capturado": "2026-12-20T14:48:06-05:00"
       },
       {
-        "titulo": "Los ETF de XRP anotan su peor mes, ¿descenderá aún más su precio?",
-        "url": "https://es.finance.yahoo.com/noticias/etf-xrp-registran-peor-mes-204456795.html",
-        "titulo_fuente": "Los ETF de XRP registran su peor mes. ¿Bajará más el precio?",
-        "capturado": "2026-12-19T17:47:46-05:00"
+        "titulo": "Expertos no ven con optimismo la cotización del oro para 2027 y aquí explicamos la razón",
+        "url": "https://es.finance.yahoo.com/noticias/expertos-optimistas-precio-oro-2027-124244649.html",
+        "titulo_fuente": "Los expertos no son optimistas sobre el precio del oro en 2027. Aquí te explicamos por qué",
+        "capturado": "2026-12-20T14:48:06-05:00"
       },
       {
-        "titulo": "Anglo American indica que frena mina chilena de cobre Los Bronces tras fallo de autoridades",
-        "url": "https://es.finance.yahoo.com/noticias/anglo-american-detiene-mina-chilena-203944427.html",
-        "titulo_fuente": "Anglo American dice detiene mina chilena de cobre Los Bronces tras resolución de autoridades",
-        "capturado": "2026-12-19T17:47:46-05:00"
+        "titulo": "Compras chinas de soya desde Brasil se reducen en noviembre ante una baja demanda",
+        "url": "https://es.finance.yahoo.com/noticias/importaciones-chinas-soja-procedentes-brasil-124214307.html",
+        "titulo_fuente": "Las importaciones chinas de soja procedentes de Brasil caen en noviembre debido a escasa demanda",
+        "capturado": "2026-12-20T14:48:06-05:00"
       }
     ]
   }
