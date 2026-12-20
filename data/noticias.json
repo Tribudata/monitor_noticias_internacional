@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-19T22:48:18-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-20T04:55:50-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economist": [
       {
@@ -78,6 +78,18 @@
     ],
     "Yahoo": [
       {
+        "titulo": "Bitcoin muestra un indicador inusual que precedió a un alza navideña del 26%",
+        "url": "https://es.finance.yahoo.com/noticias/bitcoin-mostrando-se%C3%B1al-com%C3%BAn-antecedi%C3%B3-063029561.html",
+        "titulo_fuente": "Bitcoin está mostrando una señal poco común que antecedió a un rally navideño del 26%",
+        "capturado": "2026-12-20T04:55:50-05:00"
+      },
+      {
+        "titulo": "Francia excluye controvertidas propuestas de impuestos a criptomonedas de su presupuesto 2027",
+        "url": "https://es.finance.yahoo.com/noticias/francia-elimina-pol%C3%A9micos-planes-impuestos-223826579.html",
+        "titulo_fuente": "Francia elimina polémicos planes de impuestos a las criptomonedas de su presupuesto 2027",
+        "capturado": "2026-12-20T04:55:50-05:00"
+      },
+      {
         "titulo": "La brasileña Raizen acudirá a Moelis y Citigroup para administrar venta de unidad de distribución: fuentes",
         "url": "https://es.finance.yahoo.com/noticias/brasile%C3%B1a-raizen-recurrir%C3%A1-moelis-citigroup-210153104.html",
         "titulo_fuente": "La brasileña Raizen recurrirá a Moelis y Citigroup para gestionar venta de unidad de distribución: fuentes",
@@ -93,18 +105,6 @@
         "titulo": "Anglo American indica que frena mina chilena de cobre Los Bronces tras fallo de autoridades",
         "url": "https://es.finance.yahoo.com/noticias/anglo-american-detiene-mina-chilena-203944427.html",
         "titulo_fuente": "Anglo American dice detiene mina chilena de cobre Los Bronces tras resolución de autoridades",
-        "capturado": "2026-12-19T17:47:46-05:00"
-      },
-      {
-        "titulo": "China podría vencer en la carrera de IA mientras acciones de Estados Unidos asumen mayor riesgo en 2027",
-        "url": "https://es.finance.yahoo.com/noticias/china-ganar-carrera-ia-acciones-182049414.html",
-        "titulo_fuente": "China podría ganar la carrera de IA mientras las acciones de Estados Unidos enfrentan mayor riesgo en 2027",
-        "capturado": "2026-12-19T17:47:46-05:00"
-      },
-      {
-        "titulo": "¿Podría Marco Rubio ser un mandatario más pro-cripto que Trump en 2029?",
-        "url": "https://es.finance.yahoo.com/noticias/marco-rubio-ser-presidente-pro-153844010.html",
-        "titulo_fuente": "¿Podría Marco Rubio ser un mejor presidente pro-cripto que Trump en 2029?",
         "capturado": "2026-12-19T17:47:46-05:00"
       }
     ]
