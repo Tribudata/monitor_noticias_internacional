@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-22T00:41:47-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-22T08:32:58-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Economist": [
+      {
+        "titulo": "Así logró el crédito privado superar su año más difícil",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+        "publicacion": "Mon, 21 Dec 2026 13:45:56 +0000",
+        "titulo_fuente": "How private credit toughed out its annus horribilis",
+        "capturado": "2026-12-22T08:32:58-05:00"
+      },
       {
         "titulo": "¿Cuál economía registró el mejor desempeño en 2026?",
         "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
@@ -30,16 +37,16 @@
         "publicacion": "Wed, 16 Dec 2026 15:57:25 +0000",
         "titulo_fuente": "How the Grinch stole China’s consumer spending",
         "capturado": "2026-12-16T17:03:18-05:00"
-      },
-      {
-        "titulo": "Los bancos de Europa se equiparan a los de Estados Unidos mejor de lo que se cree",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
-        "publicacion": "Tue, 15 Dec 2026 19:20:17 +0000",
-        "titulo_fuente": "Europe’s banks measure up to America’s better than you might think",
-        "capturado": "2026-12-15T20:56:33-05:00"
       }
     ],
     "BBC": [
+      {
+        "titulo": "Razones de la recesión en la Argentina de Milei con una economía a dos velocidades, Duración 6,20",
+        "url": "https://www.bbc.com/mundo/watch/cwz007v3zej8o",
+        "publicacion": "PT6M20S",
+        "titulo_fuente": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\", Duración 6,20",
+        "capturado": "2026-12-22T08:32:58-05:00"
+      },
       {
         "titulo": "JP Morgan, magnate que aisló toda la noche a los banqueros más poderosos de Nueva York para salvar Wall Street",
         "url": "https://www.bbc.com/mundo/articles/c99d475nmvko",
@@ -67,45 +74,38 @@
         "publicacion": "2026-12-15",
         "titulo_fuente": "El testamento de Warren Buffett revela cómo se distribuirá la enorme fortuna del fallecido multimillonario",
         "capturado": "2026-12-14T23:31:49-05:00"
-      },
-      {
-        "titulo": "Razones del máximo nivel de endeudamiento de México en décadas y su comparación con América Latina",
-        "url": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro",
-        "publicacion": "2026-12-15",
-        "titulo_fuente": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
-        "capturado": "2026-12-15T20:56:33-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "Explicamos el mensaje ambiguo de Robert Kiyosaki luego de su retiro de las criptomonedas",
-        "url": "https://es.finance.yahoo.com/noticias/desciframos-publicaci%C3%B3n-cr%C3%ADptica-robert-kiyosaki-220908262.html",
-        "titulo_fuente": "Desciframos la publicación críptica de Robert Kiyosaki tras su salida de las criptomonedas",
-        "capturado": "2026-12-20T18:05:12-05:00"
+        "titulo": "Billeteras de XRP alcanzan pico récord: ¿por qué su precio cae 60%?",
+        "url": "https://es.finance.yahoo.com/noticias/wallets-xrp-alcanzan-m%C3%A1ximo-hist%C3%B3rico-120306511.html",
+        "titulo_fuente": "Las wallets de XRP alcanzan un máximo histórico. Entonces, ¿por qué el precio está 60% abajo?",
+        "capturado": "2026-12-22T08:32:58-05:00"
       },
       {
-        "titulo": "SpaceX pospone el ensayo de vuelo de Starship por una falla en la plataforma de lanzamiento",
-        "url": "https://es.finance.yahoo.com/noticias/spacex-aplaza-vuelo-prueba-starship-214703236.html",
-        "titulo_fuente": "SpaceX aplaza el vuelo de prueba de Starship debido a fallo en plataforma de lanzamiento",
-        "capturado": "2026-12-20T18:05:12-05:00"
+        "titulo": "La directora general de Commerzbank y su equipo dimiten tras la toma de control de UniCredit",
+        "url": "https://es.finance.yahoo.com/noticias/directora-general-commerzbank-equipo-dejan-094517390.html",
+        "titulo_fuente": "La directora general de Commerzbank y su equipo dejan el cargo tras la toma de control de UniCredit",
+        "capturado": "2026-12-22T08:32:58-05:00"
       },
       {
-        "titulo": "El Senado de EEUU avala una ley de control a exportaciones por inquietudes en torno a Nvidia",
-        "url": "https://es.finance.yahoo.com/noticias/senado-eeuu-aprueba-ley-control-202909205.html",
-        "titulo_fuente": "El Senado de EEUU aprueba una ley de control de exportaciones ante preocupaciones sobre Nvidia",
-        "capturado": "2026-12-20T18:05:12-05:00"
+        "titulo": "Proyectil no identificado golpea a un petrolero en el puerto iraquí de Basora",
+        "url": "https://es.finance.yahoo.com/noticias/proyectil-identificado-impacta-petrolero-puerto-114459093.html",
+        "titulo_fuente": "Proyectil no identificado impacta en petrolero en puerto iraquí de Basora",
+        "capturado": "2026-12-22T08:32:58-05:00"
       },
       {
-        "titulo": "BitGo aventaja por 0.8 puntos a Coinbase, custodio del Bitcoin de BlackRock",
-        "url": "https://es.finance.yahoo.com/noticias/bitgo-supera-coinbase-custodio-bitcoin-182600727.html",
-        "titulo_fuente": "BitGo supera a Coinbase, custodio de Bitcoin de BlackRock, por 0.8 puntos",
-        "capturado": "2026-12-20T14:48:06-05:00"
+        "titulo": "El sector automotor avanza en Europa en medio de la crisis de la industria",
+        "url": "https://es.finance.yahoo.com/noticias/mercado-autom%C3%B3vil-crece-europa-industria-065827536.html",
+        "titulo_fuente": "El mercado del automóvil crece en Europa mientras la industria entra en crisis",
+        "capturado": "2026-12-22T08:32:58-05:00"
       },
       {
-        "titulo": "Estancamiento en Reino Unido: caen ventas de autos y Banco de Inglaterra evalúa subir tasas",
-        "url": "https://es.finance.yahoo.com/noticias/reino-unido-estanca-caen-ventas-113406290.html",
-        "titulo_fuente": "Reino Unido se estanca: caen ventas de coches y el Banco de Inglaterra sopesa otra subida de tipos",
-        "capturado": "2026-12-20T14:48:06-05:00"
+        "titulo": "Previsiones de exportar chips frenan a Wall Street previo a apertura; Asia cae, Europa sube",
+        "url": "https://es.finance.yahoo.com/noticias/perspectivas-exportaci%C3%B3n-chips-frenan-expectativas-110355087.html",
+        "titulo_fuente": "Las perspectivas de exportación de chips frenan las expectativas de Wall Street antes de la apertura; Asia baja, Europa sube.",
+        "capturado": "2026-12-22T08:32:58-05:00"
       }
     ]
   }
