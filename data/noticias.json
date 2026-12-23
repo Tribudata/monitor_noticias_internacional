@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-23T03:35:22-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-23T12:01:57-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Economist": [
       {
@@ -41,6 +41,13 @@
     ],
     "BBC": [
       {
+        "titulo": "El nuevo embalse para rescatar el Canal de Panamá reubicará a cientos de familias, Duración 11,02",
+        "url": "https://www.bbc.com/mundo/watch/crd66qd5xp35o",
+        "publicacion": "PT11M2S",
+        "titulo_fuente": "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias, Duración 11,02",
+        "capturado": "2026-12-23T12:01:57-05:00"
+      },
+      {
         "titulo": "Anglo American: rol y sedes en América Latina de la minera que contaminó el río principal de Santiago de Chile",
         "url": "https://www.bbc.com/mundo/articles/cm7556r1p36qo",
         "publicacion": "2026-12-22",
@@ -67,45 +74,38 @@
         "publicacion": "2026-12-20",
         "titulo_fuente": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
         "capturado": "2026-12-20T14:48:06-05:00"
-      },
-      {
-        "titulo": "Sicilia autoriza pagar cientos de euros mensuales a jóvenes para evitar su emigración de la isla",
-        "url": "https://www.bbc.com/mundo/articles/cq14333kkyxyo",
-        "publicacion": "2026-12-18",
-        "titulo_fuente": "Sicilia aprueba pagar a los jóvenes cientos de euros al mes para evitar que emigren de la isla",
-        "capturado": "2026-12-18T13:39:21-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "El valor de Bitcoin aumenta 10% luego de liquidaciones cripto por 600 millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/precio-bitcoin-sube-10-ola-235503352.html",
-        "titulo_fuente": "El precio de Bitcoin sube 10% tras una ola de liquidaciones cripto de 600 millones de dólares",
-        "capturado": "2026-12-22T20:57:40-05:00"
+        "titulo": "Magnate venezolano Ruperti atribuye su arresto al intento de cobrar 610 millones de dólares a PDVSA",
+        "url": "https://es.finance.yahoo.com/noticias/magnate-venezolano-ruperti-detenci%C3%B3n-intento-164411983.html",
+        "titulo_fuente": "Magnate venezolano Ruperti dice detención se dio tras intento de recuperar 610 millones dólares de PDVSA",
+        "capturado": "2026-12-23T12:01:57-05:00"
       },
       {
-        "titulo": "Anthropic no lograría contener a su propia IA en caso de que pierda el control",
-        "url": "https://es.finance.yahoo.com/noticias/anthropic-ser-capaz-detener-ia-234726267.html",
-        "titulo_fuente": "Anthropic podría no ser capaz de detener a su propia IA si se descontrola",
-        "capturado": "2026-12-22T20:57:40-05:00"
+        "titulo": "En Europa la inflación incrementa el costo de energía y alimentos para la Navidad de 2026",
+        "url": "https://es.finance.yahoo.com/noticias/navidad-2026-europa-inflaci%C3%B3n-encarece-084501853.html",
+        "titulo_fuente": "Navidad 2026 en Europa: La inflación encarece la energía y los alimentos",
+        "capturado": "2026-12-23T12:01:57-05:00"
       },
       {
-        "titulo": "Argentina privatiza la firma de agua AySA y proyecta inversiones de 2.000 millones drls",
-        "url": "https://es.finance.yahoo.com/noticias/argentina-privatiza-empresa-agua-aysa-233443954.html",
-        "titulo_fuente": "Argentina privatiza empresa de agua AySA, prevé inversiones por 2.000 millones drls",
-        "capturado": "2026-12-22T20:57:40-05:00"
+        "titulo": "El informe final sobre la inflación de Estados Unidos en 2026 luce desfavorable para Bitcoin y acciones",
+        "url": "https://es.finance.yahoo.com/noticias/informe-final-inflaci%C3%B3n-estados-unidos-154623226.html",
+        "titulo_fuente": "El informe final de inflación de Estados Unidos de 2026 no pinta bien para Bitcoin y acciones",
+        "capturado": "2026-12-23T12:01:57-05:00"
       },
       {
-        "titulo": "Perú decretará emergencia en el sistema eléctrico por elevada demanda energética ante El Niño",
-        "url": "https://es.finance.yahoo.com/noticias/per%C3%BA-declarar%C3%A1-emergencia-sistema-el%C3%A9ctrico-232931311.html",
-        "titulo_fuente": "Perú declarará en emergencia sistema eléctrico ante alta demanda de energía por El Niño",
-        "capturado": "2026-12-22T20:57:40-05:00"
+        "titulo": "Francia anticipa sus comicios presidenciales de 2027 a los días 11 y 25 de abril",
+        "url": "https://es.finance.yahoo.com/noticias/francia-adelanta-elecciones-presidenciales-2027-153754558.html",
+        "titulo_fuente": "Francia adelanta sus elecciones presidenciales de 2027 al 11 y 25 de abril",
+        "capturado": "2026-12-23T12:01:57-05:00"
       },
       {
-        "titulo": "Actualización: Índices de EEUU caen por semiconductores tras ley de chips de la Cámara de Representantes",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-223624347.html",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen tras el desplome de los fabricantes de semiconductores después de que la Cámara de Representantes aprobara una ley de control de exportaciones de chips.",
-        "capturado": "2026-12-22T20:57:40-05:00"
+        "titulo": "Altria y Japan Tobacco radican propuesta definitiva de US$38.300 millones por Imperial Brands",
+        "url": "https://es.finance.yahoo.com/noticias/altria-japan-tobacco-presentan-oferta-151802721.html",
+        "titulo_fuente": "Altria y Japan Tobacco presentan oferta final de US$38.300 millones por Imperial Brands",
+        "capturado": "2026-12-23T12:01:57-05:00"
       }
     ]
   }
