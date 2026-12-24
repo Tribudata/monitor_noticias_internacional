@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T14:47:07-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-24T18:55:22-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Economist": [
       {
@@ -78,6 +78,12 @@
     ],
     "Yahoo": [
       {
+        "titulo": "Al interior del mercado de Bitcoin en la dark web rusa, valuado en 480 millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/econom%C3%ADa-bitcoin-dark-web-rusia-193909194.html",
+        "titulo_fuente": "Dentro de la economía de Bitcoin en la dark web de Rusia, valorada en 480 millones de dólares",
+        "capturado": "2026-12-24T18:55:22-05:00"
+      },
+      {
         "titulo": "Trump firmará ley que endurece restricciones a chips de IA a China pese a amenaza de represalias",
         "url": "https://es.finance.yahoo.com/noticias/trump-promulgar%C3%A1-proyecto-ley-endurecer-190303441.html",
         "titulo_fuente": "Trump promulgará proyecto de ley para endurecer restricciones chips IA a China pese amenaza represalias",
@@ -99,12 +105,6 @@
         "titulo": "Acuerdo de Bayer de 7.250 millones de dlrs por Roundup afronta apelaciones de pacientes con cáncer de EEUU",
         "url": "https://es.finance.yahoo.com/noticias/acuerdo-bayer-7-250-million-165155312.html",
         "titulo_fuente": "Acuerdo Bayer por 7.250 million dlrs por Roundup enfrenta apelaciones de pacientes con cáncer de EEUU",
-        "capturado": "2026-12-24T14:47:07-05:00"
-      },
-      {
-        "titulo": "Temporal en Nueva York fuerza la suspensión de despegues y deja más de 100 vuelos cancelados",
-        "url": "https://es.finance.yahoo.com/noticias/tormenta-york-obliga-suspender-despegues-164217313.html",
-        "titulo_fuente": "Tormenta en Nueva York obliga a suspender despegues y deja más de 100 vuelos cancelados",
         "capturado": "2026-12-24T14:47:07-05:00"
       }
     ]
