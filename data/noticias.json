@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T23:49:35-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2026-12-25T08:07:27-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Economist": [
       {
@@ -41,6 +41,13 @@
     ],
     "BBC": [
       {
+        "titulo": "Bancos de Canadá buscan calmar la inquietud por la escasez de efectivo tras alerta de ciberataque",
+        "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o",
+        "publicacion": "2026-12-24",
+        "titulo_fuente": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
+        "capturado": "2026-12-25T08:07:27-05:00"
+      },
+      {
         "titulo": "El nuevo embalse para rescatar el Canal de Panamá reubicará a cientos de familias, Duración 11,02",
         "url": "https://www.bbc.com/mundo/watch/crd66qd5xp35o",
         "publicacion": "PT11M2S",
@@ -67,45 +74,38 @@
         "publicacion": "PT6M20S",
         "titulo_fuente": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\", Duración 6,20",
         "capturado": "2026-12-22T08:32:58-05:00"
-      },
-      {
-        "titulo": "JP Morgan, magnate que aisló toda la noche a los banqueros más poderosos de Nueva York para salvar Wall Street",
-        "url": "https://www.bbc.com/mundo/articles/c99d475nmvko",
-        "publicacion": "2026-12-20",
-        "titulo_fuente": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
-        "capturado": "2026-12-20T14:48:06-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "¿Qué ocurre con Bitcoin al finalizar una prolongada racha del Índice del Dólar?",
-        "url": "https://es.finance.yahoo.com/noticias/pasa-bitcoin-termina-larga-racha-042413098.html",
-        "titulo_fuente": "¿Qué pasa con Bitcoin después de que termina una larga racha del Índice del Dólar?",
-        "capturado": "2026-12-24T23:49:35-05:00"
+        "titulo": "Las propiedades de lujo se encarecerán en 2027 en Europa salvo en sitios como Londres",
+        "url": "https://es.finance.yahoo.com/noticias/viviendas-lujo-europa-subir%C3%A1n-2027-110015121.html",
+        "titulo_fuente": "Las viviendas de lujo subirán en 2027 en general en toda Europa salvo en lugares como Londres",
+        "capturado": "2026-12-25T08:07:27-05:00"
       },
       {
-        "titulo": "La acción de Google siempre resurge tras un año en pérdidas ¿Podrá repetirlo en 2027?",
-        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-google-recuperado-a%C3%B1o-rojo-034503247.html",
-        "titulo_fuente": "La acción de Google siempre se ha recuperado después de un año en rojo. ¿Podrá hacerlo en 2027?",
-        "capturado": "2026-12-24T23:49:35-05:00"
+        "titulo": "Starknet (STRK) repunta 18% en Navidad y supera al resto de monedas del top 100",
+        "url": "https://es.finance.yahoo.com/noticias/starknet-strk-sube-18-navidad-111951194.html",
+        "titulo_fuente": "Starknet (STRK) sube 18% en Navidad, superando a todas las demás monedas del top 100",
+        "capturado": "2026-12-25T08:07:27-05:00"
       },
       {
-        "titulo": "El mayor temor de Bitcoin: la vuelta de Satoshi y una paradoja de 52 mil millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/peor-pesadilla-bitcoin-regreso-satoshi-003053414.html",
-        "titulo_fuente": "La peor pesadilla de Bitcoin: el regreso de Satoshi y una paradoja de 52 mil millones de dólares",
-        "capturado": "2026-12-24T23:49:35-05:00"
+        "titulo": "Los bancos indios sufren ataques ¿Quién responde por el dinero robado?",
+        "url": "https://es.finance.yahoo.com/noticias/bancos-indios-ataque-paga-dinero-102521355.html",
+        "titulo_fuente": "Los bancos indios están bajo ataque. ¿Quién paga por el dinero robado?",
+        "capturado": "2026-12-25T08:07:27-05:00"
       },
       {
-        "titulo": "Al interior del mercado de Bitcoin en la dark web rusa, valuado en 480 millones de dólares",
-        "url": "https://es.finance.yahoo.com/noticias/econom%C3%ADa-bitcoin-dark-web-rusia-193909194.html",
-        "titulo_fuente": "Dentro de la economía de Bitcoin en la dark web de Rusia, valorada en 480 millones de dólares",
-        "capturado": "2026-12-24T18:55:22-05:00"
+        "titulo": "Japón aprueba presupuesto histórico basado en recaudación pero siguen los riesgos fiscales",
+        "url": "https://es.finance.yahoo.com/noticias/jap%C3%B3n-aprueba-presupuesto-r%C3%A9cord-apoyado-093637236.html",
+        "titulo_fuente": "Japón aprueba un presupuesto récord apoyado en la recaudación, pero persisten riesgos fiscales",
+        "capturado": "2026-12-25T08:07:27-05:00"
       },
       {
-        "titulo": "Trump firmará ley que endurece restricciones a chips de IA a China pese a amenaza de represalias",
-        "url": "https://es.finance.yahoo.com/noticias/trump-promulgar%C3%A1-proyecto-ley-endurecer-190303441.html",
-        "titulo_fuente": "Trump promulgará proyecto de ley para endurecer restricciones chips IA a China pese amenaza represalias",
-        "capturado": "2026-12-24T14:47:07-05:00"
+        "titulo": "Navidad 2026 en Europa: La inflación de la eurozona cayó pero energía subió 18,1% y comida fresca 5,1%",
+        "url": "https://es.finance.yahoo.com/noticias/navidad-2026-europa-inflaci%C3%B3n-encarece-084501853.html",
+        "titulo_fuente": "Navidad 2026 en Europa: La inflación de la eurozona bajó, pero la energía sube 18,1% y la comida fresca 5,1%.",
+        "capturado": "2026-12-25T08:07:27-05:00"
       }
     ]
   }
