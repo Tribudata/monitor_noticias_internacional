@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T18:55:22-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-24T23:49:35-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Economist": [
       {
@@ -78,6 +78,24 @@
     ],
     "Yahoo": [
       {
+        "titulo": "¿Qué ocurre con Bitcoin al finalizar una prolongada racha del Índice del Dólar?",
+        "url": "https://es.finance.yahoo.com/noticias/pasa-bitcoin-termina-larga-racha-042413098.html",
+        "titulo_fuente": "¿Qué pasa con Bitcoin después de que termina una larga racha del Índice del Dólar?",
+        "capturado": "2026-12-24T23:49:35-05:00"
+      },
+      {
+        "titulo": "La acción de Google siempre resurge tras un año en pérdidas ¿Podrá repetirlo en 2027?",
+        "url": "https://es.finance.yahoo.com/noticias/acci%C3%B3n-google-recuperado-a%C3%B1o-rojo-034503247.html",
+        "titulo_fuente": "La acción de Google siempre se ha recuperado después de un año en rojo. ¿Podrá hacerlo en 2027?",
+        "capturado": "2026-12-24T23:49:35-05:00"
+      },
+      {
+        "titulo": "El mayor temor de Bitcoin: la vuelta de Satoshi y una paradoja de 52 mil millones de dólares",
+        "url": "https://es.finance.yahoo.com/noticias/peor-pesadilla-bitcoin-regreso-satoshi-003053414.html",
+        "titulo_fuente": "La peor pesadilla de Bitcoin: el regreso de Satoshi y una paradoja de 52 mil millones de dólares",
+        "capturado": "2026-12-24T23:49:35-05:00"
+      },
+      {
         "titulo": "Al interior del mercado de Bitcoin en la dark web rusa, valuado en 480 millones de dólares",
         "url": "https://es.finance.yahoo.com/noticias/econom%C3%ADa-bitcoin-dark-web-rusia-193909194.html",
         "titulo_fuente": "Dentro de la economía de Bitcoin en la dark web de Rusia, valorada en 480 millones de dólares",
@@ -87,24 +105,6 @@
         "titulo": "Trump firmará ley que endurece restricciones a chips de IA a China pese a amenaza de represalias",
         "url": "https://es.finance.yahoo.com/noticias/trump-promulgar%C3%A1-proyecto-ley-endurecer-190303441.html",
         "titulo_fuente": "Trump promulgará proyecto de ley para endurecer restricciones chips IA a China pese amenaza represalias",
-        "capturado": "2026-12-24T14:47:07-05:00"
-      },
-      {
-        "titulo": "Actualización: Índices de EE. UU. cierran al alza por prórroga de tregua con China que impulsa alza navideña",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-cierran-181839995.html",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses cierran al alza gracias a la extensión de la tregua comercial con China, que impulsa el repunte navideño.",
-        "capturado": "2026-12-24T14:47:07-05:00"
-      },
-      {
-        "titulo": "Fondos cotizados en bolsa suben mientras acciones de EE. UU. ganan valor antes del fin de semana festivo",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-medida-171208304.html",
-        "titulo_fuente": "Los fondos cotizados en bolsa suben a medida que las acciones estadounidenses se aprecian antes del fin de semana festivo",
-        "capturado": "2026-12-24T14:47:07-05:00"
-      },
-      {
-        "titulo": "Acuerdo de Bayer de 7.250 millones de dlrs por Roundup afronta apelaciones de pacientes con cáncer de EEUU",
-        "url": "https://es.finance.yahoo.com/noticias/acuerdo-bayer-7-250-million-165155312.html",
-        "titulo_fuente": "Acuerdo Bayer por 7.250 million dlrs por Roundup enfrenta apelaciones de pacientes con cáncer de EEUU",
         "capturado": "2026-12-24T14:47:07-05:00"
       }
     ]
