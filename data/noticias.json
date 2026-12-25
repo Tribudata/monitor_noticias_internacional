@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-25T14:34:27-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-25T18:42:29-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Economist": [
       {
@@ -78,6 +78,12 @@
     ],
     "Yahoo": [
       {
+        "titulo": "Razones por las que Wall Street prevé un repunte del 56% en las acciones de SpaceX para 2027",
+        "url": "https://es.finance.yahoo.com/noticias/wall-street-predice-rally-56-210437941.html",
+        "titulo_fuente": "Por qué Wall Street predice un rally del 56% para las acciones de SpaceX en 2027",
+        "capturado": "2026-12-25T18:42:29-05:00"
+      },
+      {
         "titulo": "5 acciones que históricamente registran alzas tras la Navidad",
         "url": "https://es.finance.yahoo.com/noticias/5-acciones-hist%C3%B3ricamente-rally-navidad-163257630.html",
         "titulo_fuente": "5 acciones que históricamente tienen un rally después de Navidad",
@@ -99,12 +105,6 @@
         "titulo": "Ataque a Coinbase en Navidad dejaría pérdidas mayores a las ganancias del tercer trimestre",
         "url": "https://es.finance.yahoo.com/noticias/hackean-coinbase-navidad-p%C3%A9rdida-superar-160237150.html",
         "titulo_fuente": "Hackean Coinbase en Navidad; la pérdida podría superar las ganancias del tercer trimestre",
-        "capturado": "2026-12-25T14:34:27-05:00"
-      },
-      {
-        "titulo": "Paro de repartidores en España afecta a Glovo, Uber Eats y Just Eat en Navidad y amenaza el Año Nuevo",
-        "url": "https://es.finance.yahoo.com/noticias/huelga-repartidores-espa%C3%B1a-altera-glovo-154538242.html",
-        "titulo_fuente": "La huelga de repartidores en España altera a Glovo, Uber Eats y Just Eat en Navidad y amenaza con Año Nuevo",
         "capturado": "2026-12-25T14:34:27-05:00"
       }
     ]
