@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-25T08:07:27-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-25T14:34:27-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Las propiedades de lujo se encarecerán en 2027 en Europa salvo en sitios como Londres",
-        "url": "https://es.finance.yahoo.com/noticias/viviendas-lujo-europa-subir%C3%A1n-2027-110015121.html",
-        "titulo_fuente": "Las viviendas de lujo subirán en 2027 en general en toda Europa salvo en lugares como Londres",
-        "capturado": "2026-12-25T08:07:27-05:00"
+        "titulo": "5 acciones que históricamente registran alzas tras la Navidad",
+        "url": "https://es.finance.yahoo.com/noticias/5-acciones-hist%C3%B3ricamente-rally-navidad-163257630.html",
+        "titulo_fuente": "5 acciones que históricamente tienen un rally después de Navidad",
+        "capturado": "2026-12-25T14:34:27-05:00"
       },
       {
-        "titulo": "Starknet (STRK) repunta 18% en Navidad y supera al resto de monedas del top 100",
-        "url": "https://es.finance.yahoo.com/noticias/starknet-strk-sube-18-navidad-111951194.html",
-        "titulo_fuente": "Starknet (STRK) sube 18% en Navidad, superando a todas las demás monedas del top 100",
-        "capturado": "2026-12-25T08:07:27-05:00"
+        "titulo": "Ciberataque al sistema de equipaje de Iberia filtra datos personales y eleva alerta por fraude",
+        "url": "https://es.finance.yahoo.com/noticias/ciberataque-sistema-equipajes-iberia-expone-162512689.html",
+        "titulo_fuente": "Un ciberataque al sistema de equipajes de Iberia expone datos personales y dispara la alerta por fraudes",
+        "capturado": "2026-12-25T14:34:27-05:00"
       },
       {
-        "titulo": "Los bancos indios sufren ataques ¿Quién responde por el dinero robado?",
-        "url": "https://es.finance.yahoo.com/noticias/bancos-indios-ataque-paga-dinero-102521355.html",
-        "titulo_fuente": "Los bancos indios están bajo ataque. ¿Quién paga por el dinero robado?",
-        "capturado": "2026-12-25T08:07:27-05:00"
+        "titulo": "Los CD renacen mientras la generación Z adquiere música que tal vez nunca reproduzca",
+        "url": "https://es.finance.yahoo.com/noticias/cd-resurgen-generaci%C3%B3n-z-compra-162240268.html",
+        "titulo_fuente": "Los CD resurgen mientras la \"generación Z\" compra música que quizá nunca reproduzca",
+        "capturado": "2026-12-25T14:34:27-05:00"
       },
       {
-        "titulo": "Japón aprueba presupuesto histórico basado en recaudación pero siguen los riesgos fiscales",
-        "url": "https://es.finance.yahoo.com/noticias/jap%C3%B3n-aprueba-presupuesto-r%C3%A9cord-apoyado-093637236.html",
-        "titulo_fuente": "Japón aprueba un presupuesto récord apoyado en la recaudación, pero persisten riesgos fiscales",
-        "capturado": "2026-12-25T08:07:27-05:00"
+        "titulo": "Ataque a Coinbase en Navidad dejaría pérdidas mayores a las ganancias del tercer trimestre",
+        "url": "https://es.finance.yahoo.com/noticias/hackean-coinbase-navidad-p%C3%A9rdida-superar-160237150.html",
+        "titulo_fuente": "Hackean Coinbase en Navidad; la pérdida podría superar las ganancias del tercer trimestre",
+        "capturado": "2026-12-25T14:34:27-05:00"
       },
       {
-        "titulo": "Navidad 2026 en Europa: La inflación de la eurozona cayó pero energía subió 18,1% y comida fresca 5,1%",
-        "url": "https://es.finance.yahoo.com/noticias/navidad-2026-europa-inflaci%C3%B3n-encarece-084501853.html",
-        "titulo_fuente": "Navidad 2026 en Europa: La inflación de la eurozona bajó, pero la energía sube 18,1% y la comida fresca 5,1%.",
-        "capturado": "2026-12-25T08:07:27-05:00"
+        "titulo": "Paro de repartidores en España afecta a Glovo, Uber Eats y Just Eat en Navidad y amenaza el Año Nuevo",
+        "url": "https://es.finance.yahoo.com/noticias/huelga-repartidores-espa%C3%B1a-altera-glovo-154538242.html",
+        "titulo_fuente": "La huelga de repartidores en España altera a Glovo, Uber Eats y Just Eat en Navidad y amenaza con Año Nuevo",
+        "capturado": "2026-12-25T14:34:27-05:00"
       }
     ]
   }
