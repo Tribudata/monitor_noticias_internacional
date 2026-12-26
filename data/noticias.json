@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-25T23:44:54-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-26T07:30:21-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Razones por las que Wall Street prevé un repunte del 56% en las acciones de SpaceX para 2027",
-        "url": "https://es.finance.yahoo.com/noticias/wall-street-predice-rally-56-210437941.html",
-        "titulo_fuente": "Por qué Wall Street predice un rally del 56% para las acciones de SpaceX en 2027",
-        "capturado": "2026-12-25T18:42:29-05:00"
+        "titulo": "Kazajistán pone en marcha 3 grandes autopistas para impulsar el comercio entre China y Europa",
+        "url": "https://es.finance.yahoo.com/noticias/kazajist%C3%A1n-lanza-3-autopistas-reforzar-110429214.html",
+        "titulo_fuente": "Kazajistán lanza 3 grandes autopistas para reforzar el comercio China‑Europa",
+        "capturado": "2026-12-26T07:30:21-05:00"
       },
       {
-        "titulo": "5 acciones que históricamente registran alzas tras la Navidad",
-        "url": "https://es.finance.yahoo.com/noticias/5-acciones-hist%C3%B3ricamente-rally-navidad-163257630.html",
-        "titulo_fuente": "5 acciones que históricamente tienen un rally después de Navidad",
-        "capturado": "2026-12-25T14:34:27-05:00"
+        "titulo": "Efecto enero: por qué los títulos de Robinhood, Reddit y DoorDash podrían rebotar",
+        "url": "https://es.finance.yahoo.com/noticias/efecto-enero-acciones-robinhood-reddit-100007806.html",
+        "titulo_fuente": "Efecto enero: por qué las acciones de Robinhood, Reddit y DoorDash podrían rebotar",
+        "capturado": "2026-12-26T07:30:21-05:00"
       },
       {
-        "titulo": "Ciberataque al sistema de equipaje de Iberia filtra datos personales y eleva alerta por fraude",
-        "url": "https://es.finance.yahoo.com/noticias/ciberataque-sistema-equipajes-iberia-expone-162512689.html",
-        "titulo_fuente": "Un ciberataque al sistema de equipajes de Iberia expone datos personales y dispara la alerta por fraudes",
-        "capturado": "2026-12-25T14:34:27-05:00"
+        "titulo": "Arthur Hayes vaticina un rally del Bitcoin previo a un desplome al estilo de 2008",
+        "url": "https://es.finance.yahoo.com/noticias/arthur-hayes-predice-rally-bitcoin-092301323.html",
+        "titulo_fuente": "Arthur Hayes predice un rally de Bitcoin antes de una caída al estilo de 2008",
+        "capturado": "2026-12-26T07:30:21-05:00"
       },
       {
-        "titulo": "Los CD renacen mientras la generación Z adquiere música que tal vez nunca reproduzca",
-        "url": "https://es.finance.yahoo.com/noticias/cd-resurgen-generaci%C3%B3n-z-compra-162240268.html",
-        "titulo_fuente": "Los CD resurgen mientras la \"generación Z\" compra música que quizá nunca reproduzca",
-        "capturado": "2026-12-25T14:34:27-05:00"
+        "titulo": "El paro de repartidores en España altera a Glovo, Uber Eats y Just Eat en Navidad y amenaza Año Nuevo",
+        "url": "https://es.finance.yahoo.com/noticias/huelga-repartidores-espa%C3%B1a-altera-glovo-154538242.html",
+        "titulo_fuente": "La huelga de repartidores en España altera a Glovo, Uber Eats y Just Eat en Navidad y amenaza para Año Nuevo",
+        "capturado": "2026-12-26T07:30:21-05:00"
       },
       {
-        "titulo": "Ataque a Coinbase en Navidad dejaría pérdidas mayores a las ganancias del tercer trimestre",
-        "url": "https://es.finance.yahoo.com/noticias/hackean-coinbase-navidad-p%C3%A9rdida-superar-160237150.html",
-        "titulo_fuente": "Hackean Coinbase en Navidad; la pérdida podría superar las ganancias del tercer trimestre",
-        "capturado": "2026-12-25T14:34:27-05:00"
+        "titulo": "El dólar de la IA presiona al euro: ¿podría retornar la paridad en 2027?",
+        "url": "https://es.finance.yahoo.com/noticias/d%C3%B3lar-ia-presiona-euro-volver-051850951.html",
+        "titulo_fuente": "El 'dólar de la IA' presiona al euro: ¿Podría volver la paridad en 2027?",
+        "capturado": "2026-12-26T07:30:21-05:00"
       }
     ]
   }
