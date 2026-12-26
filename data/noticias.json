@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-26T07:30:21-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-26T13:38:29-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Economist": [
       {
@@ -78,33 +78,33 @@
     ],
     "Yahoo": [
       {
+        "titulo": "Nvidia compite contra sus clientes mientras su acción pierde 41% desde su valor máximo",
+        "url": "https://es.finance.yahoo.com/noticias/nvidia-enfrenta-clientes-acci%C3%B3n-cae-151349039.html",
+        "titulo_fuente": "Nvidia enfrenta a sus propios clientes mientras su acción cae 41% desde el máximo",
+        "capturado": "2026-12-26T13:38:29-05:00"
+      },
+      {
+        "titulo": "Michael Dell recibe el premio a CEO del año; la acción del anterior ganador cayó 47%",
+        "url": "https://es.finance.yahoo.com/noticias/michael-dell-gana-premio-ceo-133256685.html",
+        "titulo_fuente": "Michael Dell gana el premio a CEO del año. La acción del último ganador cayó 47%",
+        "capturado": "2026-12-26T13:38:29-05:00"
+      },
+      {
+        "titulo": "El interés abierto de XRP sube 80 millones de dólares. ¿Se avecina un alza en el precio?",
+        "url": "https://es.finance.yahoo.com/noticias/inter%C3%A9s-abierto-xrp-sube-80-131941273.html",
+        "titulo_fuente": "El interés abierto de XRP sube en 80 millones de dólares. ¿Se aproxima un rally en el precio?",
+        "capturado": "2026-12-26T13:38:29-05:00"
+      },
+      {
+        "titulo": "Binance transferirá cuentas de usuarios a Bután mientras continúan las dudas sobre licencias",
+        "url": "https://es.finance.yahoo.com/noticias/binance-trasladar%C3%A1-cuentas-usuarios-but%C3%A1n-123659141.html",
+        "titulo_fuente": "Binance trasladará cuentas de usuarios a Bután mientras persisten dudas sobre licencias",
+        "capturado": "2026-12-26T13:38:29-05:00"
+      },
+      {
         "titulo": "Kazajistán pone en marcha 3 grandes autopistas para impulsar el comercio entre China y Europa",
         "url": "https://es.finance.yahoo.com/noticias/kazajist%C3%A1n-lanza-3-autopistas-reforzar-110429214.html",
         "titulo_fuente": "Kazajistán lanza 3 grandes autopistas para reforzar el comercio China‑Europa",
-        "capturado": "2026-12-26T07:30:21-05:00"
-      },
-      {
-        "titulo": "Efecto enero: por qué los títulos de Robinhood, Reddit y DoorDash podrían rebotar",
-        "url": "https://es.finance.yahoo.com/noticias/efecto-enero-acciones-robinhood-reddit-100007806.html",
-        "titulo_fuente": "Efecto enero: por qué las acciones de Robinhood, Reddit y DoorDash podrían rebotar",
-        "capturado": "2026-12-26T07:30:21-05:00"
-      },
-      {
-        "titulo": "Arthur Hayes vaticina un rally del Bitcoin previo a un desplome al estilo de 2008",
-        "url": "https://es.finance.yahoo.com/noticias/arthur-hayes-predice-rally-bitcoin-092301323.html",
-        "titulo_fuente": "Arthur Hayes predice un rally de Bitcoin antes de una caída al estilo de 2008",
-        "capturado": "2026-12-26T07:30:21-05:00"
-      },
-      {
-        "titulo": "El paro de repartidores en España altera a Glovo, Uber Eats y Just Eat en Navidad y amenaza Año Nuevo",
-        "url": "https://es.finance.yahoo.com/noticias/huelga-repartidores-espa%C3%B1a-altera-glovo-154538242.html",
-        "titulo_fuente": "La huelga de repartidores en España altera a Glovo, Uber Eats y Just Eat en Navidad y amenaza para Año Nuevo",
-        "capturado": "2026-12-26T07:30:21-05:00"
-      },
-      {
-        "titulo": "El dólar de la IA presiona al euro: ¿podría retornar la paridad en 2027?",
-        "url": "https://es.finance.yahoo.com/noticias/d%C3%B3lar-ia-presiona-euro-volver-051850951.html",
-        "titulo_fuente": "El 'dólar de la IA' presiona al euro: ¿Podría volver la paridad en 2027?",
         "capturado": "2026-12-26T07:30:21-05:00"
       }
     ]
