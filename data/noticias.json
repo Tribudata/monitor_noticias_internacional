@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T18:42:29-05:00",
+  "actualizado": "2026-12-25T23:44:54-05:00",
   "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Economist": [
@@ -41,6 +41,13 @@
     ],
     "BBC": [
       {
+        "titulo": "China alerta sobre un desorden económico global debido a la norma estadounidense de chips",
+        "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo",
+        "publicacion": "2026-12-26",
+        "titulo_fuente": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+        "capturado": "2026-12-25T23:44:54-05:00"
+      },
+      {
         "titulo": "Bancos de Canadá buscan calmar la inquietud por la escasez de efectivo tras alerta de ciberataque",
         "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o",
         "publicacion": "2026-12-24",
@@ -67,13 +74,6 @@
         "publicacion": "PT6M12S",
         "titulo_fuente": "Cómo la Argentina de Milei llegó a una nueva recesión, Duración 6,12",
         "capturado": "2026-12-22T15:13:42-05:00"
-      },
-      {
-        "titulo": "Razones de la recesión en la Argentina de Milei con una economía a dos velocidades, Duración 6,20",
-        "url": "https://www.bbc.com/mundo/watch/cwz007v3zej8o",
-        "publicacion": "PT6M20S",
-        "titulo_fuente": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\", Duración 6,20",
-        "capturado": "2026-12-22T08:32:58-05:00"
       }
     ],
     "Yahoo": [
