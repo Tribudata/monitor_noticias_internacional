@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-26T13:38:29-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-26T18:24:11-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economist": [
       {
@@ -78,6 +78,18 @@
     ],
     "Yahoo": [
       {
+        "titulo": "Corte ambiental chilena ordena prorrogar suspensión de mina de cobre de Anglo American hasta el 15 de enero",
+        "url": "https://es.finance.yahoo.com/noticias/tribunal-ambiental-chile-ordena-extender-222540562.html",
+        "titulo_fuente": "Tribunal ambiental de Chile ordena extender paralización de mina de cobre de Anglo American hasta 15 de enero",
+        "capturado": "2026-12-26T18:24:11-05:00"
+      },
+      {
+        "titulo": "5 avances con tendencia al alza para Hyperliquid con miras a 2027",
+        "url": "https://es.finance.yahoo.com/noticias/5-desarrollos-alcistas-hyperliquid-cara-190209333.html",
+        "titulo_fuente": "5 desarrollos alcistas para Hyperliquid de cara a 2027",
+        "capturado": "2026-12-26T18:24:11-05:00"
+      },
+      {
         "titulo": "Nvidia compite contra sus clientes mientras su acción pierde 41% desde su valor máximo",
         "url": "https://es.finance.yahoo.com/noticias/nvidia-enfrenta-clientes-acci%C3%B3n-cae-151349039.html",
         "titulo_fuente": "Nvidia enfrenta a sus propios clientes mientras su acción cae 41% desde el máximo",
@@ -94,18 +106,6 @@
         "url": "https://es.finance.yahoo.com/noticias/inter%C3%A9s-abierto-xrp-sube-80-131941273.html",
         "titulo_fuente": "El interés abierto de XRP sube en 80 millones de dólares. ¿Se aproxima un rally en el precio?",
         "capturado": "2026-12-26T13:38:29-05:00"
-      },
-      {
-        "titulo": "Binance transferirá cuentas de usuarios a Bután mientras continúan las dudas sobre licencias",
-        "url": "https://es.finance.yahoo.com/noticias/binance-trasladar%C3%A1-cuentas-usuarios-but%C3%A1n-123659141.html",
-        "titulo_fuente": "Binance trasladará cuentas de usuarios a Bután mientras persisten dudas sobre licencias",
-        "capturado": "2026-12-26T13:38:29-05:00"
-      },
-      {
-        "titulo": "Kazajistán pone en marcha 3 grandes autopistas para impulsar el comercio entre China y Europa",
-        "url": "https://es.finance.yahoo.com/noticias/kazajist%C3%A1n-lanza-3-autopistas-reforzar-110429214.html",
-        "titulo_fuente": "Kazajistán lanza 3 grandes autopistas para reforzar el comercio China‑Europa",
-        "capturado": "2026-12-26T07:30:21-05:00"
       }
     ]
   }
