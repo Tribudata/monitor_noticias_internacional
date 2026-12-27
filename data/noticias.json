@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-27T13:42:52-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-27T18:30:14-05:00",
+  "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Economist": [
       {
@@ -78,33 +78,33 @@
     ],
     "Yahoo": [
       {
-        "titulo": "VodafoneThree afronta ciberataque mientras el Reino Unido se aproxima a su peor año de ataques informáticos",
-        "url": "https://es.finance.yahoo.com/noticias/ciberataque-vodafonethree-reino-unido-encamina-180242475.html",
-        "titulo_fuente": "Ciberataque a VodafoneThree mientras el Reino Unido se encamina a su peor año de ciberataques",
-        "capturado": "2026-12-27T13:42:52-05:00"
-      },
-      {
-        "titulo": "El mercado inmobiliario cae globalmente e Italia disminuye un 2% frente al alza del 61% en la UE",
-        "url": "https://es.finance.yahoo.com/noticias/vivienda-cae-mundo-italia-baja-114420654.html",
-        "titulo_fuente": "La vivienda cae en el mundo e Italia baja un 2% frente al +61% en la UE",
-        "capturado": "2026-12-27T07:43:27-05:00"
-      },
-      {
-        "titulo": "Clientes de Binance y OKX asumen nuevas normas fiscales de criptomonedas en 79 países",
-        "url": "https://es.finance.yahoo.com/noticias/usuarios-binance-okx-enfrentan-reglas-172415581.html",
-        "titulo_fuente": "Usuarios de Binance y OKX enfrentan nuevas reglas fiscales cripto en 79 países",
-        "capturado": "2026-12-27T13:42:52-05:00"
-      },
-      {
-        "titulo": "Charles Schwab avisa a los inversionistas del mercado bursátil que esperen menos para 2027",
-        "url": "https://es.finance.yahoo.com/noticias/charles-schwab-advierte-inversores-mercado-163658022.html",
-        "titulo_fuente": "Charles Schwab advierte a los inversores del mercado de valores que esperen menos en 2027",
-        "capturado": "2026-12-27T13:42:52-05:00"
-      },
-      {
         "titulo": "Haití saca a un exmandatario del listado de aspirantes a las elecciones presidenciales de 2027",
         "url": "https://es.finance.yahoo.com/noticias/hait%C3%AD-excluye-expresidente-lista-candidatos-161226410.html",
         "titulo_fuente": "Haití excluye a un expresidente de la lista de candidatos para las elecciones presidenciales de 2027",
+        "capturado": "2026-12-27T13:42:52-05:00"
+      },
+      {
+        "titulo": "Litigio de Cerebras revela un riesgo contable de 36 mil millones de dólares en IA para gigantes tecnológicos",
+        "url": "https://es.finance.yahoo.com/noticias/demanda-cerebras-pone-evidencia-riesgo-220000306.html",
+        "titulo_fuente": "La demanda de Cerebras pone en evidencia un riesgo contable de 36 mil millones de dólares en IA para las grandes tecnológicas",
+        "capturado": "2026-12-27T18:30:14-05:00"
+      },
+      {
+        "titulo": "El S&P 500 logró todos sus rendimientos de 2026 mientras la mayoría de inversionistas dormía",
+        "url": "https://es.finance.yahoo.com/noticias/s-p-500-obtuvo-ganancias-215318206.html",
+        "titulo_fuente": "El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de los inversores dormía",
+        "capturado": "2026-12-27T18:30:14-05:00"
+      },
+      {
+        "titulo": "Así afectaría un ataque chino a Taiwán las acciones de EE. UU. mientras la Casa Blanca enciende las alarmas",
+        "url": "https://es.finance.yahoo.com/noticias/ataque-chino-taiw%C3%A1n-afectar-acciones-214500441.html",
+        "titulo_fuente": "Cómo un ataque chino a Taiwán podría afectar a las acciones estadounidenses mientras la Casa Blanca da la alarma",
+        "capturado": "2026-12-27T18:30:14-05:00"
+      },
+      {
+        "titulo": "VodafoneThree afronta ciberataque mientras el Reino Unido se aproxima a su peor año de ataques informáticos",
+        "url": "https://es.finance.yahoo.com/noticias/ciberataque-vodafonethree-reino-unido-encamina-180242475.html",
+        "titulo_fuente": "Ciberataque a VodafoneThree mientras el Reino Unido se encamina a su peor año de ciberataques",
         "capturado": "2026-12-27T13:42:52-05:00"
       }
     ]
