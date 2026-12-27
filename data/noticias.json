@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-26T23:31:26-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-27T07:43:27-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Corte ambiental chilena ordena prorrogar suspensión de mina de cobre de Anglo American hasta el 15 de enero",
-        "url": "https://es.finance.yahoo.com/noticias/tribunal-ambiental-chile-ordena-extender-222540562.html",
-        "titulo_fuente": "Tribunal ambiental de Chile ordena extender paralización de mina de cobre de Anglo American hasta 15 de enero",
-        "capturado": "2026-12-26T18:24:11-05:00"
+        "titulo": "China finaliza indagaciones sobre trabas comerciales de EEUU sin divulgar sus resultados",
+        "url": "https://es.finance.yahoo.com/noticias/china-concluye-investigaciones-barreras-comerciales-115614005.html",
+        "titulo_fuente": "China concluye investigaciones sobre barreras comerciales de EEUU, pero no revela conclusiones",
+        "capturado": "2026-12-27T07:43:27-05:00"
       },
       {
-        "titulo": "5 avances con tendencia al alza para Hyperliquid con miras a 2027",
-        "url": "https://es.finance.yahoo.com/noticias/5-desarrollos-alcistas-hyperliquid-cara-190209333.html",
-        "titulo_fuente": "5 desarrollos alcistas para Hyperliquid de cara a 2027",
-        "capturado": "2026-12-26T18:24:11-05:00"
+        "titulo": "El mercado inmobiliario cae globalmente e Italia disminuye un 2% frente al alza del 61% en la UE",
+        "url": "https://es.finance.yahoo.com/noticias/vivienda-cae-mundo-italia-baja-114420654.html",
+        "titulo_fuente": "La vivienda cae en el mundo e Italia baja un 2% frente al +61% en la UE",
+        "capturado": "2026-12-27T07:43:27-05:00"
       },
       {
-        "titulo": "Nvidia compite contra sus clientes mientras su acción pierde 41% desde su valor máximo",
-        "url": "https://es.finance.yahoo.com/noticias/nvidia-enfrenta-clientes-acci%C3%B3n-cae-151349039.html",
-        "titulo_fuente": "Nvidia enfrenta a sus propios clientes mientras su acción cae 41% desde el máximo",
-        "capturado": "2026-12-26T13:38:29-05:00"
+        "titulo": "La oferta monetaria M2 de Estados Unidos toca récord de 23.6 billones de dólares ¿Estimulará al Bitcoin?",
+        "url": "https://es.finance.yahoo.com/noticias/oferta-monetaria-m2-estados-unidos-110917117.html",
+        "titulo_fuente": "La oferta monetaria M2 de Estados Unidos alcanza un récord de 23.6 billones de dólares. ¿Impulsará esto al Bitcoin?",
+        "capturado": "2026-12-27T07:43:27-05:00"
       },
       {
-        "titulo": "Michael Dell recibe el premio a CEO del año; la acción del anterior ganador cayó 47%",
-        "url": "https://es.finance.yahoo.com/noticias/michael-dell-gana-premio-ceo-133256685.html",
-        "titulo_fuente": "Michael Dell gana el premio a CEO del año. La acción del último ganador cayó 47%",
-        "capturado": "2026-12-26T13:38:29-05:00"
+        "titulo": "La IA no empobrecerá la economía sino que hará más desigual su distribución",
+        "url": "https://es.finance.yahoo.com/noticias/ia-har%C3%A1-pobre-econom%C3%ADa-har%C3%A1-053000037.html",
+        "titulo_fuente": "La IA no hará más pobre a la economía. Hará más desigual su reparto",
+        "capturado": "2026-12-27T07:43:27-05:00"
       },
       {
-        "titulo": "El interés abierto de XRP sube 80 millones de dólares. ¿Se avecina un alza en el precio?",
-        "url": "https://es.finance.yahoo.com/noticias/inter%C3%A9s-abierto-xrp-sube-80-131941273.html",
-        "titulo_fuente": "El interés abierto de XRP sube en 80 millones de dólares. ¿Se aproxima un rally en el precio?",
-        "capturado": "2026-12-26T13:38:29-05:00"
+        "titulo": "Consiguen que una PS5 liberada con Windows 11 rinda como una RTX 4060 y el método sirve en la PS5 Pro",
+        "url": "https://es-us.noticias.yahoo.com/logran-ps5-desbloqueada-windows-11-232344500.html",
+        "titulo_fuente": "Logran que una PS5 desbloqueada con Windows 11 rinda igual que una RTX 4060 y el truco también funciona en la PS5 Pro",
+        "capturado": "2026-12-27T07:43:27-05:00"
       }
     ]
   }
