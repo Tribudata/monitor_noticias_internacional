@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-27T07:43:27-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-27T13:42:52-05:00",
+  "nuevos_en_esta_corrida": 4,
   "secciones": {
     "Economist": [
       {
@@ -78,10 +78,10 @@
     ],
     "Yahoo": [
       {
-        "titulo": "China finaliza indagaciones sobre trabas comerciales de EEUU sin divulgar sus resultados",
-        "url": "https://es.finance.yahoo.com/noticias/china-concluye-investigaciones-barreras-comerciales-115614005.html",
-        "titulo_fuente": "China concluye investigaciones sobre barreras comerciales de EEUU, pero no revela conclusiones",
-        "capturado": "2026-12-27T07:43:27-05:00"
+        "titulo": "VodafoneThree afronta ciberataque mientras el Reino Unido se aproxima a su peor año de ataques informáticos",
+        "url": "https://es.finance.yahoo.com/noticias/ciberataque-vodafonethree-reino-unido-encamina-180242475.html",
+        "titulo_fuente": "Ciberataque a VodafoneThree mientras el Reino Unido se encamina a su peor año de ciberataques",
+        "capturado": "2026-12-27T13:42:52-05:00"
       },
       {
         "titulo": "El mercado inmobiliario cae globalmente e Italia disminuye un 2% frente al alza del 61% en la UE",
@@ -90,22 +90,22 @@
         "capturado": "2026-12-27T07:43:27-05:00"
       },
       {
-        "titulo": "La oferta monetaria M2 de Estados Unidos toca récord de 23.6 billones de dólares ¿Estimulará al Bitcoin?",
-        "url": "https://es.finance.yahoo.com/noticias/oferta-monetaria-m2-estados-unidos-110917117.html",
-        "titulo_fuente": "La oferta monetaria M2 de Estados Unidos alcanza un récord de 23.6 billones de dólares. ¿Impulsará esto al Bitcoin?",
-        "capturado": "2026-12-27T07:43:27-05:00"
+        "titulo": "Clientes de Binance y OKX asumen nuevas normas fiscales de criptomonedas en 79 países",
+        "url": "https://es.finance.yahoo.com/noticias/usuarios-binance-okx-enfrentan-reglas-172415581.html",
+        "titulo_fuente": "Usuarios de Binance y OKX enfrentan nuevas reglas fiscales cripto en 79 países",
+        "capturado": "2026-12-27T13:42:52-05:00"
       },
       {
-        "titulo": "La IA no empobrecerá la economía sino que hará más desigual su distribución",
-        "url": "https://es.finance.yahoo.com/noticias/ia-har%C3%A1-pobre-econom%C3%ADa-har%C3%A1-053000037.html",
-        "titulo_fuente": "La IA no hará más pobre a la economía. Hará más desigual su reparto",
-        "capturado": "2026-12-27T07:43:27-05:00"
+        "titulo": "Charles Schwab avisa a los inversionistas del mercado bursátil que esperen menos para 2027",
+        "url": "https://es.finance.yahoo.com/noticias/charles-schwab-advierte-inversores-mercado-163658022.html",
+        "titulo_fuente": "Charles Schwab advierte a los inversores del mercado de valores que esperen menos en 2027",
+        "capturado": "2026-12-27T13:42:52-05:00"
       },
       {
-        "titulo": "Consiguen que una PS5 liberada con Windows 11 rinda como una RTX 4060 y el método sirve en la PS5 Pro",
-        "url": "https://es-us.noticias.yahoo.com/logran-ps5-desbloqueada-windows-11-232344500.html",
-        "titulo_fuente": "Logran que una PS5 desbloqueada con Windows 11 rinda igual que una RTX 4060 y el truco también funciona en la PS5 Pro",
-        "capturado": "2026-12-27T07:43:27-05:00"
+        "titulo": "Haití saca a un exmandatario del listado de aspirantes a las elecciones presidenciales de 2027",
+        "url": "https://es.finance.yahoo.com/noticias/hait%C3%AD-excluye-expresidente-lista-candidatos-161226410.html",
+        "titulo_fuente": "Haití excluye a un expresidente de la lista de candidatos para las elecciones presidenciales de 2027",
+        "capturado": "2026-12-27T13:42:52-05:00"
       }
     ]
   }
