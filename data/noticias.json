@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-27T23:56:13-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2026-12-28T10:40:38-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Un director de Coinbase comprobó si el nombre de Satoshi está oculto en el Whitepaper de Bitcoin",
-        "url": "https://es.finance.yahoo.com/noticias/nombre-satoshi-oculto-whitepaper-bitcoin-040601525.html",
-        "titulo_fuente": "¿Está el nombre de Satoshi oculto en el Whitepaper de Bitcoin? Un director de Coinbase lo comprobó",
-        "capturado": "2026-12-27T23:56:13-05:00"
+        "titulo": "Europa e IA: 3 firmas de ciberseguridad se valorizan hasta un 288%",
+        "url": "https://es.finance.yahoo.com/noticias/europa-ia-3-empresas-ciberseguridad-152925102.html",
+        "titulo_fuente": "Europa y la IA: 3 empresas de ciberseguridad suben hasta un 288%",
+        "capturado": "2026-12-28T10:40:38-05:00"
       },
       {
-        "titulo": "La decisión de un proveedor de Nvidia impulsaría la acción de NVDA hacia 2027",
-        "url": "https://es.finance.yahoo.com/noticias/proveedor-nvidia-acaba-tomar-decisi%C3%B3n-233000043.html",
-        "titulo_fuente": "Un proveedor de Nvidia acaba de tomar una decisión que podría impulsar la acción de NVDA en 2027",
-        "capturado": "2026-12-27T23:56:13-05:00"
+        "titulo": "Wall Street retrocede y el dólar se aprecia tras ataques de EE.UU. al programa de drones y misiles de Cuba",
+        "url": "https://es.finance.yahoo.com/noticias/wall-street-cae-d%C3%B3lar-sube-144648217.html",
+        "titulo_fuente": "Wall Street cae y el dólar sube tras ataques de EE.UU. al programa de drones y misiles de Cuba",
+        "capturado": "2026-12-28T10:40:38-05:00"
       },
       {
-        "titulo": "El rally navideño del S&P 500 comparte una coincidencia incómoda con 2008",
-        "url": "https://es.finance.yahoo.com/noticias/rally-navide%C3%B1o-s-p-500-230000854.html",
-        "titulo_fuente": "El rally navideño del S&P 500 comparte un rasgo incómodo con 2008",
-        "capturado": "2026-12-27T23:56:13-05:00"
+        "titulo": "Los combustibles incrementan su precio dos veces esta semana en Portugal",
+        "url": "https://es.finance.yahoo.com/noticias/portugal-doble-subida-combustibles-semana-130838219.html",
+        "titulo_fuente": "Los combustibles suben dos veces esta semana en Portugal",
+        "capturado": "2026-12-28T10:40:38-05:00"
       },
       {
-        "titulo": "Haití saca a un exmandatario del listado de aspirantes a las elecciones presidenciales de 2027",
-        "url": "https://es.finance.yahoo.com/noticias/hait%C3%AD-excluye-expresidente-lista-candidatos-161226410.html",
-        "titulo_fuente": "Haití excluye a un expresidente de la lista de candidatos para las elecciones presidenciales de 2027",
-        "capturado": "2026-12-27T13:42:52-05:00"
+        "titulo": "Mercado accionario argentino inicia a la baja por tomas de ganancias",
+        "url": "https://es.finance.yahoo.com/noticias/bolsa-argentina-abre-p%C3%A9rdidas-tomas-143449594.html",
+        "titulo_fuente": "Bolsa argentina abre con pérdidas por tomas de ganancias",
+        "capturado": "2026-12-28T10:40:38-05:00"
       },
       {
-        "titulo": "Litigio de Cerebras revela un riesgo contable de 36 mil millones de dólares en IA para gigantes tecnológicos",
-        "url": "https://es.finance.yahoo.com/noticias/demanda-cerebras-pone-evidencia-riesgo-220000306.html",
-        "titulo_fuente": "La demanda de Cerebras pone en evidencia un riesgo contable de 36 mil millones de dólares en IA para las grandes tecnológicas",
-        "capturado": "2026-12-27T18:30:14-05:00"
+        "titulo": "¿Finalizó Bitmine la compra de Ethereum? ¿Pausa festiva o fin de la oferta?",
+        "url": "https://es.finance.yahoo.com/noticias/bitmine-terminado-comprar-ethereum-pausa-141656221.html",
+        "titulo_fuente": "¿Bitmine ha terminado de comprar Ethereum? ¿Pausa por las fiestas o fin de la oferta?",
+        "capturado": "2026-12-28T10:40:38-05:00"
       }
     ]
   }
