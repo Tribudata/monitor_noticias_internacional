@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T18:30:14-05:00",
+  "actualizado": "2026-12-27T23:56:13-05:00",
   "nuevos_en_esta_corrida": 3,
   "secciones": {
     "Economist": [
@@ -78,6 +78,24 @@
     ],
     "Yahoo": [
       {
+        "titulo": "Un director de Coinbase comprobó si el nombre de Satoshi está oculto en el Whitepaper de Bitcoin",
+        "url": "https://es.finance.yahoo.com/noticias/nombre-satoshi-oculto-whitepaper-bitcoin-040601525.html",
+        "titulo_fuente": "¿Está el nombre de Satoshi oculto en el Whitepaper de Bitcoin? Un director de Coinbase lo comprobó",
+        "capturado": "2026-12-27T23:56:13-05:00"
+      },
+      {
+        "titulo": "La decisión de un proveedor de Nvidia impulsaría la acción de NVDA hacia 2027",
+        "url": "https://es.finance.yahoo.com/noticias/proveedor-nvidia-acaba-tomar-decisi%C3%B3n-233000043.html",
+        "titulo_fuente": "Un proveedor de Nvidia acaba de tomar una decisión que podría impulsar la acción de NVDA en 2027",
+        "capturado": "2026-12-27T23:56:13-05:00"
+      },
+      {
+        "titulo": "El rally navideño del S&P 500 comparte una coincidencia incómoda con 2008",
+        "url": "https://es.finance.yahoo.com/noticias/rally-navide%C3%B1o-s-p-500-230000854.html",
+        "titulo_fuente": "El rally navideño del S&P 500 comparte un rasgo incómodo con 2008",
+        "capturado": "2026-12-27T23:56:13-05:00"
+      },
+      {
         "titulo": "Haití saca a un exmandatario del listado de aspirantes a las elecciones presidenciales de 2027",
         "url": "https://es.finance.yahoo.com/noticias/hait%C3%AD-excluye-expresidente-lista-candidatos-161226410.html",
         "titulo_fuente": "Haití excluye a un expresidente de la lista de candidatos para las elecciones presidenciales de 2027",
@@ -88,24 +106,6 @@
         "url": "https://es.finance.yahoo.com/noticias/demanda-cerebras-pone-evidencia-riesgo-220000306.html",
         "titulo_fuente": "La demanda de Cerebras pone en evidencia un riesgo contable de 36 mil millones de dólares en IA para las grandes tecnológicas",
         "capturado": "2026-12-27T18:30:14-05:00"
-      },
-      {
-        "titulo": "El S&P 500 logró todos sus rendimientos de 2026 mientras la mayoría de inversionistas dormía",
-        "url": "https://es.finance.yahoo.com/noticias/s-p-500-obtuvo-ganancias-215318206.html",
-        "titulo_fuente": "El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de los inversores dormía",
-        "capturado": "2026-12-27T18:30:14-05:00"
-      },
-      {
-        "titulo": "Así afectaría un ataque chino a Taiwán las acciones de EE. UU. mientras la Casa Blanca enciende las alarmas",
-        "url": "https://es.finance.yahoo.com/noticias/ataque-chino-taiw%C3%A1n-afectar-acciones-214500441.html",
-        "titulo_fuente": "Cómo un ataque chino a Taiwán podría afectar a las acciones estadounidenses mientras la Casa Blanca da la alarma",
-        "capturado": "2026-12-27T18:30:14-05:00"
-      },
-      {
-        "titulo": "VodafoneThree afronta ciberataque mientras el Reino Unido se aproxima a su peor año de ataques informáticos",
-        "url": "https://es.finance.yahoo.com/noticias/ciberataque-vodafonethree-reino-unido-encamina-180242475.html",
-        "titulo_fuente": "Ciberataque a VodafoneThree mientras el Reino Unido se encamina a su peor año de ciberataques",
-        "capturado": "2026-12-27T13:42:52-05:00"
       }
     ]
   }
