@@ -1,8 +1,15 @@
 {
-  "actualizado": "2026-12-28T10:40:38-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-28T19:27:35-05:00",
+  "nuevos_en_esta_corrida": 6,
   "secciones": {
     "Economist": [
+      {
+        "titulo": "La inteligencia artificial hace que los reclutadores vuelvan a viejos métodos de búsqueda de talento",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+        "publicacion": "Mon, 28 Dec 2026 18:44:36 +0000",
+        "titulo_fuente": "AI is making recruiters return to old talent-hunting ways",
+        "capturado": "2026-12-28T19:27:35-05:00"
+      },
       {
         "titulo": "Así logró el crédito privado superar su año más difícil",
         "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
@@ -30,13 +37,6 @@
         "publicacion": "Thu, 17 Dec 2026 09:35:00 +0000",
         "titulo_fuente": "Indians are borrowing against their family gold",
         "capturado": "2026-12-17T07:26:56-05:00"
-      },
-      {
-        "titulo": "Cómo el Grinch se llevó el gasto de los consumidores en China",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
-        "publicacion": "Wed, 16 Dec 2026 15:57:25 +0000",
-        "titulo_fuente": "How the Grinch stole China’s consumer spending",
-        "capturado": "2026-12-16T17:03:18-05:00"
       }
     ],
     "BBC": [
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Europa e IA: 3 firmas de ciberseguridad se valorizan hasta un 288%",
-        "url": "https://es.finance.yahoo.com/noticias/europa-ia-3-empresas-ciberseguridad-152925102.html",
-        "titulo_fuente": "Europa y la IA: 3 empresas de ciberseguridad suben hasta un 288%",
-        "capturado": "2026-12-28T10:40:38-05:00"
+        "titulo": "¿Serán los títulos de tierras raras la nueva gran opción en IA para 2027?",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-tierras-raras-convertirse-pr%C3%B3xima-231133440.html",
+        "titulo_fuente": "¿Podrían las acciones de tierras raras convertirse en la próxima gran oportunidad de IA en 2027?",
+        "capturado": "2026-12-28T19:27:35-05:00"
       },
       {
-        "titulo": "Wall Street retrocede y el dólar se aprecia tras ataques de EE.UU. al programa de drones y misiles de Cuba",
-        "url": "https://es.finance.yahoo.com/noticias/wall-street-cae-d%C3%B3lar-sube-144648217.html",
-        "titulo_fuente": "Wall Street cae y el dólar sube tras ataques de EE.UU. al programa de drones y misiles de Cuba",
-        "capturado": "2026-12-28T10:40:38-05:00"
+        "titulo": "Actualización: Inestabilidad de grandes tecnológicas baja bolsas de EE. UU. tras aval de Trump a ley de chips",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-inestabilidad-tecnol%C3%B3gicas-caer-%C3%ADndices-215828574.html",
+        "titulo_fuente": "Actualización: La inestabilidad de las grandes tecnológicas hace caer los índices bursátiles estadounidenses después de que Trump accediera a la legislación de control de chips.",
+        "capturado": "2026-12-28T19:27:35-05:00"
       },
       {
-        "titulo": "Los combustibles incrementan su precio dos veces esta semana en Portugal",
-        "url": "https://es.finance.yahoo.com/noticias/portugal-doble-subida-combustibles-semana-130838219.html",
-        "titulo_fuente": "Los combustibles suben dos veces esta semana en Portugal",
-        "capturado": "2026-12-28T10:40:38-05:00"
+        "titulo": "Moody's sube la calificación soberana de Azerbaiyán a Baa2, su nivel máximo desde la independencia",
+        "url": "https://es.finance.yahoo.com/noticias/moodys-eleva-nota-soberana-azerbaiy%C3%A1n-195520628.html",
+        "titulo_fuente": "Moody's eleva la nota soberana de Azerbaiyán a Baa2, su nivel más alto desde la independencia",
+        "capturado": "2026-12-28T19:27:35-05:00"
       },
       {
-        "titulo": "Mercado accionario argentino inicia a la baja por tomas de ganancias",
-        "url": "https://es.finance.yahoo.com/noticias/bolsa-argentina-abre-p%C3%A9rdidas-tomas-143449594.html",
-        "titulo_fuente": "Bolsa argentina abre con pérdidas por tomas de ganancias",
-        "capturado": "2026-12-28T10:40:38-05:00"
+        "titulo": "El padre de Justin Sun vende 223 millones de dólares en títulos de Tron, pero existe una regla para el resto",
+        "url": "https://es.finance.yahoo.com/noticias/padre-justin-sun-vende-223-210000918.html",
+        "titulo_fuente": "El padre de Justin Sun vende 223 millones de dólares en acciones de Tron, pero hay una condición para los demás",
+        "capturado": "2026-12-28T19:27:35-05:00"
       },
       {
-        "titulo": "¿Finalizó Bitmine la compra de Ethereum? ¿Pausa festiva o fin de la oferta?",
-        "url": "https://es.finance.yahoo.com/noticias/bitmine-terminado-comprar-ethereum-pausa-141656221.html",
-        "titulo_fuente": "¿Bitmine ha terminado de comprar Ethereum? ¿Pausa por las fiestas o fin de la oferta?",
-        "capturado": "2026-12-28T10:40:38-05:00"
+        "titulo": "Especialistas dudan que los drones cubanos representaran un riesgo serio para Estados Unidos",
+        "url": "https://es.finance.yahoo.com/noticias/expertos-cuestionan-drones-cubanos-representaran-195810426.html",
+        "titulo_fuente": "Expertos cuestionan que los drones cubanos representaran una amenaza grave para EE.UU.",
+        "capturado": "2026-12-28T19:27:35-05:00"
       }
     ]
   }
