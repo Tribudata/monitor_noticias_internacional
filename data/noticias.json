@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T04:08:24-05:00",
+  "actualizado": "2026-12-29T12:43:49-05:00",
   "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Caen los precios en la eurozona, aunque energía sube 18,1% y alimentos frescos 5,1%",
-        "url": "https://es.finance.yahoo.com/noticias/navidad-2026-europa-inflaci%C3%B3n-encarece-084501853.html",
-        "titulo_fuente": "La inflación de la eurozona bajó, pero la energía sube 18,1% y la comida fresca 5,1%",
-        "capturado": "2026-12-29T04:08:24-05:00"
+        "titulo": "La recuperación del precio de Bitcoin luce sólida, pero el historial indica que el alza real tomará meses",
+        "url": "https://es.finance.yahoo.com/noticias/rebote-precio-bitcoin-fuerte-historia-170000727.html",
+        "titulo_fuente": "El rebote del precio de Bitcoin parece fuerte, pero la historia sugiere que el verdadero rally está a meses de distancia",
+        "capturado": "2026-12-29T12:43:49-05:00"
       },
       {
-        "titulo": "¿Es más costosa la cena navideña este año? Alimentos festivos que más subieron en Europa",
-        "url": "https://es.finance.yahoo.com/noticias/comida-navidad-europa-productos-suben-060848105.html",
-        "titulo_fuente": "¿La cena de Navidad es más cara este año? ¿Qué alimentos festivos cuestan más en Europa?",
-        "capturado": "2026-12-29T04:08:24-05:00"
+        "titulo": "Los bonos globales bajan antes de las minutas de la FOMC. ¿Por qué Bitcoin no imita la tendencia?",
+        "url": "https://es.finance.yahoo.com/noticias/bonos-globales-caen-actas-fomc-161249631.html",
+        "titulo_fuente": "Los bonos globales caen antes de las actas de la FOMC. ¿Por qué Bitcoin no sigue la tendencia?",
+        "capturado": "2026-12-29T12:43:49-05:00"
       },
       {
-        "titulo": "Compra de vivienda en 2027: las hipotecas más costosas y accesibles de la eurozona",
-        "url": "https://es.finance.yahoo.com/noticias/comprar-vivienda-2027-pa%C3%ADses-eurozona-084418385.html",
-        "titulo_fuente": "Comprar una vivienda en 2027: los países de la eurozona con las hipotecas más caras y más baratas",
-        "capturado": "2026-12-29T04:08:24-05:00"
+        "titulo": "Argentina incrementa a US$500.000 el valor para obtener la ciudadanía mediante inversión",
+        "url": "https://es.finance.yahoo.com/noticias/argentina-aumenta-us-500-000-154449696.html",
+        "titulo_fuente": "Argentina aumenta a US$500.000 el costo de obtener la ciudadanía mediante inversión",
+        "capturado": "2026-12-29T12:43:49-05:00"
       },
       {
-        "titulo": "China compra 700.000 toneladas de soja a EEUU y se aproxima a su meta anual",
-        "url": "https://es.finance.yahoo.com/noticias/china-adquiere-700-000-toneladas-084244080.html",
-        "titulo_fuente": "China adquiere 700.000 toneladas de soja de EEUU, acercándose a su compromiso anual",
-        "capturado": "2026-12-29T04:08:24-05:00"
+        "titulo": "Un ciberatacante vulnera el sistema de Google y accede al código de sus modelos de IA Gemini",
+        "url": "https://es.finance.yahoo.com/noticias/hacker-vulnera-sistema-google-accede-153035850.html",
+        "titulo_fuente": "Hacker vulnera sistema de Google y accede al código de sus modelos de IA Gemini",
+        "capturado": "2026-12-29T12:43:49-05:00"
       },
       {
-        "titulo": "Norma de minería cripto en Rusia fija hasta 5 años de cárcel, pero pocos mineros la enfrentarán",
-        "url": "https://es.finance.yahoo.com/noticias/ley-miner%C3%ADa-cripto-rusia-establece-075338146.html",
-        "titulo_fuente": "La ley de minería cripto de Rusia establece hasta 5 años de prisión, pero pocos mineros llegarán a enfrentarlo",
-        "capturado": "2026-12-29T04:08:24-05:00"
+        "titulo": "Putin expresa solidaridad a Cuba, pero no anuncia asistencia tras los ataques de EE.UU.",
+        "url": "https://es.finance.yahoo.com/noticias/putin-ofrece-solidaridad-cuba-anuncia-152620720.html",
+        "titulo_fuente": "Putin ofrece solidaridad a Cuba, pero no anuncia ayuda tras los ataques de EE.UU.",
+        "capturado": "2026-12-29T12:43:49-05:00"
       }
     ]
   }
