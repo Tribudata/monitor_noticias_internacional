@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T08:43:31-05:00",
-  "nuevos_en_esta_corrida": 10,
+  "actualizado": "2026-12-30T15:33:53-05:00",
+  "nuevos_en_esta_corrida": 7,
   "secciones": {
     "Economist": [
       {
@@ -25,11 +25,11 @@
         "capturado": "2026-12-30T08:43:31-05:00"
       },
       {
-        "titulo": "En busca de la AI en las estadísticas de productividad",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics",
+        "titulo": "La inteligencia artificial no parece haber impulsado la productividad",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
         "publicacion": "Wed, 30 Dec 2026 11:08:31 +0000",
-        "titulo_fuente": "On the hunt for AI in productivity statistics",
-        "capturado": "2026-12-30T08:43:31-05:00"
+        "titulo_fuente": "AI doesn’t seem to have lifted productivity",
+        "capturado": "2026-12-30T15:33:53-05:00"
       },
       {
         "titulo": "¿Se desplomará por fin el mercado accionario en 2027?",
@@ -40,6 +40,13 @@
       }
     ],
     "BBC": [
+      {
+        "titulo": "Motivos de la mayor depreciación global de la moneda boliviana en 2026 y lo que muestra de su economía",
+        "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo",
+        "publicacion": "2026-12-30",
+        "titulo_fuente": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+        "capturado": "2026-12-30T15:33:53-05:00"
+      },
       {
         "titulo": "China alerta sobre un desorden económico global debido a la norma estadounidense de chips",
         "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo",
@@ -67,45 +74,38 @@
         "publicacion": "2026-12-22",
         "titulo_fuente": "Anglo American: qué hace y dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile",
         "capturado": "2026-12-22T15:13:42-05:00"
-      },
-      {
-        "titulo": "De qué manera la Argentina de Milei entró en una nueva recesión, Duración 6,12",
-        "url": "https://www.bbc.com/mundo/watch/c83vvk5nydqdo",
-        "publicacion": "PT6M12S",
-        "titulo_fuente": "Cómo la Argentina de Milei llegó a una nueva recesión, Duración 6,12",
-        "capturado": "2026-12-22T15:13:42-05:00"
       }
     ],
     "Yahoo": [
       {
-        "titulo": "Futuros accionarios de EE. UU. suben antes de abrir a la espera de actas de diciembre de la Reserva Federal",
-        "url": "https://es.finance.yahoo.com/noticias/futuros-acciones-estadounidenses-suben-apertura-130607298.html",
-        "titulo_fuente": "Los futuros de las acciones estadounidenses suben antes de la apertura del mercado, mientras los operadores esperan las actas de diciembre de la Reserva Federal.",
-        "capturado": "2026-12-30T08:43:31-05:00"
+        "titulo": "Sorpresa del mercado en 2026: Bulgaria casi duplica su valor y multiplica por 12 los avances de Wall Street",
+        "url": "https://es.finance.yahoo.com/noticias/bolsa-bulgaria-supera-wall-street-094959779.html",
+        "titulo_fuente": "La sorpresa bursátil de 2026: Bulgaria casi duplica su valor y multiplica por 12 las ganancias de Wall Street",
+        "capturado": "2026-12-30T15:33:53-05:00"
       },
       {
-        "titulo": "Más de 60 cuentas en Polymarket apostaron al ataque contra Cuba horas antes de la ofensiva",
-        "url": "https://es.finance.yahoo.com/noticias/60-cuentas-polymarket-apostaron-ataque-130319891.html",
-        "titulo_fuente": "Más de 60 cuentas de Polymarket apostaron por el ataque a Cuba horas antes de la ofensiva",
-        "capturado": "2026-12-30T08:43:31-05:00"
+        "titulo": "Actas de la Fed advierten un riesgo para la economía de Estados Unidos que no corresponde a la inflación",
+        "url": "https://es.finance.yahoo.com/noticias/minutas-fed-se%C3%B1alan-peligro-econom%C3%ADa-190827505.html",
+        "titulo_fuente": "Las minutas de la Fed señalan un peligro para la economía de Estados Unidos que no es la inflación",
+        "capturado": "2026-12-30T15:33:53-05:00"
       },
       {
-        "titulo": "¿De qué trata la ley europea antideforestación y de qué manera impactará al café y al cacao?",
-        "url": "https://es.finance.yahoo.com/noticias/consiste-ley-europea-deforestaci%C3%B3n-afectar%C3%A1-124316190.html",
-        "titulo_fuente": "¿En qué consiste la ley europea contra la deforestación y cómo afectará al café y al cacao?",
-        "capturado": "2026-12-30T08:43:31-05:00"
+        "titulo": "Actualización: Índices bursátiles de EE.UU. caen al sopesar señales opuestas de Washington y La Habana",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-184945649.html",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen mientras los mercados sopesan las señales divergentes procedentes de Washington y La Habana.",
+        "capturado": "2026-12-30T15:33:53-05:00"
       },
       {
-        "titulo": "Escándalo en Gucci: video filtrado muestra a su consejera delegada admitiendo haber engañado a clientes",
-        "url": "https://es.finance.yahoo.com/noticias/gucci-pide-disculpas-filtrarse-v%C3%ADdeos-114029880.html",
-        "titulo_fuente": "Escándalo en Gucci: un vídeo filtrado muestra a su consejera delegada admitiendo haber \"engañado\" a clientes",
-        "capturado": "2026-12-30T08:43:31-05:00"
+        "titulo": "Cuba admite que ataque de EE. UU. afectó una base militar, pero descarta capacidad para responder",
+        "url": "https://es.finance.yahoo.com/noticias/cuba-reconoce-ataque-ee-uu-182846012.html",
+        "titulo_fuente": "Cuba reconoce que ataque de EE.UU. alcanzó una instalación militar, pero niega poder contraatacar",
+        "capturado": "2026-12-30T15:33:53-05:00"
       },
       {
-        "titulo": "India responde a aseveración de Ambani sobre Elon Musk: ¿SpaceX al fin está lista para beneficiarse?",
-        "url": "https://es.finance.yahoo.com/noticias/india-responde-afirmaci%C3%B3n-ambani-elon-115430540.html",
-        "titulo_fuente": "India responde a la afirmación de Ambani de Elon Musk. ¿SpaceX finalmente está lista para beneficiarse?",
-        "capturado": "2026-12-30T08:43:31-05:00"
+        "titulo": "Fondos cotizados en bolsa bajan ante el retroceso de las acciones estadounidenses tras el mediodía",
+        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-180916560.html",
+        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
+        "capturado": "2026-12-30T15:33:53-05:00"
       }
     ]
   }
