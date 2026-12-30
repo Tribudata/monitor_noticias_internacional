@@ -1,42 +1,42 @@
 {
-  "actualizado": "2026-12-30T00:06:17-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-30T08:43:31-05:00",
+  "nuevos_en_esta_corrida": 10,
   "secciones": {
     "Economist": [
       {
-        "titulo": "La inteligencia artificial hace que los reclutadores vuelvan a viejos métodos de búsqueda de talento",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
-        "publicacion": "Mon, 28 Dec 2026 18:44:36 +0000",
-        "titulo_fuente": "AI is making recruiters return to old talent-hunting ways",
-        "capturado": "2026-12-28T19:27:35-05:00"
+        "titulo": "Elogio a los periódicos pesimistas",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+        "publicacion": "Wed, 30 Dec 2026 11:23:28 +0000",
+        "titulo_fuente": "In praise of pessimistic newspapers",
+        "capturado": "2026-12-30T08:43:31-05:00"
       },
       {
-        "titulo": "Así logró el crédito privado superar su año más difícil",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
-        "publicacion": "Mon, 21 Dec 2026 13:45:56 +0000",
-        "titulo_fuente": "How private credit toughed out its annus horribilis",
-        "capturado": "2026-12-22T08:32:58-05:00"
+        "titulo": "¿Cuáles mercados accionarios tuvieron el mejor desempeño en 2026?",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+        "publicacion": "Wed, 30 Dec 2026 11:20:53 +0000",
+        "titulo_fuente": "Which stock markets did best in 2026?",
+        "capturado": "2026-12-30T08:43:31-05:00"
       },
       {
-        "titulo": "¿Cuál economía registró el mejor desempeño en 2026?",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
-        "publicacion": "Sun, 20 Dec 2026 15:56:00 +0000",
-        "titulo_fuente": "Which economy did best in 2026?",
-        "capturado": "2026-12-20T14:48:06-05:00"
+        "titulo": "La modesta reforma tributaria de China evidencia una preocupante falta de coraje fiscal",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
+        "publicacion": "Wed, 30 Dec 2026 11:17:39 +0000",
+        "titulo_fuente": "China’s modest tax reform reveals a worrying lack of fiscal courage",
+        "capturado": "2026-12-30T08:43:31-05:00"
       },
       {
-        "titulo": "La inteligencia artificial redefinirá los límites de las empresas",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
-        "publicacion": "Thu, 17 Dec 2026 10:26:02 +0000",
-        "titulo_fuente": "AI will redraw the boundaries of companies",
-        "capturado": "2026-12-17T07:26:56-05:00"
+        "titulo": "En busca de la AI en las estadísticas de productividad",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics",
+        "publicacion": "Wed, 30 Dec 2026 11:08:31 +0000",
+        "titulo_fuente": "On the hunt for AI in productivity statistics",
+        "capturado": "2026-12-30T08:43:31-05:00"
       },
       {
-        "titulo": "Los ciudadanos indios piden préstamos usando su oro familiar como garantía",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
-        "publicacion": "Thu, 17 Dec 2026 09:35:00 +0000",
-        "titulo_fuente": "Indians are borrowing against their family gold",
-        "capturado": "2026-12-17T07:26:56-05:00"
+        "titulo": "¿Se desplomará por fin el mercado accionario en 2027?",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
+        "publicacion": "Tue, 29 Dec 2026 17:53:05 +0000",
+        "titulo_fuente": "Will the stock market crash at last in 2027?",
+        "capturado": "2026-12-30T08:43:31-05:00"
       }
     ],
     "BBC": [
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "La recuperación del precio de Bitcoin luce sólida, pero el historial indica que el alza real tomará meses",
-        "url": "https://es.finance.yahoo.com/noticias/rebote-precio-bitcoin-fuerte-historia-170000727.html",
-        "titulo_fuente": "El rebote del precio de Bitcoin parece fuerte, pero la historia sugiere que el verdadero rally está a meses de distancia",
-        "capturado": "2026-12-29T12:43:49-05:00"
+        "titulo": "Futuros accionarios de EE. UU. suben antes de abrir a la espera de actas de diciembre de la Reserva Federal",
+        "url": "https://es.finance.yahoo.com/noticias/futuros-acciones-estadounidenses-suben-apertura-130607298.html",
+        "titulo_fuente": "Los futuros de las acciones estadounidenses suben antes de la apertura del mercado, mientras los operadores esperan las actas de diciembre de la Reserva Federal.",
+        "capturado": "2026-12-30T08:43:31-05:00"
       },
       {
-        "titulo": "Los bonos globales bajan antes de las minutas de la FOMC. ¿Por qué Bitcoin no imita la tendencia?",
-        "url": "https://es.finance.yahoo.com/noticias/bonos-globales-caen-actas-fomc-161249631.html",
-        "titulo_fuente": "Los bonos globales caen antes de las actas de la FOMC. ¿Por qué Bitcoin no sigue la tendencia?",
-        "capturado": "2026-12-29T12:43:49-05:00"
+        "titulo": "Más de 60 cuentas en Polymarket apostaron al ataque contra Cuba horas antes de la ofensiva",
+        "url": "https://es.finance.yahoo.com/noticias/60-cuentas-polymarket-apostaron-ataque-130319891.html",
+        "titulo_fuente": "Más de 60 cuentas de Polymarket apostaron por el ataque a Cuba horas antes de la ofensiva",
+        "capturado": "2026-12-30T08:43:31-05:00"
       },
       {
-        "titulo": "Argentina incrementa a US$500.000 el valor para obtener la ciudadanía mediante inversión",
-        "url": "https://es.finance.yahoo.com/noticias/argentina-aumenta-us-500-000-154449696.html",
-        "titulo_fuente": "Argentina aumenta a US$500.000 el costo de obtener la ciudadanía mediante inversión",
-        "capturado": "2026-12-29T12:43:49-05:00"
+        "titulo": "¿De qué trata la ley europea antideforestación y de qué manera impactará al café y al cacao?",
+        "url": "https://es.finance.yahoo.com/noticias/consiste-ley-europea-deforestaci%C3%B3n-afectar%C3%A1-124316190.html",
+        "titulo_fuente": "¿En qué consiste la ley europea contra la deforestación y cómo afectará al café y al cacao?",
+        "capturado": "2026-12-30T08:43:31-05:00"
       },
       {
-        "titulo": "Un ciberatacante vulnera el sistema de Google y accede al código de sus modelos de IA Gemini",
-        "url": "https://es.finance.yahoo.com/noticias/hacker-vulnera-sistema-google-accede-153035850.html",
-        "titulo_fuente": "Hacker vulnera sistema de Google y accede al código de sus modelos de IA Gemini",
-        "capturado": "2026-12-29T12:43:49-05:00"
+        "titulo": "Escándalo en Gucci: video filtrado muestra a su consejera delegada admitiendo haber engañado a clientes",
+        "url": "https://es.finance.yahoo.com/noticias/gucci-pide-disculpas-filtrarse-v%C3%ADdeos-114029880.html",
+        "titulo_fuente": "Escándalo en Gucci: un vídeo filtrado muestra a su consejera delegada admitiendo haber \"engañado\" a clientes",
+        "capturado": "2026-12-30T08:43:31-05:00"
       },
       {
-        "titulo": "Putin expresa solidaridad a Cuba, pero no anuncia asistencia tras los ataques de EE.UU.",
-        "url": "https://es.finance.yahoo.com/noticias/putin-ofrece-solidaridad-cuba-anuncia-152620720.html",
-        "titulo_fuente": "Putin ofrece solidaridad a Cuba, pero no anuncia ayuda tras los ataques de EE.UU.",
-        "capturado": "2026-12-29T12:43:49-05:00"
+        "titulo": "India responde a aseveración de Ambani sobre Elon Musk: ¿SpaceX al fin está lista para beneficiarse?",
+        "url": "https://es.finance.yahoo.com/noticias/india-responde-afirmaci%C3%B3n-ambani-elon-115430540.html",
+        "titulo_fuente": "India responde a la afirmación de Ambani de Elon Musk. ¿SpaceX finalmente está lista para beneficiarse?",
+        "capturado": "2026-12-30T08:43:31-05:00"
       }
     ]
   }
