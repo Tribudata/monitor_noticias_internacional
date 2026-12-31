@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T06:57:01-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-31T14:39:38-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Índices bursátiles de EE. UU. caen por tercer día tras actas con tono más restrictivo de la Reserva Federal",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-214738272.html",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen por tercer día consecutivo tras las actas de la reunión de la Reserva Federal, que mostraron un tono más restrictivo.",
-        "capturado": "2026-12-30T21:11:22-05:00"
+        "titulo": "Operadores prevén tres incrementos en tasas de la Fed a junio tras mayor riesgo inflacionario",
+        "url": "https://es.finance.yahoo.com/noticias/operadores-ven-alzas-tasas-fed-191609027.html",
+        "titulo_fuente": "Operadores ven tres alzas de tasas de la Fed de aquí a junio, ante aumento de riesgos inflacionarios",
+        "capturado": "2026-12-31T14:39:38-05:00"
       },
       {
-        "titulo": "Tenedores de Zcash podrían estar arriesgando su repunte de 1.000 dólares",
-        "url": "https://es.finance.yahoo.com/noticias/holders-zcash-poniendo-riesgo-rally-213050736.html",
-        "titulo_fuente": "Los holders de Zcash podrían estar poniendo en riesgo su rally de 1.000 dólares",
-        "capturado": "2026-12-30T21:11:22-05:00"
+        "titulo": "Actualización: Los índices bursátiles de EE. UU. bajan y el petróleo se dispara por temores geopolíticos",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-174904258.html",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen mientras los precios del petróleo se disparan debido a preocupaciones geopolíticas.",
+        "capturado": "2026-12-31T14:39:38-05:00"
       },
       {
-        "titulo": "Sorpresa del mercado en 2026: Bulgaria casi duplica su valor y multiplica por 12 los avances de Wall Street",
-        "url": "https://es.finance.yahoo.com/noticias/bolsa-bulgaria-supera-wall-street-094959779.html",
-        "titulo_fuente": "La sorpresa bursátil de 2026: Bulgaria casi duplica su valor y multiplica por 12 las ganancias de Wall Street",
-        "capturado": "2026-12-30T15:33:53-05:00"
+        "titulo": "La reserva estratégica de petróleo de Estados Unidos se aproxima a un tope legal",
+        "url": "https://es.finance.yahoo.com/noticias/reserva-estrat%C3%A9gica-petr%C3%B3leo-estados-unidos-172421111.html",
+        "titulo_fuente": "La reserva estratégica de petróleo de Estados Unidos se acerca a un límite legal",
+        "capturado": "2026-12-31T14:39:38-05:00"
       },
       {
-        "titulo": "Actas de la Fed advierten un riesgo para la economía de Estados Unidos que no corresponde a la inflación",
-        "url": "https://es.finance.yahoo.com/noticias/minutas-fed-se%C3%B1alan-peligro-econom%C3%ADa-190827505.html",
-        "titulo_fuente": "Las minutas de la Fed señalan un peligro para la economía de Estados Unidos que no es la inflación",
-        "capturado": "2026-12-30T15:33:53-05:00"
+        "titulo": "Fallece Gene Yoon, empresario surcoreano que volvió a Fila un gigante global de ropa deportiva",
+        "url": "https://es.finance.yahoo.com/noticias/muere-gene-yoon-empresario-convirti%C3%B3-165624002.html",
+        "titulo_fuente": "Muere Gene Yoon, el empresario surcoreano que convirtió Fila en un gigante mundial de la ropa deportiva",
+        "capturado": "2026-12-31T14:39:38-05:00"
       },
       {
-        "titulo": "Actualización: Índices bursátiles de EE.UU. caen al sopesar señales opuestas de Washington y La Habana",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-184945649.html",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen mientras los mercados sopesan las señales divergentes procedentes de Washington y La Habana.",
-        "capturado": "2026-12-30T15:33:53-05:00"
+        "titulo": "Trump aplica un arancel del 15% a las importaciones de cobre de EE. UU.",
+        "url": "https://es.finance.yahoo.com/noticias/trump-golpea-importaciones-cobre-refinado-101431664.html",
+        "titulo_fuente": "Trump golpea a las importaciones de cobre de EEUU con un arancel del 15%",
+        "capturado": "2026-12-31T14:39:38-05:00"
       }
     ]
   }
