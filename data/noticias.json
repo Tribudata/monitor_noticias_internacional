@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T15:33:53-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-30T21:11:22-05:00",
+  "nuevos_en_esta_corrida": 2,
   "secciones": {
     "Economist": [
       {
@@ -78,6 +78,18 @@
     ],
     "Yahoo": [
       {
+        "titulo": "Índices bursátiles de EE. UU. caen por tercer día tras actas con tono más restrictivo de la Reserva Federal",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-214738272.html",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen por tercer día consecutivo tras las actas de la reunión de la Reserva Federal, que mostraron un tono más restrictivo.",
+        "capturado": "2026-12-30T21:11:22-05:00"
+      },
+      {
+        "titulo": "Tenedores de Zcash podrían estar arriesgando su repunte de 1.000 dólares",
+        "url": "https://es.finance.yahoo.com/noticias/holders-zcash-poniendo-riesgo-rally-213050736.html",
+        "titulo_fuente": "Los holders de Zcash podrían estar poniendo en riesgo su rally de 1.000 dólares",
+        "capturado": "2026-12-30T21:11:22-05:00"
+      },
+      {
         "titulo": "Sorpresa del mercado en 2026: Bulgaria casi duplica su valor y multiplica por 12 los avances de Wall Street",
         "url": "https://es.finance.yahoo.com/noticias/bolsa-bulgaria-supera-wall-street-094959779.html",
         "titulo_fuente": "La sorpresa bursátil de 2026: Bulgaria casi duplica su valor y multiplica por 12 las ganancias de Wall Street",
@@ -93,18 +105,6 @@
         "titulo": "Actualización: Índices bursátiles de EE.UU. caen al sopesar señales opuestas de Washington y La Habana",
         "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-184945649.html",
         "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen mientras los mercados sopesan las señales divergentes procedentes de Washington y La Habana.",
-        "capturado": "2026-12-30T15:33:53-05:00"
-      },
-      {
-        "titulo": "Cuba admite que ataque de EE. UU. afectó una base militar, pero descarta capacidad para responder",
-        "url": "https://es.finance.yahoo.com/noticias/cuba-reconoce-ataque-ee-uu-182846012.html",
-        "titulo_fuente": "Cuba reconoce que ataque de EE.UU. alcanzó una instalación militar, pero niega poder contraatacar",
-        "capturado": "2026-12-30T15:33:53-05:00"
-      },
-      {
-        "titulo": "Fondos cotizados en bolsa bajan ante el retroceso de las acciones estadounidenses tras el mediodía",
-        "url": "https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-bajan-medida-180916560.html",
-        "titulo_fuente": "Los fondos cotizados en bolsa bajan a medida que las acciones estadounidenses caen después del mediodía.",
         "capturado": "2026-12-30T15:33:53-05:00"
       }
     ]
