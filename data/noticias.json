@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T20:12:39-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2027-01-01T04:21:01-05:00",
+  "nuevos_en_esta_corrida": 1,
   "secciones": {
     "Economist": [
       {
@@ -41,6 +41,13 @@
     ],
     "BBC": [
       {
+        "titulo": "Consulte los videos con más reproducciones de 2026 en el canal de YouTube de BBC Mundo",
+        "url": "https://www.bbc.com/mundo/articles/cmdee277j9npo",
+        "publicacion": "2027-01-01",
+        "titulo_fuente": "Mira los videos más vistos de 2026 en el canal de YouTube de BBC Mundo",
+        "capturado": "2027-01-01T04:21:01-05:00"
+      },
+      {
         "titulo": "Motivos de la mayor depreciación global de la moneda boliviana en 2026 y lo que muestra de su economía",
         "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo",
         "publicacion": "2026-12-30",
@@ -67,13 +74,6 @@
         "publicacion": "PT11M2S",
         "titulo_fuente": "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias, Duración 11,02",
         "capturado": "2026-12-23T12:01:57-05:00"
-      },
-      {
-        "titulo": "Anglo American: rol y sedes en América Latina de la minera que contaminó el río principal de Santiago de Chile",
-        "url": "https://www.bbc.com/mundo/articles/cm7556r1p36qo",
-        "publicacion": "2026-12-22",
-        "titulo_fuente": "Anglo American: qué hace y dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile",
-        "capturado": "2026-12-22T15:13:42-05:00"
       }
     ],
     "Yahoo": [
