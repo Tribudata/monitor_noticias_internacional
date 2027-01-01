@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T14:39:38-05:00",
+  "actualizado": "2026-12-31T20:12:39-05:00",
   "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "Operadores prevén tres incrementos en tasas de la Fed a junio tras mayor riesgo inflacionario",
-        "url": "https://es.finance.yahoo.com/noticias/operadores-ven-alzas-tasas-fed-191609027.html",
-        "titulo_fuente": "Operadores ven tres alzas de tasas de la Fed de aquí a junio, ante aumento de riesgos inflacionarios",
-        "capturado": "2026-12-31T14:39:38-05:00"
+        "titulo": "EE. UU. incrementa aranceles a autos canadienses y agrava la disputa comercial",
+        "url": "https://es.finance.yahoo.com/noticias/eeuu-eleva-aranceles-autom%C3%B3viles-canadienses-000055562.html",
+        "titulo_fuente": "EEUU eleva los aranceles a los automóviles canadienses y profundiza la guerra comercial",
+        "capturado": "2026-12-31T20:12:39-05:00"
       },
       {
-        "titulo": "Actualización: Los índices bursátiles de EE. UU. bajan y el petróleo se dispara por temores geopolíticos",
-        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-174904258.html",
-        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen mientras los precios del petróleo se disparan debido a preocupaciones geopolíticas.",
-        "capturado": "2026-12-31T14:39:38-05:00"
+        "titulo": "Actualización: Índices de EE. UU. bajan ante mayores tensiones comerciales y riesgos en Oriente Medio",
+        "url": "https://es.finance.yahoo.com/noticias/actualizaci%C3%B3n-%C3%ADndices-burs%C3%A1tiles-estadounidenses-caen-212916209.html",
+        "titulo_fuente": "Actualización: Los índices bursátiles estadounidenses caen ante la escalada de las tensiones comerciales y el resurgimiento de los riesgos en Oriente Medio.",
+        "capturado": "2026-12-31T20:12:39-05:00"
       },
       {
-        "titulo": "La reserva estratégica de petróleo de Estados Unidos se aproxima a un tope legal",
-        "url": "https://es.finance.yahoo.com/noticias/reserva-estrat%C3%A9gica-petr%C3%B3leo-estados-unidos-172421111.html",
-        "titulo_fuente": "La reserva estratégica de petróleo de Estados Unidos se acerca a un límite legal",
-        "capturado": "2026-12-31T14:39:38-05:00"
+        "titulo": "Índices de EE. UU. cierran a la baja esta semana por más riesgos geopolíticos y dudas sobre tasas de interés",
+        "url": "https://es.finance.yahoo.com/noticias/%C3%ADndices-burs%C3%A1tiles-estadounidenses-cierran-baja-212454407.html",
+        "titulo_fuente": "Los índices bursátiles estadounidenses cierran a la baja esta semana debido al aumento de los riesgos geopolíticos y la preocupación por los tipos de interés.",
+        "capturado": "2026-12-31T20:12:39-05:00"
       },
       {
-        "titulo": "Fallece Gene Yoon, empresario surcoreano que volvió a Fila un gigante global de ropa deportiva",
-        "url": "https://es.finance.yahoo.com/noticias/muere-gene-yoon-empresario-convirti%C3%B3-165624002.html",
-        "titulo_fuente": "Muere Gene Yoon, el empresario surcoreano que convirtió Fila en un gigante mundial de la ropa deportiva",
-        "capturado": "2026-12-31T14:39:38-05:00"
+        "titulo": "Títulos de Nvidia terminan su peor año desde 2022 con una advertencia de 95 dólares",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-nvidia-cierran-peor-a%C3%B1o-210040534.html",
+        "titulo_fuente": "Las acciones de Nvidia cierran su peor año desde 2022 con una advertencia de 95 dólares",
+        "capturado": "2026-12-31T20:12:39-05:00"
       },
       {
-        "titulo": "Trump aplica un arancel del 15% a las importaciones de cobre de EE. UU.",
-        "url": "https://es.finance.yahoo.com/noticias/trump-golpea-importaciones-cobre-refinado-101431664.html",
-        "titulo_fuente": "Trump golpea a las importaciones de cobre de EEUU con un arancel del 15%",
-        "capturado": "2026-12-31T14:39:38-05:00"
+        "titulo": "Acciones de Anthropic pierden 144 mil millones de dólares tras escándalo de privacidad de Claude",
+        "url": "https://es.finance.yahoo.com/noticias/acciones-anthropic-pierden-144-mil-194231508.html",
+        "titulo_fuente": "Las acciones de Anthropic pierden 144 mil millones de dólares en medio del escándalo de privacidad de Claude",
+        "capturado": "2026-12-31T20:12:39-05:00"
       }
     ]
   }
