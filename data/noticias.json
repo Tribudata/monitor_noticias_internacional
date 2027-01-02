@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-01T23:58:36-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2027-01-02T08:05:16-05:00",
+  "nuevos_en_esta_corrida": 5,
   "secciones": {
     "Economist": [
       {
@@ -78,34 +78,34 @@
     ],
     "Yahoo": [
       {
-        "titulo": "El dominio de USDT presenta una señal no observada desde la caída de FTX",
-        "url": "https://es.finance.yahoo.com/noticias/dominancia-usdt-muestra-se%C3%B1al-vista-221902808.html",
-        "titulo_fuente": "La dominancia de USDT muestra una señal no vista desde el colapso de FTX",
-        "capturado": "2027-01-01T18:23:08-05:00"
+        "titulo": "Puertos de Oriente Medio exigen a embarcaciones evacuar la zona por amenazas de nuevos ataques de Irán",
+        "url": "https://es.finance.yahoo.com/noticias/puertos-oriente-medio-ordenan-buques-122209747.html",
+        "titulo_fuente": "Puertos de Oriente Medio ordenan a buques dejar la zona tras amenazas de Irán de nuevos ataques",
+        "capturado": "2027-01-02T08:05:16-05:00"
       },
       {
-        "titulo": "Binance publica alerta crítica de seguridad para usuarios de iPhone",
-        "url": "https://es.finance.yahoo.com/noticias/binance-emite-advertencia-seguridad-cr%C3%ADtica-191922914.html",
-        "titulo_fuente": "Binance emite advertencia de seguridad crítica para usuarios de iPhone",
-        "capturado": "2027-01-01T18:23:08-05:00"
+        "titulo": "El transporte aéreo de Oriente Medio entra en caos tras el reinicio de la guerra",
+        "url": "https://es.finance.yahoo.com/noticias/transporte-a%C3%A9reo-oriente-medio-sufre-110636214.html",
+        "titulo_fuente": "El transporte aéreo de Oriente Medio sufre un caos tras la reanudación de la guerra",
+        "capturado": "2027-01-02T08:05:16-05:00"
       },
       {
-        "titulo": "Acciones de Tesla vivieron su peor año desde 2022 pese al aumento de ventas. ¿Por qué?",
-        "url": "https://es.finance.yahoo.com/noticias/acciones-tesla-tuvieron-peor-a%C3%B1o-190851663.html",
-        "titulo_fuente": "Las acciones de Tesla tuvieron su peor año desde 2022, a pesar del aumento en ventas. ¿Por qué?",
-        "capturado": "2027-01-01T18:23:08-05:00"
+        "titulo": "Estados Unidos limita el acceso de China a chips de IA tras el escándalo de Nvidia",
+        "url": "https://es.finance.yahoo.com/noticias/estados-unidos-restringe-acceso-china-072228481.html",
+        "titulo_fuente": "Estados Unidos restringe el acceso de China a los chips de IA tras el escándalo de Nvidia",
+        "capturado": "2027-01-02T08:05:16-05:00"
       },
       {
-        "titulo": "Por qué la liberación de 752 millones de dólares en XRP por parte de Ripple tomó casi 12 horas",
-        "url": "https://es.finance.yahoo.com/noticias/desbloqueo-752-millones-d%C3%B3lares-xrp-184723584.html",
-        "titulo_fuente": "Por qué el desbloqueo de 752 millones de dólares en XRP por parte de Ripple tardó casi 12 horas",
-        "capturado": "2027-01-01T18:23:08-05:00"
+        "titulo": "Ciberseguridad: renovar la estrategia o desaparecer",
+        "url": "https://es.finance.yahoo.com/noticias/ciberseguridad-transformar-estrategia-perecer-063000249.html",
+        "titulo_fuente": "Ciberseguridad: transformar la estrategia o perecer",
+        "capturado": "2027-01-02T08:05:16-05:00"
       },
       {
-        "titulo": "Comercialización de autos nuevos en Colombia logra máximo histórico en 2026",
-        "url": "https://es.finance.yahoo.com/noticias/venta-veh%C3%ADculos-colombia-alcanza-cifra-161934001.html",
-        "titulo_fuente": "Venta de vehículos nuevos en Colombia alcanza cifra récord en 2026",
-        "capturado": "2027-01-01T12:57:01-05:00"
+        "titulo": "Proyecciones para la economía global en 2027",
+        "url": "https://es.finance.yahoo.com/noticias/perspectivas-econom%C3%ADa-mundial-2027-050000540.html",
+        "titulo_fuente": "Perspectivas de la economía mundial en 2027",
+        "capturado": "2027-01-02T08:05:16-05:00"
       }
     ]
   }
